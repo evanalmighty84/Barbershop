@@ -1,0 +1,1328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/enhancements.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2025-12-02T15:05:15-06:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/9094644400364</id>
+    <published>2025-12-02T15:05:15-06:00</published>
+    <updated>2025-12-02T15:05:15-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/tintation-temporary-hair-color-root-touch-up-color-spray"/>
+    <title>Tintation Temporary Hair Color Root Touch Up Color Spray</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-9648.webp?v=1764709508"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            15.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="product__block product__block--collapsible_tab"><details id="Details-collapsible-row-1-template--16962397044795__main" class="accordion-details" is="accordion-group" open="" aria-expanded="true" aria-controls="">
+<div class="accordion-details__content rte text-subtext">
+<strong>What it is</strong>
+<ul>
+<li>Specially formulated with Olive Oil, Tintation Temporary Hair Color Spray can be used to cover gray roots or get bold, fashionable looks.</li>
+<li>Tintation Color Spray conceals grays in seconds for flawless roots, get seamless coverage with our lightweight formula that leaves no smudging or sticky residue when dry, and that's ammonia and peroxide-free</li>
+</ul>
+<strong>Benefits of Tintation Color Spray</strong><br>
+<ul>
+<li>No ammonia</li>
+<li>No bleach required</li>
+<li>No peroxide</li>
+<li>Highly water-resistant</li>
+<li>Smudge-proof</li>
+<li>Enriched with olive oil</li>
+<li>Pillow friendly</li>
+<li>Instant 1 minute dry time</li>
+</ul>
+</div>
+</details></div>
+<div class="product__block product__block--collapsible_tab"></div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>new-in</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9094644400364</id>
+      <title>Default Title</title>
+      <s:price currency="USD">15.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/9012812218604</id>
+    <published>2025-09-11T21:56:24-05:00</published>
+    <updated>2025-09-11T21:56:24-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/rolda-fiber-wax-white-5-29-oz"/>
+    <title>ROLDA FIBER WAX WHITE 5.29 OZ</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-2383.jpg?v=1757645719"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            10.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9012812218604</id>
+      <title>Default Title</title>
+      <s:price currency="USD">10.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8774106284268</id>
+    <published>2025-08-26T09:32:15-05:00</published>
+    <updated>2025-08-26T09:32:15-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/hair-fiber-spray-applicator"/>
+    <title>Hair Fiber Spray Applicator</title>
+    <s:type></s:type>
+    <s:vendor>officialilovebeingabarber</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/HairFiberSprayApplicator.png?v=1737059608"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>officialilovebeingabarber<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1">The ALL NEW <strong>I Love Being A Barber Hair Fiber Spray Applicator</strong> is a precision tool designed for controlled and even distribution of hair-building fibers onto the scalp, hairline, and beard. </p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">Design:</strong> The applicator features a sleek and ergonomic design, ensuring a comfortable grip for easy handling. Its slim profile allows for precise application, making it convenient for targeting specific areas.</p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">Material:</strong> Constructed from durable and lightweight materials, the applicator is designed to withstand repeated use while remaining easy to handle.</p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">Spray Mechanism:</strong> Equipped with a fine-mist spray mechanism, the applicator ensures a uniform and dispersed release of hair fibers. This mechanism helps create a natural-looking coverage, seamlessly blending with existing hair.</p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">Refillable Container:</strong> A transparent container attached to the applicator allows users to monitor the remaining amount of hair fibers. The refillable design ensures convenient replenishment when needed.</p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">Precision Tip:</strong> The applicator has a precision tip that facilitates targeted application. This is especially useful for filling in specific areas with thinning hair or creating a more defined hair or beard line.</p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">Compatibility:</strong> Designed to be compatible with all hair fiber products, the applicator is versatile and can be used with any range of colors and formulations to match different hair shades.</p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">Travel-Friendly:</strong> Compact and travel-friendly, the applicator is suitable for on-the-go use. Its size and design make it easy to slip into a travel bag for quick touch-ups whenever needed.</p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">Instructions for Use:</strong> <span data-mce-fragment="1">Unscrew the lid, pour the hair fibers into the container, screw the lid back on, and swiftly press the black pump to evenly distribute the hair fibers.</span></p>
+<p data-mce-fragment="1"><br></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>officialilovebeingabarber</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774106284268</id>
+      <title>Default Title</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>43431932985525</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8774106218732</id>
+    <published>2025-08-26T09:32:14-05:00</published>
+    <updated>2025-08-26T09:32:14-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/enhancement-system"/>
+    <title>Enhancement System</title>
+    <s:type></s:type>
+    <s:vendor>officialilovebeingabarber</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-1254.jpg?v=1737059607"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>officialilovebeingabarber<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            149.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Elevate Your Barber Game with the Ultimate Enhancement Kit</strong></p>
+<p> </p>
+<p><span>Take your craft to the next level with this premium collection of barber essentials. Each product is carefully designed to deliver precision, durability, and professional results. Perfect for barbers who demand the best, this kit has everything you need to create flawless enhancements with ease.</span></p>
+<p> </p>
+<p><strong>Products and Benefits:</strong></p>
+<p> </p>
+<p><span>Gold Cordless Airbrush</span></p>
+<p><span><span class="Apple-tab-span"> </span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>Adjustable Precision</span><span>: Features 3 pressure settings (24 psi, 26 psi, 28 psi) for ultimate control and versatility.</span></p>
+<p><span><span class="Apple-tab-span"> </span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>Premium Design</span><span>: Electroplated gold finish with ergonomic comfort for long-term use.</span></p>
+<p> </p>
+<p><strong>Black Hair and Beard Dye Enhancement</strong></p>
+<p><span><span class="Apple-tab-span"> </span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>Waterproof and Long-Lasting</span><span>: Stays sharp and vibrant for up to 5 days.</span></p>
+<p><span><span class="Apple-tab-span"> </span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>Natural Finish</span><span>: Blends seamlessly for undetectable, professional enhancements.</span></p>
+<p> </p>
+<p><strong>Brown Hair and Beard Dye Enhancement</strong></p>
+<p><span><span class="Apple-tab-span"> </span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>Realistic Results</span><span>: Perfect for natural-looking hairlines and beard touch-ups.</span></p>
+<p><span><span class="Apple-tab-span"> </span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>Easy Application</span><span>: Smooth consistency ensures even coverage with minimal effort.</span></p>
+<p> </p>
+<p><strong>Enhancement Card</strong></p>
+<p><span><span class="Apple-tab-span"> </span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>Sharp Lines Made Easy</span><span>: Helps guide precise application for clean edges and flawless symmetry.</span></p>
+<p><span><span class="Apple-tab-span"> </span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>Durable and Reusable</span><span>: Built to withstand daily use without bending or breaking.</span></p>
+<p> </p>
+<p><strong>Airbrush Cleaner</strong></p>
+<p><span><span class="Apple-tab-span"> </span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>Protects Your Investment</span><span>: Specially formulated to prevent drying and damage to internal components.</span></p>
+<p><span><span class="Apple-tab-span"> </span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>Versatile</span><span>: Works on all types of airbrushes, both cordless and corded.</span></p>
+<p> </p>
+<p><strong>Kit Includes:</strong></p>
+<p><span><span class="Apple-tab-span"> </span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>1x Gold Cordless Airbrush</span></p>
+<p><span><span class="Apple-tab-span"> </span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>1x Black Hair and Beard Dye Enhancement</span></p>
+<p><span><span class="Apple-tab-span"> </span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>1x Brown Hair and Beard Dye Enhancement</span></p>
+<p><span><span class="Apple-tab-span"> </span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>1x Enhancement Card</span></p>
+<p><span><span class="Apple-tab-span"> </span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>1x Airbrush Cleaner</span></p>
+<p> </p>
+<p><strong>This all-in-one kit is perfect for barbers who want to deliver professional-quality results with every cut. Don’t settle for less—invest in tools that enhance your craft and elevate your skills.</strong></p>
+<p> </p>
+<p><strong>30-Day Limited Warranty:</strong></p>
+<p>We stand behind the quality of our products and offer a 30-Day Limited Warranty from the date of purchase. To ensure your warranty claim is processed quickly and efficiently, please review the following requirements:</p>
+<p><span>Warranty Coverage:</span></p>
+<p><span><span class="Apple-tab-span"></span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>This warranty covers manufacturing defects and workmanship issues.</span></p>
+<p><span><span class="Apple-tab-span"></span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>It does not cover damage caused by misuse, accidents, improper handling, or normal wear and tear.</span></p>
+<p><span>What You’ll Need:</span></p>
+<p>To make a valid warranty claim, you must provide the following:<br><span></span></p>
+<p><span><span class="Apple-tab-span"></span></span><span>1.</span><span><span class="Apple-tab-span"> </span></span><span>Proof of Purchase</span><span>: A receipt, order confirmation, or any other valid proof of purchase.</span></p>
+<p><span><span class="Apple-tab-span"></span></span><span>2.</span><span><span class="Apple-tab-span"> </span></span><span>Original Packaging</span><span>: The product must be returned in its original packaging.</span></p>
+<p><span><span class="Apple-tab-span"></span></span><span>3.</span><span><span class="Apple-tab-span"> </span></span><span>All Parts</span><span>: All components included with the product at the time of purchase must be returned.</span></p>
+<p><span>How to File a Warranty Claim:</span></p>
+<p><span><span class="Apple-tab-span"></span></span><span>1.</span><span><span class="Apple-tab-span"> </span></span><span>Contact our support team at info@ilovebeingabarber.com within the 30-day warranty period.</span></p>
+<p><span><span class="Apple-tab-span"></span></span><span>2.</span><span><span class="Apple-tab-span"> </span></span><span>Provide your proof of purchase and a description of the issue.</span></p>
+<p><span><span class="Apple-tab-span"></span></span><span>3.</span><span><span class="Apple-tab-span"> </span></span><span>Upon approval, we’ll guide you through the return process.</span></p>
+<p><span>Important Notes:</span></p>
+<p><span><span class="Apple-tab-span"></span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>Claims missing any of the required items above will not be processed.</span></p>
+<p><span><span class="Apple-tab-span"></span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>Customers are responsible for return shipping costs, unless otherwise determined by our support team.</span></p>
+<p><span><span class="Apple-tab-span"></span></span><span>•</span><span><span class="Apple-tab-span"> </span></span><span>Refunds or replacements will be issued only after the product has been inspected and approved under the terms of the warranty.</span></p>
+<p><span>If you have any questions, please reach out to our customer service team. We’re here to help!</span></p>
+<p><br><br></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>officialilovebeingabarber</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774106218732</id>
+      <title>Default Title</title>
+      <s:price currency="USD">149.99</s:price>
+      <s:sku>DM-DNOA-RXE8</s:sku>
+      <s:grams>227</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8774106153196</id>
+    <published>2025-08-26T09:32:14-05:00</published>
+    <updated>2025-08-26T09:32:14-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/real-hair-fiber-enhancement-system"/>
+    <title>Real Hair Fiber Enhancement System</title>
+    <s:type></s:type>
+    <s:vendor>officialilovebeingabarber</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/BlackHairFiberEnhancementSystem.jpg?v=1737059606"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>officialilovebeingabarber<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            49.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1"><strong>Same AMAZING Products in an AMAZING PACKAGE DEAL! We’ve combined our I Love Being A Barber Real Hair Fibers and Hair Fiber Spray Applicator into one set so you can deliver a precise look and enhance yours or your client’s fresh cut. </strong></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1"><strong data-mce-fragment="1">Includes the following:</strong></li>
+<li data-mce-fragment="1"><strong data-mce-fragment="1">(1) Real Hair Fibers</strong></li>
+<li data-mce-fragment="1"><strong data-mce-fragment="1">(1) Hair Fiber Spray Applicator</strong></li>
+<li data-mce-fragment="1"><strong data-mce-fragment="1">(1) Water Resistant Hair Fiber Hold Spray</strong></li>
+<li data-mce-fragment="1"><strong data-mce-fragment="1">(1) Enhancement Card</strong></li>
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">#SPRAYandSLAY</strong><br>
+</li>
+</ul>
+<br data-mce-fragment="1"><br data-mce-fragment="1"><br data-mce-fragment="1"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>officialilovebeingabarber</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774106153196</id>
+      <title>Black</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>DM-DNOA-RXE6</s:sku>
+      <s:grams>227</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774106153196</id>
+      <title>Dark Brown</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>DM-DNOA-RXE7</s:sku>
+      <s:grams>227</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8774105956588</id>
+    <published>2025-08-26T09:32:14-05:00</published>
+    <updated>2025-08-26T09:32:14-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/water-resistant-hair-fiber-holding-spray"/>
+    <title>Water Resistant Hair Fiber Holding Spray</title>
+    <s:type></s:type>
+    <s:vendor>officialilovebeingabarber</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/image_86a04477-36bc-49aa-9440-162e480c4350.jpg?v=1737059604"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>officialilovebeingabarber<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            19.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span data-mce-fragment="1">From work to workouts, you can be totally confident with the I Love Being A Barber Water Resistant Hair Fiber Holding Spray, which allows you to get your hair or beard wet. This weather-resistant, sweat-resistant spray ensures your hair fibers stay secure and NOT running down your face or forehead.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>officialilovebeingabarber</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105956588</id>
+      <title>Default Title</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>DQ-DASH-9ZHB</s:sku>
+      <s:grams>113</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8774105858284</id>
+    <published>2025-08-26T09:32:13-05:00</published>
+    <updated>2025-08-26T09:32:13-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/enhancement-card"/>
+    <title>Enhancement Card</title>
+    <s:type></s:type>
+    <s:vendor>officialilovebeingabarber</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/EnhancementCard.png?v=1737059605"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>officialilovebeingabarber<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            14.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">*CREATE THE PERFECT LINE-UP: The new and improved Enhancement Card features measurement indicators to ensure symmetry &amp; precision, every time. This barber lineup card is an essential tool for your barber supplies to create the crisp, bold &amp; sharp look your clients want! *MAKE COLOR ENHANCEMENTS EASIER: Eliminate the struggle and elevate your craft. Using barber enhancement spray or beard thickener for men can be messy. The Enhancement Card makes beard spray application and cleanup easy &amp; stress-free! Pairs perfectly with our No-drip Beard &amp; Lineup Enhancement Coloring. *CONCEAL BALD &amp; THINNING HAIR: Expand your services by offering beard filler spray, hair fibers for thinning hair, hairline spray or hair filler for men. Feel confident that you can make your client’s hair dreams come true with your Enhancement Card! FLEXIBLE &amp; DURABLE: Our color enhancement card is a precise, laser-cut plastic template that features a curved &amp; straight design. The Enhancement Card bends slightly yet stays firm. Perfect for creating a razor sharp shape-up! STOP THROWING AWAY BUSINESS CARDS: When it comes to shaping during color enhancement, business cards aren't the best option. They get soggy, lose their sharp edge, then have to be thrown away after each use. The Enhancement Card is washable &amp; reusable! Just wipe off for continuous use.</td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>officialilovebeingabarber</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105858284</id>
+      <title>Default Title</title>
+      <s:price currency="USD">14.99</s:price>
+      <s:sku>EF1EAA488180778</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8774105759980</id>
+    <published>2025-08-26T09:32:13-05:00</published>
+    <updated>2025-08-26T09:32:13-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/black-real-hair-fibers"/>
+    <title>Black Real Hair Fibers</title>
+    <s:type></s:type>
+    <s:vendor>officialilovebeingabarber</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/BlackRealHairFibers.jpg?v=1737059602"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>officialilovebeingabarber<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            24.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">*Get the Perfect Look: Mask receding hairlines, fill in thinning spots, or conceal grey hair. *Designed to give you confidence and deliver an undetectable, natural look for both your hair or beard. *Lasts All Day: Our professionally-formulated real hair fibers bond naturally to your existing hair giving you a long-lasting look. *Natural Ingredients: Our real hair building fibers are human hair-infused which helps make the hair easier to style and absorb for a fuller, blended finish. *Multiple Colors Available: Finding your perfect color is easy. I Love Being A Barber Real Hair Fibers come in black and dark brown.</td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>officialilovebeingabarber</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105759980</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.99</s:price>
+      <s:sku>11600951</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8774105727212</id>
+    <published>2025-08-26T09:32:13-05:00</published>
+    <updated>2025-08-26T09:32:13-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/dark-brown-real-hair-fibers"/>
+    <title>Dark Brown Real Hair Fibers</title>
+    <s:type></s:type>
+    <s:vendor>officialilovebeingabarber</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/DarkBrownRealHairFibers.png?v=1737059602"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>officialilovebeingabarber<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            24.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span data-mce-fragment="1">*Get the Perfect Look: Mask receding hairlines, fill in thinning spots, or conceal grey hair. *Designed to give you confidence and deliver an undetectable, natural look for both your hair or beard. *Lasts All Day: Our professionally-formulated real hair fibers bond naturally to your existing hair giving you a long-lasting look. *Natural Ingredients: Our real hair building fibers are human hair-infused which helps make the hair easier to style and absorb for a fuller, blended finish. *Multiple Colors Available: Finding your perfect color is easy. I Love Being A Barber Real Hair Fibers come in black and dark brown. </span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>officialilovebeingabarber</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105727212</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.99</s:price>
+      <s:sku>EF1EAA488180779</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8774105694444</id>
+    <published>2025-08-26T09:32:13-05:00</published>
+    <updated>2025-08-26T09:32:13-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/black-hair-and-beard-dye-enhancement"/>
+    <title>Black Hair and Beard Dye Enhancement</title>
+    <s:type></s:type>
+    <s:vendor>officialilovebeingabarber</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/image_bffa7a9a-d147-4f2b-84e0-5b1264c0bd62.jpg?v=1737059601"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>officialilovebeingabarber<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            19.99 - 179.99
+            <a href="https://thebarberplug.com/products/black-hair-and-beard-dye-enhancement">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1"><b data-mce-fragment="1">Bring your haircuts and beard work to the next level with the I LOVE BEING A BARBER BLACK HAIR AND BEARD DYE ENHANCEMENT!</b><br data-mce-fragment="1"><br data-mce-fragment="1"><b data-mce-fragment="1">The hair and beard dye enhancement is a safe semi permanent enhancement designed to use on the hair and skin!</b></p>
+<p data-mce-fragment="1">Using this enhancement can make hairlines<span data-mce-fragment="1"> and beards </span><strong data-mce-fragment="1">STAND OUT</strong><span data-mce-fragment="1"> </span><strong>&amp; RAISE THE VALUE</strong> of your service! The Black Hair and Beard Dye is great for darker hair/skin or those who prefer a very predominant hairline or beard. The enhancement <span data-mce-fragment="1">has been balanced to provide a natural looking smooth finish, which brings the hairline or beard to the next level regardless of hair texture. The dye has been formulated for an airbrush. The 2oz bottle will provide 25-30 applications. <strong>BEST OF ALL</strong>, the application will last 3-5 days even when showering daily.</span></p>
+<p data-mce-fragment="1">Attributes:</p>
+<ul>
+<li>Designed for an Airbrush (Cord or Cordless Compressor)</li>
+<li><span>Pre-Mixed with No Dilution Required</span></li>
+<li>Water Resistant</li>
+<li>Skin Safe</li>
+</ul>
+<p data-mce-fragment="1">How to use:</p>
+<ul>
+<li>Shake Well</li>
+<li><span>Pour a small amount into a clean airbrush reservoir</span></li>
+<li>Spray on to the client ensuring that the color stains the skin, not just the hair</li>
+<li>Do not apply alcohol on the enhanced areas</li>
+</ul>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>officialilovebeingabarber</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105694444</id>
+      <title>1 Bottle (Buy more and save)</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>blk2oz</s:sku>
+      <s:grams>57</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105694444</id>
+      <title>12 Bottles (save $5 per bottle)</title>
+      <s:price currency="USD">179.99</s:price>
+      <s:sku>41411563716789</s:sku>
+      <s:grams>57</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8774105661676</id>
+    <published>2025-08-26T09:32:13-05:00</published>
+    <updated>2025-08-26T09:32:13-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/brown-hair-and-beard-dye-enhancement"/>
+    <title>Brown Hair and Beard Dye Enhancement</title>
+    <s:type></s:type>
+    <s:vendor>officialilovebeingabarber</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/DarkBrownHairandBeardDye.jpg?v=1737059601"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>officialilovebeingabarber<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            19.99 - 179.99
+            <a href="https://thebarberplug.com/products/brown-hair-and-beard-dye-enhancement">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1"><b data-mce-fragment="1">Bring your haircuts and beard work to the next level with the I LOVE BEING A BARBER BROWN HAIR AND BEARD DYE ENHANCEMENT!</b><br data-mce-fragment="1"><br data-mce-fragment="1"><b data-mce-fragment="1">The hair and beard dye enhancement is a safe semi permanent enhancement designed to use on the hair and skin!</b></p>
+<p data-mce-fragment="1">Using this enhancement can make hairlines<span data-mce-fragment="1"> and beards </span><strong data-mce-fragment="1">STAND OUT</strong><span data-mce-fragment="1"> </span><strong>&amp; RAISE THE VALUE</strong> of your service! The Brown Hair and Beard Dye is great for lighter hair/skin or those who prefer a predominant hairline or beard. The enhancement <span data-mce-fragment="1">has been balanced to provide a natural looking smooth finish, which brings the hairline or beard to the next level regardless of hair texture. The dye has been formulated for an airbrush. The 2oz bottle will provide 25-30 applications. <strong>BEST OF ALL</strong>, the application will last 3-5 days even when showering daily.</span></p>
+<p data-mce-fragment="1">Attributes:</p>
+<ul>
+<li>Designed for an Airbrush (Cord or Cordless Compressor)</li>
+<li><span>Pre-Mixed with No Dilution Required</span></li>
+<li>Water Resistant</li>
+<li>Skin Safe</li>
+</ul>
+<p data-mce-fragment="1">How to use:</p>
+<ul>
+<li>Shake Well</li>
+<li><span>Pour a small amount into a clean airbrush reservoir</span></li>
+<li>Spray on to the client ensuring that the color stains the skin, not just the hair</li>
+<li>Do not apply alcohol on the enhanced areas</li>
+</ul>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>officialilovebeingabarber</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105661676</id>
+      <title>1 Bottle (Buy more and save)</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>bro2oz</s:sku>
+      <s:grams>57</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105661676</id>
+      <title>12 Bottles (save $5 per bottle)</title>
+      <s:price currency="USD">179.99</s:price>
+      <s:sku>0CEC9141D2B0D0C</s:sku>
+      <s:grams>57</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8963391914220</id>
+    <published>2025-07-10T16:09:33-05:00</published>
+    <updated>2025-07-10T16:09:33-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/5-tint-semi-permanent-enhancement-dye-combo-pack"/>
+    <title>5% Tint Semi-Permanent Enhancement Dye Combo Pack</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-2679.png?v=1752181791"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>No gimmicks. No shortcuts. Just real results.</span></p>
+<p><span>5% TINT was developed with barbers in mind—crafted for performance, not empty promises.</span></p>
+<p><span>No mixing. No shaking. No unnecessary steps.</span></p>
+<p><span>This formula is rub-proof, sweat-proof, and water-resistant. Designed for lasting, natural-looking results that both barbers and clients can rely on.</span></p>
+<p><span>Key features:</span></p>
+<ul>
+<li><span>Long-lasting, vibrant color</span></li>
+<li><span>Natural matte finish</span></li>
+<li><span>Ready-to-use, no dilution needed</span></li>
+<li><span>Compatible with both cordless and corded airbrush systems</span></li>
+</ul>
+<p>If you’re serious about your craft, it’s time to upgrade your color enhancement.</p>
+<p><span>Includes: (2) 4oz bottle of Barber Plug 5% Tint Semi-Permanent Enhancement</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8963391914220</id>
+      <title>Black</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8963391914220</id>
+      <title>Brown</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8963391914220</id>
+      <title>Mixed Pack</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8963377594604</id>
+    <published>2025-07-10T15:55:48-05:00</published>
+    <updated>2025-07-10T15:55:48-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-5-tint-semi-permanent-enhancement-dye"/>
+    <title>5% Tint Semi-Permanent Enhancement Dye</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/08E0A8B5-C90B-4AAC-8023-12F1E07ED1E6.png?v=1752180930"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            36.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>No gimmicks. No shortcuts. Just real results.</span></p>
+<p><span>5% TINT was developed with barbers in mind—crafted for performance, not empty promises.</span></p>
+<p><span>No mixing. No shaking. No unnecessary steps.</span></p>
+<p><span>This formula is rub-proof, sweat-proof, and water-resistant. Designed for lasting, natural-looking results that both barbers and clients can rely on.</span></p>
+<p><span>Key features:</span></p>
+<ul>
+<li><span>Long-lasting, vibrant color</span></li>
+<li><span>Natural matte finish</span></li>
+<li><span>Ready-to-use, no dilution needed</span></li>
+<li><span>Compatible with both cordless and corded airbrush systems</span></li>
+</ul>
+<p>If you’re serious about your craft, it’s time to upgrade your color enhancement.</p>
+<p><span>Includes: (1) 4oz bottle of Barber Plug 5% Tint Semi-Permanent Enhancement</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8963377594604</id>
+      <title>Black</title>
+      <s:price currency="USD">36.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8963377594604</id>
+      <title>Brown</title>
+      <s:price currency="USD">36.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8899912106220</id>
+    <published>2025-05-13T18:35:03-05:00</published>
+    <updated>2025-05-13T18:35:03-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/elegance-hair-spray"/>
+    <title>Elegance Hair Spray</title>
+    <s:type></s:type>
+    <s:vendor>Salon Backbar</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/51LbSFILIfS._SX466_-removebg-preview.png?v=1747179304"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Salon Backbar<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            17.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Enhance your confidence in the lasting hold of your hairstyle with Elegance Hair Spray. Its powerful formula offers impressive volume, lift, and strong hold without leaving behind any flakes or buildup, allowing for a brushable finish all day long.</p>
+<p><span style="font-size: 0.875rem;"><b>How to Use:</b></span></p>
+<p><span style="font-size: 0.875rem;">Shake well before use. Hold can 30 cm</span><br></p>
+<p>(18 inches) from the hair and spray lightly.</p>
+<p> </p>
+<p><strong>Benefits:</strong></p>
+<ul>
+<li>Strong Hold</li>
+<li>Long Lasting Natural Shine</li>
+<li>Great Volume</li>
+<li>No Stickiness</li>
+<li>Refreshing Aroma</li>
+</ul>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Salon Backbar</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8899912106220</id>
+      <title>Default Title</title>
+      <s:price currency="USD">17.99</s:price>
+      <s:sku>sku-42886324879414</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8893345628396</id>
+    <published>2025-05-02T17:25:30-05:00</published>
+    <updated>2025-05-02T17:25:30-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/multicolor-bandana-pro-cape"/>
+    <title>Multicolor Bandana PRO Cape</title>
+    <s:type>Cutting Cape</s:type>
+    <s:vendor>Illuzien</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/BANDANAMULTICAPEFULLVIEW.jpg?v=1751653874"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Illuzien<br>
+        <strong>Type: </strong>Cutting Cape<br>
+        <strong>Price: </strong>
+            49.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><br>Our premium PRO Barber Cape is engineered for comfort and protection to give your clients the high-end experience they deserve.</p>
+<p> </p>
+<p>Offered with your choice of an elastic or snap neckline.</p>
+<p>Want to add your own touch? &gt;&gt;&gt; CUSTOMIZE IT <a href="https://illuzien.com/products/custom-bandana-multicolor?_pos=5&amp;_sid=b54e0371b&amp;_ss=r"><strong>HERE!</strong></a> &lt;&lt;&lt;</p>
+<p>_____________________________________________________________</p>
+<p> </p>
+<p><strong>Light weight &amp; Breathable</strong><span> </span>to help keep your clientele cool.</p>
+<p><strong>Sublimated Design</strong><span> </span>that won't crack or fade like screen printed capes.</p>
+<p><strong>Bold Trim</strong><span> </span>that enhances the design and adds weight to prevent unwanted movement.</p>
+<p><strong></strong><span><strong>Moisture &amp; Hair Repellent</strong> to maintain their highest quality for a long time.</span><span></span></p>
+<p><span><img alt="" src="https://cdn.shopify.com/s/files/1/2167/2237/files/SIZE-CHART-PRO-CAPE_1024x1024.png?v=1703109806"></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Illuzien</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8893345628396</id>
+      <title>ELASTIC</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-BANDANA MULTI-ELASTIC</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8893345628396</id>
+      <title>SNAPS</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-BANDANA MULTI-SNAP</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245904620</id>
+    <published>2024-10-10T21:24:32-05:00</published>
+    <updated>2024-10-10T21:24:32-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/hairthik-hair-fibers-15-grams"/>
+    <title>HairThik Hair Fibers - 15 grams</title>
+    <s:type>Hair Building Fibers</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/shopifymainpictures_42_fafc9d0e-98de-4dd7-8202-cde6ea228a61.png?v=1737060878"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Hair Building Fibers<br>
+        <strong>Price: </strong>
+            19.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="2">Transform your hair with HairThik Hair Building Fibers, your ultimate solution for thicker, fuller-looking hair. Crafted meticulously with natural hair fibers containing premium keratin, this 15-gram bottle offers a natural and effective way to conceal hair loss, balding, or fine hair.</p>
+<ul data-path-to-node="3">
+<li>
+<p data-path-to-node="3,0,0"><b data-path-to-node="3,0,0" data-index-in-node="0">Natural Keratin Formula:</b> Utilizes high-quality keratin fibers that blend seamlessly with your existing hair for a realistic finish.</p>
+</li>
+<li>
+<p data-path-to-node="3,1,0"><b data-path-to-node="3,1,0" data-index-in-node="0">Instant Confidence Boost:</b> Designed to transform your hair and your confidence by providing immediate coverage to thinning areas.</p>
+</li>
+<li>
+<p data-path-to-node="3,2,0"><b data-path-to-node="3,2,0" data-index-in-node="0">Precision Size:</b> The 15-gram bottle is perfect for targeted application on smaller areas or for maintaining your look while traveling.</p>
+</li>
+<li>
+<p data-path-to-node="3,3,0"><b data-path-to-node="3,3,0" data-index-in-node="0">Seamless Integration:</b> Provides an undetectable finish that mimics the look and texture of real hair.</p>
+</li>
+</ul>
+<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">Refined Results:</b> Whether you are touching up your hairline or filling in specific spots, HairThik provides a professional-grade enhancement that looks completely natural.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245904620</id>
+      <title>Black</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>HFR/15B</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245904620</id>
+      <title>Dark Brown</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>HFR/15DB</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245708012</id>
+    <published>2024-10-10T21:24:26-05:00</published>
+    <updated>2024-10-10T21:24:26-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/hairthik-hair-fibers-55-grams"/>
+    <title>HairThik Hair Fibers - 55 grams</title>
+    <s:type>Hair Building Fibers</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/shopifymainpictures_49_1dd5bf08-31df-48d6-8c46-3e286c3f9c1b.png?v=1766422021"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Hair Building Fibers<br>
+        <strong>Price: </strong>
+            50.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="2">Transform your look with HairThik Hair Building Fibers, the ultimate 55-gram solution for thicker, fuller-looking hair. Crafted meticulously with natural keratin fibers, this professional-grade formula provides an effective and natural way to conceal thinning, balding, or fine hair while instantly boosting your confidence.</p>
+<ul data-path-to-node="3">
+<li>
+<p data-path-to-node="3,0,0"><b data-path-to-node="3,0,0" data-index-in-node="0">Premium Keratin Formula</b>: Made with high-quality natural fibers that blend seamlessly for a completely undetectable finish.</p>
+</li>
+<li>
+<p data-path-to-node="3,1,0"><b data-path-to-node="3,1,0" data-index-in-node="0">Bulk Professional Size</b>: The 55-gram bottle provides an ample supply for daily use, ensuring your look stays consistent and full.</p>
+</li>
+<li>
+<p data-path-to-node="3,2,0"><b data-path-to-node="3,2,0" data-index-in-node="0">Instant Visual Density</b>: Delivers immediate coverage to thinning areas, creating the appearance of thicker hair in seconds.</p>
+</li>
+<li>
+<p data-path-to-node="3,3,0"><b data-path-to-node="3,3,0" data-index-in-node="0">Natural Confidence</b>: Designed to transform your hair’s appearance while maintaining a realistic texture and look.</p>
+</li>
+</ul>
+<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">Professional Results Every Day</b>: Whether you are filling in a crown or perfecting a hairline, the 55-gram HairThik bottle offers the volume and reliability needed for a flawless daily grooming routine.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245708012</id>
+      <title>Black</title>
+      <s:price currency="USD">50.00</s:price>
+      <s:sku>HFR/55B</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245708012</id>
+      <title>Dark Brown</title>
+      <s:price currency="USD">50.00</s:price>
+      <s:sku>HFR/55DB</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245839084</id>
+    <published>2024-10-10T21:24:18-05:00</published>
+    <updated>2024-10-10T21:24:18-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/hairthik-hair-fibers-kit"/>
+    <title>HairThik Hair Fibers Kit</title>
+    <s:type>Hair Building Fibers</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/25gBlackHairFiberSet-HFB7B5_2.png?v=1766421564"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Hair Building Fibers<br>
+        <strong>Price: </strong>
+            49.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="2">Master the art of enhancements with the HairThik 11-in-1 Professional System. This comprehensive kit is designed for master barbers who demand perfection, providing everything needed to deliver crisp, full-looking hairlines and seamless coverage for thinning areas.</p>
+<ul data-path-to-node="3">
+<li>
+<p data-path-to-node="3,0,0"><b data-path-to-node="3,0,0" data-index-in-node="0">100% Natural Keratin Fibers:</b> Clings to existing hair for an undetectable, thicker finish that won’t run or smudge.</p>
+</li>
+<li>
+<p data-path-to-node="3,1,0"><b data-path-to-node="3,1,0" data-index-in-node="0">All-in-One Precision Tools:</b> Includes the pump applicator, hairline optimizer, and application spray for a flawless 360° service.</p>
+</li>
+<li>
+<p data-path-to-node="3,2,0"><b data-path-to-node="3,2,0" data-index-in-node="0">Water &amp; Sweat Resistant:</b> The long-lasting formula ensures your client’s look stays sharp and defined until their next wash.</p>
+</li>
+<li>
+<p data-path-to-node="3,3,0"><b data-path-to-node="3,3,0" data-index-in-node="0">Seamless Enhancement:</b> Designed to provide natural-looking density that blends perfectly with any hair texture.</p>
+</li>
+</ul>
+<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">The Professional Edge:</b> Elevate your services by offering premium hair enhancements that provide immediate confidence and a polished, professional look.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245839084</id>
+      <title>Black</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>HFB7/B</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245839084</id>
+      <title>Dark Brown</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>HFB7/DB</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8685354746092</id>
+    <published>2024-10-09T15:30:53-05:00</published>
+    <updated>2024-10-09T15:30:53-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/applicator-for-hairthik-fibers"/>
+    <title>Applicator for HairThik Fibers</title>
+    <s:type>Hair Enhancement Accessories</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/NewApplicatorPump-HFAT11.png?v=1737060958"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Hair Enhancement Accessories<br>
+        <strong>Price: </strong>
+            19.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Our <strong>Applicator Pump</strong> offers precise control, letting you target specific areas with ease. It effortlessly blends <strong>HairThik Fibers</strong> into your natural hair, whether you're addressing thinning spots or adding volume to fine hair, ensuring smooth, flawless results every time.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354746092</id>
+      <title>Default Title</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>HFAT1</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8679845462252</id>
+    <published>2024-10-02T12:34:06-05:00</published>
+    <updated>2024-10-02T12:34:06-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/4-oz-brown-beard-lineup-color-enhancement"/>
+    <title>4 oz. Brown Beard &amp; Lineup Color Enhancement</title>
+    <s:type>Color Enhancement</s:type>
+    <s:vendor>MFB</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Brown4ozVectorSHOPIFY-01.png?v=1737060982"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MFB<br>
+        <strong>Type: </strong>Color Enhancement<br>
+        <strong>Price: </strong>
+            39.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="utf-8">
+<p dir="auto"> </p>
+<p dir="auto" data-mce-fragment="1"><span data-mce-fragment="1">Businesses that sell color enhancement products make claims they have a product that has "the best color", "longest lasting", "rub-proof", "sweat proof", &amp; "water resistant". Sometimes it's true, most times it's not.</span><br data-mce-fragment="1"><br data-mce-fragment="1"><span data-mce-fragment="1">The truth is that My Favorite Barber has developed a formula that is all of those things - not just because we say it is, but because it can be consistently proven. Collaborating with independent chemists, specialty chemical manufacturers, natural beauty &amp; cosmetic professionals we’ve created a new &amp; improved version of the MFB Beard &amp; Lineup Color enhancement.</span><br data-mce-fragment="1"><br data-mce-fragment="1"><span data-mce-fragment="1">Taking a scientific approach to innovation has allowed us to develop a color enhancement using safe, sustainable ingredients that doesn't compromise on quality or performance - with benefits that exceed industry, barber &amp; client expectations. </span></p>
+<p dir="auto" data-mce-fragment="1">  Additional advantages &amp; features include:</p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Extreme sebum &amp; water repellency as high rub-off resistance properties provide outstanding, long-lasting benefits.</li>
+<li data-mce-fragment="1">Enhanced wear, flexibility, &amp; humidity resistance to protect skin health while maintaining breathability &amp; comfort.</li>
+<li data-mce-fragment="1">Pre-mixed<span data-mce-fragment="1"> </span><span data-mce-fragment="1">“no shake” formula: no need to dilute </span>
+</li>
+<li data-mce-fragment="1">Formulated to be used with corded or cordless airbrush units</li>
+<li data-mce-fragment="1">Proprietary blend that significantly reduces clogging, notably reduces shine, and color enhancing pigmentation that creates vibrant colors for a natural, smooth looking finish</li>
+<li data-mce-fragment="1">Exclusive “no shake” formula is 100% rub proof, 100% sweatproof &amp; extremely water resistant. </li>
+</ul>
+<p data-mce-fragment="1"><span data-mce-fragment="1">No hype or gimmicks, just consistent quality results. </span>Don't believe us? Purchase a bottle today and see for yourself - we're confident you &amp; your clients won't be disappointed. </p>
+<p>Includes: (1) 4oz bottle of Brown Beard &amp; Lineup Color Enhancement</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>MFB</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8679845462252</id>
+      <title>Default Title</title>
+      <s:price currency="USD">39.99</s:price>
+      <s:sku>1006</s:sku>
+      <s:grams>128</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8679845593324</id>
+    <published>2024-10-02T12:33:56-05:00</published>
+    <updated>2024-10-02T12:33:56-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/4-oz-black-brown-beard-lineup-color-enhancement"/>
+    <title>4 oz. Black/Brown Beard &amp; Lineup Color Enhancement</title>
+    <s:type>Color Enhancement</s:type>
+    <s:vendor>MFB</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Black-Brown4ozVectorSHOPIFY-01.png?v=1737060920"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MFB<br>
+        <strong>Type: </strong>Color Enhancement<br>
+        <strong>Price: </strong>
+            39.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="utf-8">
+<p dir="auto"><span data-mce-fragment="1">Businesses that sell color enhancement products make claims they have a product that has "the best color", "longest lasting", "rub-proof", "sweat proof", &amp; "water resistant". Sometimes it's true, most times it's not.</span><br data-mce-fragment="1"><br data-mce-fragment="1"><span data-mce-fragment="1">The truth is that My Favorite Barber has developed a formula that is all of those things - not just because we say it is, but because it can be consistently proven. Collaborating with independent chemists, specialty chemical manufacturers, natural beauty &amp; cosmetic professionals we’ve created a new &amp; improved version of the MFB Beard &amp; Lineup Color enhancement.</span><br data-mce-fragment="1"><br data-mce-fragment="1"><span data-mce-fragment="1">Taking a scientific approach to innovation has allowed us to develop a color enhancement using safe, sustainable ingredients that doesn't compromise on quality or performance - with benefits that exceed industry, barber &amp; client expectations. </span></p>
+<p dir="auto">  Additional advantages &amp; features include:</p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Extreme sebum &amp; water repellency as high rub-off resistance properties provide outstanding, long-lasting benefits.</li>
+<li data-mce-fragment="1">Enhanced wear, flexibility, &amp; humidity resistance to protect skin health while maintaining breathability &amp; comfort.</li>
+<li data-mce-fragment="1">Pre-mixed<span> </span><span data-mce-fragment="1">“no shake” formula: no need to dilute </span>
+</li>
+<li data-mce-fragment="1">Formulated to be used with corded or cordless airbrush units</li>
+<li data-mce-fragment="1">Proprietary blend that significantly reduces clogging, notably reduces shine, and color enhancing pigmentation that creates vibrant colors for a natural, smooth looking finish</li>
+<li data-mce-fragment="1">Exclusive “no shake” formula is 100% rub proof, 100% sweatproof &amp; extremely water resistant. </li>
+</ul>
+<p data-mce-fragment="1"><span data-mce-fragment="1">No hype or gimmicks, just consistent quality results. </span>Don't believe us? Purchase a bottle today and see for yourself - we're confident you &amp; your clients won't be disappointed. </p>
+<p dir="auto"> Includes: (1) 4oz bottle of Black/Brown Beard &amp; Lineup Color Enhancement</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>MFB</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8679845593324</id>
+      <title>Default Title</title>
+      <s:price currency="USD">39.99</s:price>
+      <s:sku>1004</s:sku>
+      <s:grams>128</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8679845560556</id>
+    <published>2024-10-02T12:33:50-05:00</published>
+    <updated>2024-10-02T12:33:50-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/4-oz-black-lineup-color-enhancement"/>
+    <title>4 oz. Black Lineup &amp; Color Enhancement</title>
+    <s:type>Color Enhancement</s:type>
+    <s:vendor>MFB</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Black4ozVectorSHOPIFY-01.png?v=1737060951"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MFB<br>
+        <strong>Type: </strong>Color Enhancement<br>
+        <strong>Price: </strong>
+            39.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="utf-8">
+<p dir="auto"> </p>
+<p dir="auto" data-mce-fragment="1"><span data-mce-fragment="1">Businesses that sell color enhancement products make claims they have a product that has "the best color", "longest lasting", "rub-proof", "sweat proof", &amp; "water resistant". Sometimes it's true, most times it's not.</span><br data-mce-fragment="1"><br data-mce-fragment="1"><span data-mce-fragment="1">The truth is that My Favorite Barber has developed a formula that is all of those things - not just because we say it is, but because it can be consistently proven. Collaborating with independent chemists, specialty chemical manufacturers, natural beauty &amp; cosmetic professionals we’ve created a new &amp; improved version of the MFB Beard &amp; Lineup Color enhancement.</span><br data-mce-fragment="1"><br data-mce-fragment="1"><span data-mce-fragment="1">Taking a scientific approach to innovation has allowed us to develop a color enhancement using safe, sustainable ingredients that doesn't compromise on quality or performance - with benefits that exceed industry, barber &amp; client expectations. </span></p>
+<p dir="auto" data-mce-fragment="1">  Additional advantages &amp; features include:</p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Extreme sebum &amp; water repellency as high rub-off resistance properties provide outstanding, long-lasting benefits.</li>
+<li data-mce-fragment="1">Enhanced wear, flexibility, &amp; humidity resistance to protect skin health while maintaining breathability &amp; comfort.</li>
+<li data-mce-fragment="1">Pre-mixed<span data-mce-fragment="1"> </span><span data-mce-fragment="1">“no shake” formula: no need to dilute </span>
+</li>
+<li data-mce-fragment="1">Formulated to be used with corded or cordless airbrush units</li>
+<li data-mce-fragment="1">Proprietary blend that significantly reduces clogging, notably reduces shine, and color enhancing pigmentation that creates vibrant colors for a natural, smooth looking finish</li>
+<li data-mce-fragment="1">Exclusive “no shake” formula is 100% rub proof, 100% sweatproof &amp; extremely water resistant. </li>
+</ul>
+<p data-mce-fragment="1"><span data-mce-fragment="1">No hype or gimmicks, just consistent quality results. </span>Don't believe us? Purchase a bottle today and see for yourself - we're confident you &amp; your clients won't be disappointed. </p>
+<ul></ul>
+<p>Includes: (1) 4oz bottle of Black Beard &amp; Lineup Color Enhancement</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>MFB</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8679845560556</id>
+      <title>Default Title</title>
+      <s:price currency="USD">39.99</s:price>
+      <s:sku>1002</s:sku>
+      <s:grams>128</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8679845429484</id>
+    <published>2024-10-02T12:32:35-05:00</published>
+    <updated>2024-10-02T12:32:35-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/2-oz-brown-beard-lineup-color-enhancement"/>
+    <title>2 oz. Brown Beard &amp; Lineup Color Enhancement</title>
+    <s:type>Color Enhancement</s:type>
+    <s:vendor>MFB</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Brown2ozVectorSHOPIFY-01.png?v=1737060848"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MFB<br>
+        <strong>Type: </strong>Color Enhancement<br>
+        <strong>Price: </strong>
+            24.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="utf-8">
+<p dir="auto">Businesses that sell color enhancement products make claims they have a product that has "the best color", "longest lasting", "rub-proof", "sweat proof", &amp; "water resistant". Sometimes it's true, most times it's not.</p>
+<p dir="auto" data-mce-fragment="1"><span data-mce-fragment="1">The truth is that My Favorite Barber has developed a formula that is all of those things - not just because we say it is, but because it can be consistently proven. Collaborating with independent chemists, specialty chemical manufacturers, natural beauty &amp; cosmetic professionals we’ve created a new &amp; improved version of the MFB Beard &amp; Lineup Color enhancement.</span><br data-mce-fragment="1"><span data-mce-fragment="1"></span></p>
+<p dir="auto" data-mce-fragment="1"><span data-mce-fragment="1">Taking a scientific approach to innovation has allowed us to develop a color enhancement using safe, sustainable ingredients that doesn't compromise on quality or performance - with benefits that exceed industry, barber &amp; client expectations. </span></p>
+<p dir="auto" data-mce-fragment="1">  Additional advantages &amp; features include:</p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Extreme sebum &amp; water repellency as high rub-off resistance properties provide outstanding, long-lasting benefits.</li>
+<li data-mce-fragment="1">Enhanced wear, flexibility, &amp; humidity resistance to protect skin health while maintaining breathability &amp; comfort.</li>
+<li data-mce-fragment="1">Pre-mixed<span data-mce-fragment="1"> </span><span data-mce-fragment="1">“no shake” formula: no need to dilute </span>
+</li>
+<li data-mce-fragment="1">Formulated to be used with corded or cordless airbrush units</li>
+<li data-mce-fragment="1">Proprietary blend that significantly reduces clogging, notably reduces shine, and color enhancing pigmentation that creates vibrant colors for a natural, smooth looking finish</li>
+<li data-mce-fragment="1">Exclusive “no shake” formula is 100% rub proof, 100% sweatproof &amp; extremely water resistant. </li>
+</ul>
+<p data-mce-fragment="1"><span data-mce-fragment="1">No hype or gimmicks, just consistent quality results. </span>Don't believe us? Purchase a bottle today and see for yourself - we're confident you &amp; your clients won't be disappointed. </p>
+<ul></ul>
+<p>Includes: (1) 2oz bottle of Brown Beard &amp; Lineup Color Enhancement</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>MFB</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8679845429484</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.99</s:price>
+      <s:sku>1005</s:sku>
+      <s:grams>60</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8679845527788</id>
+    <published>2024-10-02T12:32:27-05:00</published>
+    <updated>2024-10-02T12:32:27-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/2-oz-black-brown-beard-lineup-color-enhancement-best-seller"/>
+    <title>2 oz. Black/Brown Beard &amp; Lineup Color Enhancement (Best Seller)</title>
+    <s:type>Color Enhancement</s:type>
+    <s:vendor>MFB</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/BB2ozVectorSHOPIFY-01.png?v=1737060889"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MFB<br>
+        <strong>Type: </strong>Color Enhancement<br>
+        <strong>Price: </strong>
+            24.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="utf-8">
+<p dir="auto"><span data-mce-fragment="1">Businesses that sell color enhancement products make claims they have a product that has "the best color", "longest lasting", "rub-proof", "sweat proof", &amp; "water resistant". Sometimes it's true, most times it's not.</span><br data-mce-fragment="1"><br data-mce-fragment="1"><span data-mce-fragment="1">The truth is that My Favorite Barber has developed a formula that is all of those things - not just because we say it is, but because it can be consistently proven. Collaborating with independent chemists, specialty chemical manufacturers, natural beauty &amp; cosmetic professionals we’ve created a new &amp; improved version of the MFB Beard &amp; Lineup Color enhancement.</span><br data-mce-fragment="1"><br data-mce-fragment="1"><span data-mce-fragment="1">Taking a scientific approach to innovation has allowed us to develop a color enhancement using safe, sustainable ingredients that doesn't compromise on quality or performance - with benefits that exceed industry, barber &amp; client expectations. </span></p>
+<p dir="auto">  Additional advantages &amp; features include:</p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Extreme sebum &amp; water repellency as high rub-off resistance properties provide outstanding, long-lasting benefits.</li>
+<li data-mce-fragment="1">Enhanced wear, flexibility, &amp; humidity resistance to protect skin health while maintaining breathability &amp; comfort.</li>
+<li data-mce-fragment="1">Pre-mixed<span> </span><span data-mce-fragment="1">“no shake” formula: no need to dilute </span>
+</li>
+<li data-mce-fragment="1">Formulated to be used with corded or cordless airbrush units</li>
+<li data-mce-fragment="1">Proprietary blend that significantly reduces clogging, notably reduces shine, and color enhancing pigmentation that creates vibrant colors for a natural, smooth looking finish</li>
+<li data-mce-fragment="1">Exclusive “no shake” formula is EXTREMELY rub proof, sweat proof &amp; water resistant. </li>
+</ul>
+<p data-mce-fragment="1"><span data-mce-fragment="1">No hype or gimmicks, just consistent quality results. </span>Don't believe us? Purchase a bottle today and see for yourself - we're confident you &amp; your clients won't be disappointed. </p>
+<p>Includes: (1) 2oz bottle of Black/Brown Beard &amp; Lineup Color Enhancement</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>MFB</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8679845527788</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.99</s:price>
+      <s:sku>1003</s:sku>
+      <s:grams>60</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8679845396716</id>
+    <published>2024-10-02T12:32:20-05:00</published>
+    <updated>2024-10-02T12:32:20-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/2-oz-black-beard-lineup-color-enhancement"/>
+    <title>2 oz. Black Beard &amp; Lineup Color Enhancement</title>
+    <s:type>Color Enhancement</s:type>
+    <s:vendor>MFB</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/2ozBlackVectorSHOPIFY-01.png?v=1737060991"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>MFB<br>
+        <strong>Type: </strong>Color Enhancement<br>
+        <strong>Price: </strong>
+            24.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="utf-8">
+<p dir="auto"><span data-mce-fragment="1">Businesses that sell color enhancement products make claims they have a product that has "the best color", "longest lasting", "rub-proof", "sweat proof", &amp; "water resistant". Sometimes it's true, most times it's not.</span><br data-mce-fragment="1"><br data-mce-fragment="1"><span data-mce-fragment="1">The truth is that My Favorite Barber has developed a formula that is all of those things - not just because we say it is, but because it can be consistently proven. Collaborating with independent chemists, specialty chemical manufacturers, natural beauty &amp; cosmetic professionals we’ve created a new &amp; improved version of the MFB Beard &amp; Lineup Color enhancement.</span><br data-mce-fragment="1"><br data-mce-fragment="1"><span data-mce-fragment="1">Taking a scientific approach to innovation has allowed us to develop a color enhancement using safe, sustainable ingredients that doesn't compromise on quality or performance - with benefits that exceed industry, barber &amp; client expectations. </span></p>
+<p dir="auto">  Additional advantages &amp; features include:</p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Extreme sebum &amp; water repellency as high rub-off resistance properties provide outstanding, long-lasting benefits.</li>
+<li data-mce-fragment="1">Enhanced wear, flexibility, &amp; humidity resistance to protect skin health while maintaining breathability &amp; comfort.</li>
+<li data-mce-fragment="1">Pre-mixed <span data-mce-fragment="1">“no shake” formula: no need to dilute </span>
+</li>
+<li data-mce-fragment="1">Formulated to be used with corded or cordless airbrush units</li>
+<li data-mce-fragment="1">Proprietary blend that significantly reduces clogging, notably reduces shine, and color enhancing pigmentation that creates vibrant colors for a natural, smooth looking finish</li>
+<li data-mce-fragment="1">Exclusive “no shake” formula is 100% rub proof, 100% sweatproof &amp; extremely water resistant. </li>
+</ul>
+<p data-mce-fragment="1"><span data-mce-fragment="1">No hype or gimmicks, just consistent quality results. </span>Don't believe us? Purchase a bottle today and see for yourself - we're confident you &amp; your clients won't be disappointed. </p>
+<p>Includes: (1) 2oz bottle of Black Beard &amp; Lineup Color Enhancement</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>MFB</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8679845396716</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.99</s:price>
+      <s:sku>1001</s:sku>
+      <s:grams>60</s:grams>
+    </s:variant>
+  </entry>
+</feed>

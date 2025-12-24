@@ -1,0 +1,837 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/cocco.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2025-11-18T12:49:50-06:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/9085200204012</id>
+    <published>2025-11-18T12:49:50-06:00</published>
+    <updated>2025-11-18T12:49:50-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cocco-digital-gap%E2%84%A2-graphene-f1-clipper-blade"/>
+    <title>Cocco Digital Gap™ Graphene F1 Clipper Blade</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-0734.webp?v=1763491735"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            50.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>new-in</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9085200204012</id>
+      <title>Default Title</title>
+      <s:price currency="USD">50.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8920948703468</id>
+    <published>2025-05-29T15:10:12-05:00</published>
+    <updated>2025-05-29T15:10:12-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/habibe-x-cocco-aviator"/>
+    <title>Habibe X Cocco Aviator</title>
+    <s:type></s:type>
+    <s:vendor>Habibe Sunglasses</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Photoroom-20241231-183603-815548.png?v=1761669237"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Habibe Sunglasses<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            195.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<p>We partnered with Cocco Hair Pro to bring you this exclusive aviator. Handmade with spring loaded exotic wood temples and a rimless aviator frame. This aviator has all the combinations of retro and modern making it a must have. Great for all face shapes and sizes. </p>
+<p><strong>Gender:</strong><span> Unisex</span></p>
+<p><strong>Frame: </strong>Premium handcrafted stainless steel providing superior durability. Stainless steel <span>is the highest quality metal used in the eyewear industry.</span></p>
+<p><strong>Arms: </strong>Spring loaded extra comfortable wood arms with metal decal and adjustable acetate arm tips. On top of the extra comfort spring loaded arms do not push on the head like regular barrel hinges and do not cause irritation when wearing for long periods of time.</p>
+<p><strong>Lenses: </strong>Gradient uv protection Habibe <span>tint</span><span> </span>lenses. Our signature Habibe tint lenses are a custom designed tint great for wearing either during the day or night.</p>
+<p><strong>Warranty: </strong>1 year warranty.</p>
+<p><strong>Shipping:<span> </span></strong>Free US and UAE shipping.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Habibe Sunglasses</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8920948703468</id>
+      <title>Default Title</title>
+      <s:price currency="USD">195.00</s:price>
+      <s:sku>sku-52088196235424</s:sku>
+      <s:grams>340</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8835063054572</id>
+    <published>2025-03-20T11:44:19-05:00</published>
+    <updated>2025-03-20T11:44:19-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cocco-clipper-random-selection"/>
+    <title>Cocco Clipper (Random Selection)</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/product_coccoclipper.png?v=1742489053"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            155.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="UTF-8">If added to your cart, our fulfillment team will randomly select a <strong data-start="67" data-end="87">HYPER VELOCE PRO</strong> or <strong data-start="91" data-end="113">VELOCE PRO CLIPPER</strong>in a random color when processing your order. Descriptions for both are below. To choose your color,<a href="https://thebarberplug.com/collections/cocco" target="_blank" rel="noopener"> click here to shop all Cocco products.</a></p>
+<h2><b>COCCO HYPER VELOCE PRO CLIPPER</b></h2>
+<p class="p1"><strong>PROFESSIONAL HIGH TORQUE BRUSHLESS DC MOTOR (Version 2)</strong></p>
+<p class="p1">Our improved world-class brushless DC motor delivers ultra-smooth unmatched power, low noise, and longevity for an ultimate cutting experience</p>
+<p class="p1"><strong>LONG LASTING FAST CHARGING LITHIUM-ION BATTERY</strong></p>
+<p class="p1">Lithium-ion battery charges to full charge in 3 hours and provides 2 hours of run time, allowing continuous usage for busy days. The blue light will blink while charging is in process. Once fully charged, the battery indicator illuminates to a solid blue, and you are ready to go!</p>
+<p class="p1"><strong>DIGITAL GAP™ GRAPHENE TAPER BLADE</strong></p>
+<p class="p1">The HYPER VELOCE PRO CLIPPER features a world-class Digital Gap™ Graphene Taper Blade with an integrated skin protection system. The graphene blade provides natural lubrication, low friction, and temperature during continuous use. The graphene blade stays sharper and cooler longer and delivers a smooth, effortless cutting experience.</p>
+<p class="p1"><strong>ADJUSTABLE BLADE + PREMIUM GUARDS FOR VERSATILE STYLING</strong></p>
+<p class="p1">The HYPER VELOCE PRO CLIPPER features 5 levels of blade adjustment from 0 to 0.6mm and 8 sizes of detachable guards 1.5 mm, 3 mm, 4.8 mm, 6 mm, 10 mm, 13 mm, 16 mm, and 19 mm, ideal to dial in the precise length every time for the perfect cut.</p>
+<p class="p1"><strong>HYPER VELOCE PRO CLIPPER + SPECIAL DESIGN</strong></p>
+<p class="p1">The HYPER VELOCE PRO CLIPPER features all-metal aluminum alloy housing with ultra-lightweight technology, making it ideal for professional use. The special design gives better visual while cutting, which helps to get precision results every time.</p>
+<h4>
+<b> </b><b>COCCO HYPER VELOCE PRO CLIPPER</b>
+</h4>
+<ul>
+<li>NEW Limited Edition Color</li>
+<li>NEW Design &amp; Comfortable Grip with easy power on/off thumb-shift</li>
+<li>Digital Gap™ Ambassador Graphene Taper Blade Pre-Installed</li>
+<li>Base Charging Station (<strong>NOT INCLUDED IN COLORS WHITE &amp; GREY)</strong>
+</li>
+<li>Digital Gap™ Technology</li>
+<li>Set of 8 Cocco Premium Guards</li>
+</ul>
+<h2><b>COCCO HYPER VELOCE PRO CLIPPER</b></h2>
+<p class="p1"><span class="s1"><strong>PROFESSIONAL HIGH TORQUE BRUSHLESS DC MOTOR (Version 2)</strong></span></p>
+<p class="p1"><span class="s1">Our improved world-class brushless DC motor delivers ultra-smooth unmatched power, low noise, and longevity for an ultimate cutting experience</span></p>
+<p class="p1"><span class="s1"><strong>LONG LASTING FAST CHARGING LITHIUM-ION BATTERY</strong></span></p>
+<p class="p1"><span class="s1">Lithium-ion battery charges to full charge in 3 hours and provides 2 hours of run time, allowing continuous usage for busy days. The blue light will blink while charging is in process. Once fully charged, the battery indicator illuminates to a solid blue, and you are ready to go!</span></p>
+<p class="p1"><span class="s1"><strong>DIGITAL GAP™ GRAPHENE TAPER BLADE</strong></span></p>
+<p class="p1"><span class="s1">The VELOCE PRO CLIPPER features a world-class Digital Gap™ Graphene Taper Blade with an integrated skin protection system. The graphene blade provides natural lubrication, low friction, and temperature during continuous use. The graphene blade stays sharper and cooler longer and delivers a smooth, effortless cutting experience.</span></p>
+<p class="p1"><span class="s1"><strong>ADJUSTABLE BLADE + PREMIUM GUARDS FOR VERSATILE STYLING</strong></span></p>
+<p class="p1"><span class="s1">The VELOCE PRO CLIPPER features 5 levels of blade adjustment from 0 to 0.6mm and 8 sizes of detachable guards 1.5 mm, 3 mm, 4.8 mm, 6 mm, 10 mm, 13 mm, 16 mm, and 19 mm, ideal to dial in the precise length every time for the perfect cut.</span></p>
+<p class="p1"><span class="s1"><strong>COCCO VELOCE PRO CLIPPER + SPECIAL DESIGN</strong></span></p>
+<p class="p1"><span class="s1">The VELOCE PRO CLIPPER features all-metal aluminum alloy housing with ultra-lightweight technology, making it ideal for professional use. The special design gives better visual while cutting, which helps to get precision results every time.</span></p>
+<p class="p2"><span class="s1"><strong> COCCO VELOCE PRO CLIPPER</strong></span></p>
+<ul class="ul1">
+<li class="li3"><span class="s1">NEW Limited Edition Color</span></li>
+<li class="li3"><span class="s1">NEW Design &amp; Comfortable Grip with easy power on/off thumb-shift</span></li>
+<li class="li3"><span class="s1">Digital Gap™ Ambassador Graphene Taper Blade Pre-Installed</span></li>
+<li class="li3"><span class="s1">Digital Gap™ Technology</span></li>
+<li class="li3"><span class="s1">Black Base Charging Station</span></li>
+<li class="li3"><span class="s1">Set of 8 Cocco Premium Guards</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8835063054572</id>
+      <title>Default Title</title>
+      <s:price currency="USD">155.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8775247626476</id>
+    <published>2025-01-17T12:44:44-06:00</published>
+    <updated>2025-01-17T12:44:44-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cocco-mobile-barber-station-backpack"/>
+    <title>Cocco Mobile Barber Station Backpack</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/FullSizeRender_8f97e546-73df-4ce1-a5cd-d3e41d492c55.jpg?v=1737139487"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            99.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Mobile Barber Station is the ultimate travel companion for barbers on the move. With multiple pockets and compartments, it keeps all your tools organized, from clippers to combs. Its sleek, hard shell provides superior protection, while the lay-flat design allows easy access to everything inside. A TSA-approved lock ensures your gear remains secure, and the built-in portable charger keeps your devices powered throughout the day. Designed for convenience and style, this backpack has everything you need to stay sharp wherever your work takes you.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Cocco</s:tag>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8775247626476</id>
+      <title>Default Title</title>
+      <s:price currency="USD">99.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8048756752620</id>
+    <published>2024-10-13T23:54:56-05:00</published>
+    <updated>2024-10-13T23:54:56-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cocco-hyper-veloce-pro-combo"/>
+    <title>Cocco Hyper Veloce Pro Combo</title>
+    <s:type>Cocco Combo</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/5_9532c94d-3a48-4cde-80c8-b50b7a5669b8.png?v=1737400156"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>Cocco Combo<br>
+        <strong>Price: </strong>
+            390.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>This listing incudes two products. One Cocco clipper and one trimmer. </p>
+<h3>Clipper Description</h3>
+<div>
+<p class="p1"><strong>PROFESSIONAL HIGH TORQUE BRUSHLESS DC MOTOR (Version 2)</strong></p>
+<p class="p1">Our improved world-class brushless DC motor delivers ultra-smooth unmatched power, low noise, and longevity for an ultimate cutting experience</p>
+<p class="p1"><strong>LONG LASTING FAST CHARGING LITHIUM-ION BATTERY</strong></p>
+<p class="p1">Lithium-ion battery charges to full charge in 3 hours and provides 2 hours of run time, allowing continuous usage for busy days. The blue light will blink while charging is in process. Once fully charged, the battery indicator illuminates to a solid blue, and you are ready to go!</p>
+<p class="p1"><strong>DIGITAL GAP™ GRAPHENE TAPER BLADE</strong></p>
+<p class="p1">The HYPER VELOCE PRO CLIPPER features a world-class Digital Gap™ Graphene Taper Blade with an integrated skin protection system. The graphene blade provides natural lubrication, low friction, and temperature during continuous use. The graphene blade stays sharper and cooler longer and delivers a smooth, effortless cutting experience.</p>
+<p class="p1"><strong>ADJUSTABLE BLADE + PREMIUM GUARDS FOR VERSATILE STYLING</strong></p>
+<p class="p1">The HYPER VELOCE PRO CLIPPER features 5 levels of blade adjustment from 0 to 0.6mm and 8 sizes of detachable guards 1.5 mm, 3 mm, 4.8 mm, 6 mm, 10 mm, 13 mm, 16 mm, and 19 mm, ideal to dial in the precise length every time for the perfect cut.</p>
+<p class="p1"><strong>HYPER VELOCE PRO CLIPPER + SPECIAL DESIGN</strong></p>
+<p class="p1">The HYPER VELOCE PRO CLIPPER features all-metal aluminum alloy housing with ultra-lightweight technology, making it ideal for professional use. The special design gives better visual while cutting, which helps to get precision results every time.</p>
+<h4><strong>COCCO HYPER VELOCE PRO CLIPPER</strong></h4>
+<ul>
+<li>NEW Limited Edition Color</li>
+<li>NEW Design &amp; Comfortable Grip with easy power on/off thumb-shift</li>
+<li>Digital Gap™ Ambassador Graphene Taper Blade Pre-Installed</li>
+<li>Digital Gap™ Technology</li>
+<li>Color Matched Base Charging Station</li>
+<li>Set of 8 Cocco Premium Guards</li>
+</ul>
+<p> </p>
+<h3>Trimmer Description</h3>
+<div>
+<p><strong>PROFESSIONAL HIGH TORQUE BRUSHLESS DC MOTOR (Version 2)</strong></p>
+<p>Our improved world-class brushless DC motor delivers ultra-smooth unmatched power, low noise, and longevity for an ultimate cutting experience</p>
+<p><strong>LONG LASTING FAST CHARGING LITHIUM-ION BATTERY</strong></p>
+<p>Lithium-ion battery charges to full charge in 3 hours and provides 2 hours of run time, allowing continuous usage for busy days. The blue light will blink while charging is in process. Once fully charged, the battery indicator illuminates to a solid blue, and you are ready to go!</p>
+<p><strong>DIGITAL GAP™ AMBASSADOR DLC BLADE FOR DETAILING AND OUTLINING</strong></p>
+<p>Cocco Hyper Veloce Pro Trimmer features a world-class Digital Gap™ Ambassador DLC Blade with an integrated skin protection system. The Digital Gap™ Ambassador DLC Blade provides superior performance with touch-and-go lining.</p>
+<p><strong>COCCO HYPER VELOCE PRO TRIMMER + SPECIAL DESIGN</strong></p>
+<p>The HYPER VELOCE PRO Trimmer features all-metal aluminum alloy housing with ultra-lightweight technology, making it ideal for professional use. The special design gives better visuals while cutting, which helps to get precision results every time.</p>
+<p><strong>COCCO HYPER VELOCE PRO TRIMMER</strong></p>
+<ul>
+<li>NEW Limited Edition Color</li>
+<li>NEW Design &amp; Comfortable Grip with easy power on/off thumb-shift</li>
+<li>Digital Gap™ Ambassador DLC Blade Pre-Installed</li>
+<li>Digital Gap™ Technology</li>
+<li>Color Matched Base Charging Station</li>
+<li>
+<a href="https://www.coccohairpro.com/digital-gap-ambassador-graphene-blade.html"><em>add</em></a><span> </span>an Digital Gap™ Ambassador Graphene Trimmer Blade (not included. sold separately) </li>
+</ul>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Cocco</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8048756752620</id>
+      <title>Red</title>
+      <s:price currency="USD">390.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8048756752620</id>
+      <title>Orange</title>
+      <s:price currency="USD">390.00</s:price>
+      <s:sku>67465c971734a</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8048756752620</id>
+      <title>Yellow</title>
+      <s:price currency="USD">390.00</s:price>
+      <s:sku>67465c97eb6b1</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8048756752620</id>
+      <title>Green</title>
+      <s:price currency="USD">390.00</s:price>
+      <s:sku>67465c96467a3</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8048756752620</id>
+      <title>Blue</title>
+      <s:price currency="USD">390.00</s:price>
+      <s:sku>67465c956573c</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686383071468</id>
+    <published>2024-10-11T02:02:02-05:00</published>
+    <updated>2024-10-11T02:02:02-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cocco-impacto-shaver"/>
+    <title>Cocco Impacto Shaver</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-5330.jpg?v=1728630269"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            99.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<h2><b>COCCO HYPER VELOCE PRO TRIMMER</b></h2>
+<p><strong>PROFESSIONAL HIGH TORQUE BRUSHLESS DC MOTOR (Version 2)</strong></p>
+<p>Our improved world-class brushless DC motor delivers ultra-smooth unmatched power, low noise, and longevity for an ultimate cutting experience</p>
+<p><strong>LONG LASTING FAST CHARGING LITHIUM-ION BATTERY</strong></p>
+<p>Lithium-ion battery charges to full charge in 3 hours and provides 2 hours of run time, allowing continuous usage for busy days. The blue light will blink while charging is in process. Once fully charged, the battery indicator illuminates to a solid blue, and you are ready to go!</p>
+<p><strong>DIGITAL GAP™ AMBASSADOR DLC BLADE FOR DETAILING AND OUTLINING</strong></p>
+<p>Cocco Hyper Veloce Pro Trimmer features a world-class Digital Gap™ Ambassador DLC Blade with an integrated skin protection system. The Digital Gap™ Ambassador DLC Blade provides superior performance with touch-and-go lining.</p>
+<p><strong>COCCO HYPER VELOCE PRO TRIMMER + SPECIAL DESIGN</strong></p>
+<p>The HYPER VELOCE PRO Trimmer features all-metal aluminum alloy housing with ultra-lightweight technology, making it ideal for professional use. The special design gives better visuals while cutting, which helps to get precision results every time.</p>
+<p><strong>COCCO HYPER VELOCE PRO TRIMMER</strong></p>
+<ul>
+<li>NEW Limited Edition Color</li>
+<li>NEW Design &amp; Comfortable Grip with easy power on/off thumb-shift</li>
+<li>Digital Gap™ Ambassador DLC Blade Pre-Installed</li>
+<li>Digital Gap™ Technology</li>
+<li>Color Matched Base Charging Station</li>
+<li>Digital Gap™ Ambassador Graphene Trimmer Blade</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Cocco</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686383071468</id>
+      <title>Grey</title>
+      <s:price currency="USD">99.00</s:price>
+      <s:sku>67465c8429bfc</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686383071468</id>
+      <title>Gold</title>
+      <s:price currency="USD">99.00</s:price>
+      <s:sku>67465c8353d81</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686383071468</id>
+      <title>Black</title>
+      <s:price currency="USD">99.00</s:price>
+      <s:sku>67465c8259e00</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686383071468</id>
+      <title>White</title>
+      <s:price currency="USD">99.00</s:price>
+      <s:sku>67465c84eec40</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8672487637228</id>
+    <published>2024-09-23T10:28:51-05:00</published>
+    <updated>2024-09-23T10:28:51-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cocco-veloce-pro-clipper"/>
+    <title>Cocco Veloce Pro Clipper</title>
+    <s:type>Cocco Clipper</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-1737.png?v=1705681476"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>Cocco Clipper<br>
+        <strong>Price: </strong>
+            160.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<h2><b>COCCO HYPER VELOCE PRO CLIPPER</b></h2>
+<p class="p1"><span class="s1"><strong>PROFESSIONAL HIGH TORQUE BRUSHLESS DC MOTOR (Version 2)</strong></span></p>
+<p class="p1"><span class="s1">Our improved world-class brushless DC motor delivers ultra-smooth unmatched power, low noise, and longevity for an ultimate cutting experience</span></p>
+<p class="p1"><span class="s1"><strong>LONG LASTING FAST CHARGING LITHIUM-ION BATTERY</strong></span></p>
+<p class="p1"><span class="s1">Lithium-ion battery charges to full charge in 3 hours and provides 2 hours of run time, allowing continuous usage for busy days. The blue light will blink while charging is in process. Once fully charged, the battery indicator illuminates to a solid blue, and you are ready to go!</span></p>
+<p class="p1"><span class="s1"><strong>DIGITAL GAP™ GRAPHENE TAPER BLADE</strong></span></p>
+<p class="p1"><span class="s1">The VELOCE PRO CLIPPER features a world-class Digital Gap™ Graphene Taper Blade with an integrated skin protection system. The graphene blade provides natural lubrication, low friction, and temperature during continuous use. The graphene blade stays sharper and cooler longer and delivers a smooth, effortless cutting experience.</span></p>
+<p class="p1"><span class="s1"><strong>ADJUSTABLE BLADE + PREMIUM GUARDS FOR VERSATILE STYLING</strong></span></p>
+<p class="p1"><span class="s1">The VELOCE PRO CLIPPER features 5 levels of blade adjustment from 0 to 0.6mm and 8 sizes of detachable guards 1.5 mm, 3 mm, 4.8 mm, 6 mm, 10 mm, 13 mm, 16 mm, and 19 mm, ideal to dial in the precise length every time for the perfect cut.</span></p>
+<p class="p1"><span class="s1"><strong>COCCO VELOCE PRO CLIPPER + SPECIAL DESIGN</strong></span></p>
+<p class="p1"><span class="s1">The VELOCE PRO CLIPPER features all-metal aluminum alloy housing with ultra-lightweight technology, making it ideal for professional use. The special design gives better visual while cutting, which helps to get precision results every time.</span></p>
+<p class="p2"><span class="s1"><strong> COCCO VELOCE PRO CLIPPER</strong></span></p>
+<ul class="ul1">
+<li class="li3"><span class="s1">NEW Limited Edition Color</span></li>
+<li class="li3"><span class="s1">NEW Design &amp; Comfortable Grip with easy power on/off thumb-shift</span></li>
+<li class="li3"><span class="s1">Digital Gap™ Ambassador Graphene Taper Blade Pre-Installed</span></li>
+<li class="li3"><span class="s1">Digital Gap™ Technology</span></li>
+<li class="li3"><span class="s1">Black Base Charging Station</span></li>
+<li class="li3"><span class="s1">Set of 8 Cocco Premium Guards</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Cocco</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8672487637228</id>
+      <title>White</title>
+      <s:price currency="USD">160.00</s:price>
+      <s:sku>67465ca754be4</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8672487637228</id>
+      <title>Gold</title>
+      <s:price currency="USD">160.00</s:price>
+      <s:sku>67465ca5dfae7</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8672487637228</id>
+      <title>Grey</title>
+      <s:price currency="USD">160.00</s:price>
+      <s:sku>67465ca699872</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8672487637228</id>
+      <title>Black</title>
+      <s:price currency="USD">160.00</s:price>
+      <s:sku>67465ca509d26</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8672484819180</id>
+    <published>2024-09-23T10:24:13-05:00</published>
+    <updated>2024-09-23T10:24:13-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cocco-veloce-pro-trimmer"/>
+    <title>Cocco Veloce Pro Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/FullSizeRender_95dacf63-5408-4f88-b26a-b4c74d24a8f1.jpg?v=1737399554"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            169.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<h2><b>COCCO VELOCE PRO TRIMMER</b></h2>
+<p><span class="s1"><strong>PROFESSIONAL HIGH TORQUE BRUSHLESS DC MOTOR (Version 2)</strong></span></p>
+<p class="p2"><span class="s1">Our improved world-class brushless DC motor delivers ultra-smooth unmatched power, low noise, and longevity for an ultimate cutting experience</span></p>
+<p class="p2"><span class="s1"><strong>LONG LASTING FAST CHARGING LITHIUM-ION BATTERY</strong></span></p>
+<p class="p2"><span class="s1">Lithium-ion battery charges to full charge in 3 hours and provides 2 hours of run time, allowing continuous usage for busy days. The blue light will blink while charging is in process. Once fully charged, the battery indicator illuminates to a solid blue, and you are ready to go!</span></p>
+<p class="p2"><span class="s1"><strong>DIGITAL GAP™ AMBASSADOR DLC BLADE FOR DETAILING AND OUTLINING</strong></span></p>
+<p class="p2"><span class="s1">Cocco Veloce Pro Trimmer features a world-class Digital Gap™ Ambassador DLC Blade with an integrated skin protection system. The Digital Gap™ Ambassador DLC Blade provides superior performance with touch-and-go lining.</span></p>
+<p class="p2"><span class="s1"><strong>COCCO VELOCE PRO TRIMMER + SPECIAL DESIGN</strong></span></p>
+<p class="p2"><span class="s1">The Cocco Veloce Pro Trimmer features all-metal aluminum alloy housing with ultra-lightweight technology, making it ideal for professional use. The special design gives better visuals while cutting, which helps to get precision results every time.</span></p>
+<p class="p2"><span class="s1"><strong>COCCO VELOCE PRO TRIMMER</strong></span></p>
+<ul class="ul1">
+<li class="li3"><span class="s1">NEW Limited Edition Color</span></li>
+<li class="li3"><span class="s1">NEW Design &amp; Comfortable Grip with easy power on/off thumb-shift</span></li>
+<li class="li3"><span class="s1">Digital Gap™ Ambassador DLC Blade Pre-Installed</span></li>
+<li class="li3"><span class="s1">Digital Gap™ Technology</span></li>
+<li class="li3">
+<span class="s1">Black </span>Base Charging Station</li>
+<li class="li3">
+<span class="s2"><em> </em><a href="https://www.coccohairpro.com/digital-gap-ambassador-graphene-blade.html"><span class="s3"><em>add</em></span></a></span><span class="s1"><span> </span>an Digital Gap™ Ambassador Graphene Trimmer Blade (not included. sold separately) </span>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Cocco</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8672484819180</id>
+      <title>Gold</title>
+      <s:price currency="USD">169.95</s:price>
+      <s:sku>67465c964cf8f</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8672484819180</id>
+      <title>Gray</title>
+      <s:price currency="USD">169.95</s:price>
+      <s:sku>67465c9704c1b</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8672484819180</id>
+      <title>White</title>
+      <s:price currency="USD">169.95</s:price>
+      <s:sku>67465c97d9e99</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8672484819180</id>
+      <title>Black</title>
+      <s:price currency="USD">169.95</s:price>
+      <s:sku>67465c9593bfe</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8647846428908</id>
+    <published>2024-09-02T17:57:53-05:00</published>
+    <updated>2024-09-02T17:57:53-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cocco-digital-gap%E2%84%A2-ambassador-dlc-trimmer-blade"/>
+    <title>COCCO DIGITAL GAP™ AMBASSADOR DLC TRIMMER BLADE</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-4391.webp?v=1725317879"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            64.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8647846428908</id>
+      <title>Default Title</title>
+      <s:price currency="USD">64.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8647846166764</id>
+    <published>2024-09-02T17:56:47-05:00</published>
+    <updated>2024-09-02T17:56:47-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cocco-digital-gap%E2%84%A2-ambassador-graphene-trimmer-blade-1"/>
+    <title>COCCO DIGITAL GAP™ AMBASSADOR GRAPHENE TRIMMER BLADE</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-4390.webp?v=1725317811"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            49.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8647846166764</id>
+      <title>Default Title</title>
+      <s:price currency="USD">49.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8647846068460</id>
+    <published>2024-09-02T17:56:00-05:00</published>
+    <updated>2024-09-02T17:56:00-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cocco-digital-gap%E2%84%A2-ambassador-graphene-trimmer-blade"/>
+    <title>COCCO DIGITAL GAP™ AMBASSADOR GRAPHENE TRIMMER BLADE</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-4389.webp?v=1725317764"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            89.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8647846068460</id>
+      <title>Default Title</title>
+      <s:price currency="USD">89.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7936835289324</id>
+    <published>2023-06-19T12:11:22-05:00</published>
+    <updated>2023-06-19T12:11:22-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cocco-hyper-veloce-pro-trimmer"/>
+    <title>Cocco Hyper Veloce Pro Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-4388.png?v=1725317661"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            179.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<h2><b>COCCO HYPER VELOCE PRO TRIMMER</b></h2>
+<p><strong>PROFESSIONAL HIGH TORQUE BRUSHLESS DC MOTOR (Version 2)</strong></p>
+<p>Our improved world-class brushless DC motor delivers ultra-smooth unmatched power, low noise, and longevity for an ultimate cutting experience</p>
+<p><strong>LONG LASTING FAST CHARGING LITHIUM-ION BATTERY</strong></p>
+<p>Lithium-ion battery charges to full charge in 3 hours and provides 2 hours of run time, allowing continuous usage for busy days. The blue light will blink while charging is in process. Once fully charged, the battery indicator illuminates to a solid blue, and you are ready to go!</p>
+<p><strong>DIGITAL GAP™ AMBASSADOR DLC BLADE FOR DETAILING AND OUTLINING</strong></p>
+<p>Cocco Hyper Veloce Pro Trimmer features a world-class Digital Gap™ Ambassador DLC Blade with an integrated skin protection system. The Digital Gap™ Ambassador DLC Blade provides superior performance with touch-and-go lining.</p>
+<p><strong>COCCO HYPER VELOCE PRO TRIMMER + SPECIAL DESIGN</strong></p>
+<p>The HYPER VELOCE PRO Trimmer features all-metal aluminum alloy housing with ultra-lightweight technology, making it ideal for professional use. The special design gives better visuals while cutting, which helps to get precision results every time.</p>
+<p><strong>COCCO HYPER VELOCE PRO TRIMMER</strong></p>
+<ul>
+<li>NEW Limited Edition Color</li>
+<li>NEW Design &amp; Comfortable Grip with easy power on/off thumb-shift</li>
+<li>Digital Gap™ Ambassador DLC Blade Pre-Installed</li>
+<li>Digital Gap™ Technology</li>
+<li>Color Matched Base Charging Station</li>
+<li>Digital Gap™ Ambassador Graphene Trimmer Blade</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Cocco</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7936835289324</id>
+      <title>Yellow</title>
+      <s:price currency="USD">179.99</s:price>
+      <s:sku>67465c841c140</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7936835289324</id>
+      <title>Green</title>
+      <s:price currency="USD">179.99</s:price>
+      <s:sku>67465c81b7176</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7936835289324</id>
+      <title>Blue</title>
+      <s:price currency="USD">179.99</s:price>
+      <s:sku>67465c80e91de</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7936835289324</id>
+      <title>Orange</title>
+      <s:price currency="USD">179.99</s:price>
+      <s:sku>67465c827d7b4</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7936835289324</id>
+      <title>Red</title>
+      <s:price currency="USD">179.99</s:price>
+      <s:sku>67465c834939a</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7936834502892</id>
+    <published>2023-06-19T12:06:55-05:00</published>
+    <updated>2023-06-19T12:06:55-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cocco-hyper-veloce-pro-clipper"/>
+    <title>Cocco Hyper Veloce Pro Clipper</title>
+    <s:type>Cocco Clipper</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/2_5bc39c73-8b8a-4b83-a069-0dc7159e1559.png?v=1737400311"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>Cocco Clipper<br>
+        <strong>Price: </strong>
+            190.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<h2 data-mce-fragment="1"><b data-mce-fragment="1">COCCO HYPER VELOCE PRO CLIPPER</b></h2>
+<p class="p1"><strong>PROFESSIONAL HIGH TORQUE BRUSHLESS DC MOTOR (Version 2)</strong></p>
+<p class="p1">Our improved world-class brushless DC motor delivers ultra-smooth unmatched power, low noise, and longevity for an ultimate cutting experience</p>
+<p class="p1"><strong>LONG LASTING FAST CHARGING LITHIUM-ION BATTERY</strong></p>
+<p class="p1">Lithium-ion battery charges to full charge in 3 hours and provides 2 hours of run time, allowing continuous usage for busy days. The blue light will blink while charging is in process. Once fully charged, the battery indicator illuminates to a solid blue, and you are ready to go!</p>
+<p class="p1"><strong>DIGITAL GAP™ GRAPHENE TAPER BLADE</strong></p>
+<p class="p1">The HYPER VELOCE PRO CLIPPER features a world-class Digital Gap™ Graphene Taper Blade with an integrated skin protection system. The graphene blade provides natural lubrication, low friction, and temperature during continuous use. The graphene blade stays sharper and cooler longer and delivers a smooth, effortless cutting experience.</p>
+<p class="p1"><strong>ADJUSTABLE BLADE + PREMIUM GUARDS FOR VERSATILE STYLING</strong></p>
+<p class="p1">The HYPER VELOCE PRO CLIPPER features 5 levels of blade adjustment from 0 to 0.6mm and 8 sizes of detachable guards 1.5 mm, 3 mm, 4.8 mm, 6 mm, 10 mm, 13 mm, 16 mm, and 19 mm, ideal to dial in the precise length every time for the perfect cut.</p>
+<p class="p1"><strong>HYPER VELOCE PRO CLIPPER + SPECIAL DESIGN</strong></p>
+<p class="p1">The HYPER VELOCE PRO CLIPPER features all-metal aluminum alloy housing with ultra-lightweight technology, making it ideal for professional use. The special design gives better visual while cutting, which helps to get precision results every time.</p>
+<h4>
+<b> </b><b>COCCO HYPER VELOCE PRO CLIPPER</b>
+</h4>
+<ul>
+<li>NEW Limited Edition Color</li>
+<li>NEW Design &amp; Comfortable Grip with easy power on/off thumb-shift</li>
+<li>Digital Gap™ Ambassador Graphene Taper Blade Pre-Installed</li>
+<li>Base Charging Station (<strong>NOT INCLUDED IN COLORS WHITE &amp; GREY)</strong>
+</li>
+<li>Digital Gap™ Technology</li>
+<li>Set of 8 Cocco Premium Guards</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Cocco</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7936834502892</id>
+      <title>Yellow</title>
+      <s:price currency="USD">190.00</s:price>
+      <s:sku>67465ca65ce22</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7936834502892</id>
+      <title>Orange</title>
+      <s:price currency="USD">190.00</s:price>
+      <s:sku>67465ca4a4689</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7936834502892</id>
+      <title>Blue</title>
+      <s:price currency="USD">190.00</s:price>
+      <s:sku>67465ca2e268b</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7936834502892</id>
+      <title>Green</title>
+      <s:price currency="USD">190.00</s:price>
+      <s:sku>67465ca3ab539</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7936834502892</id>
+      <title>Red</title>
+      <s:price currency="USD">190.00</s:price>
+      <s:sku>67465ca5888b1</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

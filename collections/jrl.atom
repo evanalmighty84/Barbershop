@@ -1,0 +1,1260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/jrl.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2025-07-17T18:09:21-05:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/8968037597420</id>
+    <published>2025-07-17T18:09:21-05:00</published>
+    <updated>2025-07-17T18:09:21-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-professional-x-lamborghini-diamante-cordless-set"/>
+    <title>JRL Professional X Lamborghini Diamante Cordless Clipper and Trimmer Combo (PREORDER)</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-1597.png?v=1752794030"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            399.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_JRL</s:tag>
+    <s:tag>JRL</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8968037597420</id>
+      <title>Yellow</title>
+      <s:price currency="USD">399.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8968037597420</id>
+      <title>Black</title>
+      <s:price currency="USD">399.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8428314296556</id>
+    <published>2025-05-26T15:24:27-05:00</published>
+    <updated>2025-05-26T15:24:27-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-ghost-clipper-trimmer-shaver-combo"/>
+    <title>JRL Ghost Clipper Trimmer &amp; Shaver Combo</title>
+    <s:type>JRL Combo</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-9596.png?v=1717718174"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>JRL Combo<br>
+        <strong>Price: </strong>
+            425.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2 data-sourcepos="3:1-3:73" data-mce-fragment="1"><span style="color: #ff2a00;">This is a PREORDER Item.</span></h2>
+<p><span style="color: #ff2a00;">Secure your JRL Ghost Combo now for anticipated shipping in late summer 2024 <em>(subject to change | updates will be provided if this occurs)</em>. Expect a tracking number via email beforehand. We do this to clear our fulfillment queue. However, please note that this doesn't signify shipment. A confirmation email will be sent once your order ships. Kindly refrain from multiple update requests, as we will not have any updates for you until mid-late summer. </span></p>
+<p><span style="color: #ff2a00;">Shipment of your in-stock items may be delayed until your pre-order item is ready for shipping. To ensure faster delivery of your in-stock items, we recommend making two separate orders - one for your pre-order items and one for your in-stock items.</span></p>
+<p><span style="color: #ff2a00;" data-mce-fragment="1">When choosing "Pick Up" during checkout, expect an email notification once your order is prepared, anticipated for late summer 2024.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8428314296556</id>
+      <title>Default Title</title>
+      <s:price currency="USD">425.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8879138603244</id>
+    <published>2025-04-16T12:01:13-05:00</published>
+    <updated>2025-04-16T12:01:13-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-ghost-trimmer"/>
+    <title>JRL Ghost Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/2020T-W_d5d30b45-631c-4c21-b61c-3283121e855a_900x_jpg.webp?v=1744822855"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            145.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="card__header">
+<h2 class="card__title heading h3">JRL Professional Ghost Cordless Hair Trimmer (2020T-W)</h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<p><span><strong>Features &amp; Benefits</strong></span>:</p>
+<ul>
+<li><strong>Patented Onyx EZ-GAP M Blade Ensures Clean, Flawless Zero Gaps Every Time</strong></li>
+<li>
+<strong>Patented Smart-Clip Technology<span> </span></strong>Trimmer senses blade resistance and revs up the motor speed, so the Trimmer never drags or stalls trimmer will not drag or stall</li>
+<li><strong>3.5 Hours Run Time</strong></li>
+<li><strong>8200 Revolutions Per Minute</strong></li>
+<li><strong>Superior Motor Lasts Up to 1,000 Hours</strong></li>
+<li>
+<strong><span>360˚ Exposed Ultra Sharp T-Blade </span></strong><span>Ideal for lining, designing and dry shaving allowing barbers to cut </span><span>trouble-free</span>
+</li>
+<li><span>Comes with charging dock</span></li>
+</ul>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8879138603244</id>
+      <title>Default Title</title>
+      <s:price currency="USD">145.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8698202521836</id>
+    <published>2024-10-25T12:03:56-05:00</published>
+    <updated>2024-10-25T12:03:56-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-fine-mist-spray-bottle"/>
+    <title>JRL Fine Mist Spray Bottle</title>
+    <s:type>JRL Accessory</s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Screenshot2024-10-25at12.02.27PM.png?v=1729875817"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong>JRL Accessory<br>
+        <strong>Price: </strong>
+            3.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul>
+<li>
+<p>Plastic water bottle with ultra fine mist sprayer</p>
+</li>
+<li>
+<p><span>Lightweight</span></p>
+</li>
+<li>
+<p>5 Oz. Reservoir</p>
+</li>
+<li>
+<p>Color: White</p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8698202521836</id>
+      <title>Default Title</title>
+      <s:price currency="USD">3.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8698197082348</id>
+    <published>2024-10-25T11:56:22-05:00</published>
+    <updated>2024-10-25T11:56:22-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-large-hand-held-mirror"/>
+    <title>JRL Large Hand Held Mirror</title>
+    <s:type>JRL Accessory</s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Screenshot2024-10-25at11.55.04AM.png?v=1729875372"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong>JRL Accessory<br>
+        <strong>Price: </strong>
+            19.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul>
+<li>
+<p>Extra-large rectangular mirror with ergonomic handles</p>
+</li>
+<li>
+<p>Ideal for displaying the entire finished hairstyle</p>
+</li>
+<li>
+<p>Double Handle</p>
+</li>
+<li>
+<p>Color: White</p>
+</li>
+<li>
+<p>Size: <span>16"" x 9" </span></p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8698197082348</id>
+      <title>Default Title</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8698195312876</id>
+    <published>2024-10-25T11:53:54-05:00</published>
+    <updated>2024-10-25T11:53:54-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-professional-cutting-cape"/>
+    <title>JRL Professional Cutting Cape</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Screenshot2024-10-25at11.52.59AM.png?v=1729875448"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            15.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul data-rte-list="default">
+<li>
+<p class="">Lightweight</p>
+</li>
+<li>
+<p class="">One size fits most</p>
+</li>
+<li>
+<p class="">Water resistant polyester</p>
+</li>
+<li>
+<p class="">Velcro closure</p>
+</li>
+<li>
+<p class="">Color: Black</p>
+</li>
+</ul>
+<p class=""><strong>Care Suggestions:</strong></p>
+<ul data-rte-list="default">
+<li>
+<p class="">Machine wash cold water</p>
+</li>
+</ul>
+<ul data-rte-list="default">
+<li>
+<p class="">No bleach</p>
+</li>
+</ul>
+<ul data-rte-list="default">
+<li>
+<p class="">Drip dry</p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8698195312876</id>
+      <title>Default Title</title>
+      <s:price currency="USD">15.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8697194643692</id>
+    <published>2024-10-24T13:29:33-05:00</published>
+    <updated>2024-10-24T13:29:33-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-barber-comb-set"/>
+    <title>JRL Barber Comb Set</title>
+    <s:type>JRL Accessory</s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Screenshot2024-10-24at12.03.38PM.png?v=1729789487"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong>JRL Accessory<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul data-rte-list="default">
+<li>
+<p class="">ded one of each: Cutting Comb 7", Cutting Comb 7.3, Fine Cutting comb 7.4" Barber Blending Comb 9.6", and Recycled Leather Bag</p>
+</li>
+<li>
+<p class="">Patented fine teeth with flute design, helps lift the hair</p>
+</li>
+<li>
+<p class="">Comfortable anti-skid handle grip</p>
+</li>
+<li>
+<p class="">Long Term heat resistance, up to 464 F and excellent chemical resistance</p>
+</li>
+<li>
+<p class="">Light but strong</p>
+</li>
+<li>
+<p class="">Comfortable round teeth, soft to touch but strong and durable</p>
+</li>
+<li>
+<p class="">Made with ceramic technology, JRL combs eliminate static electricity, speed up the drying process and create a sleek, shiny result</p>
+</li>
+<li>
+<p class="">Color: Red</p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8697194643692</id>
+      <title>Default Title</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8696646893804</id>
+    <published>2024-10-24T12:02:23-05:00</published>
+    <updated>2024-10-24T12:02:23-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-professional-hair-clips"/>
+    <title>JRL Professional Hair Clips</title>
+    <s:type>JRL Accessory</s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Screenshot2024-10-23at1.49.43PM.png?v=1729709519"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong>JRL Accessory<br>
+        <strong>Price: </strong>
+            6.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul data-rte-list="default">
+<li>
+<p class="">Professional Hair Clips can grab and hold tight the smallest or the largest amount of hair</p>
+</li>
+<li>
+<p class="">Perfect during cutting, styling and applying treatment. The possibilities are endless.</p>
+</li>
+<li>
+<p class="">1 Pack (6 pcs)</p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_JRL</s:tag>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8696646893804</id>
+      <title>Default Title</title>
+      <s:price currency="USD">6.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8688530096364</id>
+    <published>2024-10-13T23:10:02-05:00</published>
+    <updated>2024-10-13T23:10:02-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-ghost-clipper"/>
+    <title>JRL Ghost Clipper</title>
+    <s:type>JRL Clipper</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-5418.webp?v=1728879047"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>JRL Clipper<br>
+        <strong>Price: </strong>
+            165.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<div class="card__header" data-mce-fragment="1">
+<h2 class="card__title heading h3" data-mce-fragment="1"><span>JRL Professional Ghost Cordless Clipper</span></h2>
+</div>
+<div class="card__section" data-mce-fragment="1">
+<div class="rte text--pull" data-mce-fragment="1">
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">F</strong><strong data-mce-fragment="1">eatures &amp; Benefits</strong></span>:</p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">Patented Reset IQ Charge Technology</strong>: A new way of charging that extends the battery life. This design will consistently charge to 100% even after extended use. 3 Hours For Regular Charging, 5 Hours for Reset IQ Charging.</li>
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">Patented Smart-Clip Technology</strong>: Clipper senses blade resistance and revs up the motor speed, therefore clipper will never drag or stall. Guarantees a smooth even cut every time.</li>
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">Constant power</strong>: 2-Adjustment speeds for cutting versatility, 6,000 &amp; 7,500 RPM and maintains speeds during run time.</li>
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">Equipped with Onyx Fade Precision blade</strong>: Helps get the fresh fade look, Max. length: 3.5mm</li>
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">Quiet Motor</strong>: Creates a quiet work environment</li>
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">Max 5 hours run-time</strong>: <span data-mce-fragment="1">3 hours of charging produces 5 hours battery life</span>
+</li>
+<li data-mce-fragment="1">
+<span data-mce-fragment="1"><strong data-mce-fragment="1">Advanced lever locking feature</strong>: </span>5 Steady level locking adjustments with infinite variable control that maintains over long term use.</li>
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">Patented Cool blade technology</strong>: Special material keeps blade cool to the touch making blade cooler than most clippers in a 30-minute test. Blade is also interchangeable with most professional clipper brands.</li>
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">LED Display</strong>: LED display indicates remaining battery time in the current speed setting.</li>
+<li data-mce-fragment="1"><strong data-mce-fragment="1">Reset iQ charging dock is included</strong></li>
+</ul>
+<p data-mce-fragment="1"><strong data-mce-fragment="1"><span data-mce-fragment="1">Included Accessories</span>:</strong> </p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">1 Screwdriver</li>
+<li data-mce-fragment="1">1 Brush,</li>
+<li data-mce-fragment="1">1 Lubricant Oil</li>
+<li data-mce-fragment="1">1 Blade Protector</li>
+<li data-mce-fragment="1">10 Comb Guards (½#, 1#, 1-1/2#, 2#, 3#, 4#, 5#, 6#, 7#, 8#)</li>
+<li data-mce-fragment="1">1 U.S. Plug</li>
+</ul>
+<p data-mce-fragment="1"> </p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_JRL</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8688530096364</id>
+      <title>Default Title</title>
+      <s:price currency="USD">165.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7198594891963</id>
+    <published>2024-10-09T21:23:14-05:00</published>
+    <updated>2024-10-09T21:23:14-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-fresh-fade-2020-combo"/>
+    <title>Jrl Fresh Fade 2020 Combo</title>
+    <s:type>JRL Combo</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_a08761e8-b841-4191-8f53-bd0fd1a359ec.jpg?v=1666358770"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>JRL Combo<br>
+        <strong>Price: </strong>
+            250.00 - 285.99
+            <a href="https://thebarberplug.com/products/jrl-fresh-fade-2020-combo">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="product-block-list__item product-block-list__item--description" data-mce-fragment="1">
+<div class="card" data-mce-fragment="1">
+<div class="card__section" data-mce-fragment="1">
+<div class="rte text--pull" data-mce-fragment="1">
+<p class="product-meta__title heading h1" data-mce-fragment="1">Jrl FreshFade 2020C Clipper &amp; 2020T Trimmer Combo.</p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">JRL FreshFade 2020C Cordless Clipper</strong></p>
+<ul data-rte-list="default" data-mce-fragment="1">
+<li data-mce-fragment="1">Advanced Lever-locking Feature Maintains Lever Secure For Extended Use</li>
+<li data-mce-fragment="1">4 Hours Battery Life</li>
+<li data-mce-fragment="1">Revolutionary Cool Blade</li>
+<li data-mce-fragment="1">2-adjustable speeds for cutting versatility ( 6,000 &amp; 7,200 revolutions per minute)</li>
+<li data-mce-fragment="1">Quiet Motor</li>
+<li data-mce-fragment="1">Lithium Ion Battery</li>
+<li data-mce-fragment="1">Hanging Hook</li>
+<li data-mce-fragment="1">Patented Smart-Clip Technology</li>
+<li data-mce-fragment="1">Longer Cutting Range opens more, from 0.5-3.5mm</li>
+<li data-mce-fragment="1">
+<p class="" data-mce-fragment="1">Accessories: 1 Screwdriver, 1 Brush, 1 Lubricant Oil, 1 Blade Protector, 10 Comb Guards (½#, 1#, 1-1/2#, 2#, 3#, 4#, 5#, 6#, 7#, 8#), 1 US Plug</p>
+</li>
+</ul>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">JRL FreshFade 2020T Trimmer</strong></p>
+<ul data-rte-list="default" data-mce-fragment="1">
+<li data-mce-fragment="1">360° Exposed Ultra Sharp T shape blade</li>
+<li data-mce-fragment="1">Patented Smart-Clip Technology</li>
+<li data-mce-fragment="1">Cool Blade Technology: Blade stays cool and Sharp after extended use</li>
+<li data-mce-fragment="1">2 Hours battery life</li>
+<li data-mce-fragment="1">7,200 Revolutions Per Minute</li>
+<li data-mce-fragment="1">Superior Motor: 3 times more powerful on torsion than most trimmers on the market.</li>
+<li data-mce-fragment="1">Quiet Motor: Quiet motor, under 60dB, creates quiet working environment</li>
+<li data-mce-fragment="1">Global Universal Voltage</li>
+<li data-mce-fragment="1">Stainless Steel blade Ideal For lining designing and dry shaving</li>
+<li data-mce-fragment="1">Hanging Hook</li>
+<li data-mce-fragment="1">
+<p class="" data-mce-fragment="1">Accessories: 1 Screwdriver, 1 Brush, 1 Lubricant Oil, 1 Blade Protector, 1 US Plug</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="product-block-list__item product-block-list__item--trust" data-mce-fragment="1">
+<div class="card" data-mce-fragment="1">
+<div class="card__header card__header--flex" data-mce-fragment="1">
+<h2 class="card__title heading h3" data-mce-fragment="1"></h2>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_JRL</s:tag>
+    <s:tag>Combo</s:tag>
+    <s:tag>JRL</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7198594891963</id>
+      <title>Gold</title>
+      <s:price currency="USD">250.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7198594891963</id>
+      <title>Chrome</title>
+      <s:price currency="USD">285.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6946238857403</id>
+    <published>2024-09-21T23:20:21-05:00</published>
+    <updated>2024-09-21T23:20:21-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-freshfade-2020c-cordless-clipper"/>
+    <title>JRL Freshfade 2020C Cordless Clipper 2020C-G</title>
+    <s:type>JRL Clipper</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_dfdf1176-73d8-494f-8bcb-f083be8dfa27.jpg?v=1655061548"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>JRL Clipper<br>
+        <strong>Price: </strong>
+            165.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h3 class="page-product-heading" data-mce-fragment="1">Product Info</h3>
+<div class="rte" data-mce-fragment="1">
+<p data-mce-fragment="1"><strong data-mce-fragment="1"><span data-mce-fragment="1">New and Improved 2021 Version:</span></strong></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Advanced Lever-locking Feature Maintains Lever Secure For Extended Use</li>
+<li data-mce-fragment="1">4 Hours Battery Life</li>
+<li data-mce-fragment="1">Revolutionary Cool Blade</li>
+<li data-mce-fragment="1">2-adjustable speeds for cutting versatility ( 6,000 &amp; 7,200 revolutions per minute)</li>
+<li data-mce-fragment="1">Quiet Motor</li>
+<li data-mce-fragment="1">Lithium Ion Battery</li>
+<li data-mce-fragment="1">Hanging Hook</li>
+<li data-mce-fragment="1">Patented Smart-Clip Technology</li>
+<li data-mce-fragment="1">Longer Cutting Range opens more, from 0.5-3.5mm</li>
+</ul>
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">Accessories:</strong></span></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">1 Screwdriver</li>
+<li data-mce-fragment="1">1 Brush</li>
+<li data-mce-fragment="1">1 Lubricant Oil</li>
+<li data-mce-fragment="1">1 Blade Protector</li>
+<li data-mce-fragment="1">10 Comb Guards (½#, 1#, 1-1/2#, 2#, 3#, 4#, 5#, 6#, 7#, 8#)</li>
+<li data-mce-fragment="1">1 U.S. Plug</li>
+</ul>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_JRL</s:tag>
+    <s:tag>JRL</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6946238857403</id>
+      <title>Gold</title>
+      <s:price currency="USD">165.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6946238857403</id>
+      <title>Chrome</title>
+      <s:price currency="USD">165.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6946240266427</id>
+    <published>2024-09-21T23:19:43-05:00</published>
+    <updated>2024-09-21T23:19:43-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-freshfade-2020t-trimmers"/>
+    <title>JRL Freshfade 2020T Trimmers</title>
+    <s:type>JRL Trimmer</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_png_1522649641.png?v=1653435088"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>JRL Trimmer<br>
+        <strong>Price: </strong>
+            112.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<div class="card__header" data-mce-fragment="1">
+<h2 class="card__title heading h3" data-mce-fragment="1">JRL Professional FreshFade 2020T Cordless Trimmer</h2>
+</div>
+<div class="card__section" data-mce-fragment="1">
+<div class="rte text--pull" data-mce-fragment="1">
+<h4 data-mce-fragment="1">NEW AND IMPROVED 2021 VERSION</h4>
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">Features:</strong></span></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">360° Exposed Ultra Sharp T shape blade</li>
+<li data-mce-fragment="1">Patented Smart-Clip Technology</li>
+<li data-mce-fragment="1">Cool Blade Technology: Blade stays cool and Sharp after extended use</li>
+<li data-mce-fragment="1">2 Hours battery life</li>
+<li data-mce-fragment="1">7,200 Revolutions Per Minute</li>
+<li data-mce-fragment="1">Superior Motor: 3 times more powerful on torsion than most trimmers on the market.</li>
+<li data-mce-fragment="1">Quiet Motor: Quiet motor, under 60dB, creates quiet working environment</li>
+<li data-mce-fragment="1">Global Universal Voltage</li>
+<li data-mce-fragment="1">Stainless Steel blade Ideal For lining designing and dry shaving</li>
+<li data-mce-fragment="1">Hanging Hook</li>
+</ul>
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">Accessories: </strong></span></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">1 Screwdriver</li>
+<li data-mce-fragment="1">1 Brush</li>
+<li data-mce-fragment="1">1 Lubricant Oil</li>
+<li data-mce-fragment="1">1 Blade Protector</li>
+<li data-mce-fragment="1">1 U.S. Plug</li>
+</ul>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_JRL</s:tag>
+    <s:tag>JRL</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6946240266427</id>
+      <title>Gold</title>
+      <s:price currency="USD">112.99</s:price>
+      <s:sku>675f8d0c15e70</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6946240266427</id>
+      <title>Chrome</title>
+      <s:price currency="USD">112.99</s:price>
+      <s:sku>675f8d0b07fcd</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8633751896300</id>
+    <published>2024-09-21T23:18:39-05:00</published>
+    <updated>2024-09-21T23:18:39-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-ghost-clipper-trimmer-combo"/>
+    <title>JRL Ghost Clipper Trimmer Combo GH2401-1</title>
+    <s:type>JRL Combo</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-4745.png?v=1755017574"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>JRL Combo<br>
+        <strong>Price: </strong>
+            299.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul data-rte-list="default">
+<li>
+<p class=""><strong>Included one of each: 1 GHOST 2020C Clipper, 1 GHOST 2020T Trimmer w/ EZ-M GAP Blade, 2 Charging Dock, 1 Screwdriver, 1 Brush, 1 Lubricant Oil, 1 Blade Protector, 1 set of Comb Guards</strong></p>
+</li>
+</ul>
+<p> </p>
+<p>JRL PROFESSIONAL Ghost Collection Combo Clipper &amp; Trimmer</p>
+<p><strong>JRL Ghost Clipper: 2020C-B</strong></p>
+<p>Experience precision and power with the JRL Ghost Clipper. Featuring Patented Reset IQ Charge Technology, this innovative clipper extends battery life by consistently charging to 100% even after extended use. Choose between regular charging for 3 hours or Reset IQ charging for 5 hours. With Patented Smart-Clip Technology, the clipper detects blade resistance and adjusts motor speed to prevent dragging or stalling, ensuring a smooth and even cut every time.</p>
+<ul>
+<li>
+<strong>Constant Power:</strong><span> </span>Adjustable cutting speeds of 6,000 &amp; 7,500 RPM, maintaining performance throughout.</li>
+<li>
+<strong>Onyx Fade Precision Blade:</strong><span> </span>Achieve fresh fades with a maximum length of 3.5mm.</li>
+<li>
+<strong>Quiet Motor:</strong><span> </span>Operates quietly for a pleasant work environment.</li>
+<li>
+<strong>Long Battery Life:</strong><span> </span>3 hours of charging provides up to 5 hours of run time.</li>
+<li>
+<strong>Advanced Lever Locking Feature:</strong><span> </span>Offers 5 steady level locking adjustments with infinite control.</li>
+<li>
+<strong>Cool Blade Technology: </strong>Keeps blades cool to the touch, outperforming most clippers in a 30-minute test.</li>
+<li>
+<strong>LED Display:</strong><span> </span>Shows remaining battery time at the current speed setting.</li>
+</ul>
+<p><strong>JRL Ghost Trimmer: 2020T-B</strong></p>
+<p>The JRL Ghost Trimmer is engineered for precision and ease with a Patented Onyx EZ-GAP M Blade for clean, flawless zero gaps. Utilizing Smart-Clip Technology, the trimmer senses blade resistance, adjusting motor speed to prevent dragging or stalling.</p>
+<ul>
+<li>
+<strong>Impressive Run Time:</strong><span> </span>Offers up to 3.5 hours of use.</li>
+<li>
+<strong>High Performance: </strong>The 8200 RPM motor provides powerful and consistent performance.</li>
+<li>
+<strong>Durable Motor: </strong>Lasts up to 1,000 hours.</li>
+<li>
+<strong>Versatile T-Blade:</strong><span> </span>360˚ exposed ultra-sharp T-blade is perfect for lining, designing, and dry shaving.</li>
+</ul>
+<p><strong>Includes: </strong></p>
+<ul>
+<li>Lubricating Oil</li>
+<li>Cleaning Brush</li>
+<li>Screwdriver</li>
+<li>Blade adjustment tool for 2020C-B</li>
+<li>Blade adjustment tool for 2020T-B</li>
+<li>Guards x 11</li>
+<li>JRL Charging Dock</li>
+<li>Reset IQ Charging Dock</li>
+<li>Charger Adapter x2</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8633751896300</id>
+      <title>Black</title>
+      <s:price currency="USD">299.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8633751896300</id>
+      <title>White</title>
+      <s:price currency="USD">299.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8428338413804</id>
+    <published>2024-05-03T11:57:46-05:00</published>
+    <updated>2024-05-03T11:57:46-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-onyx-trimmer-pre-order"/>
+    <title>JRL Onyx Trimmer 2020T-B</title>
+    <s:type>JRL Trimmer</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/product_JRLonyx.png?v=1714761440"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>JRL Trimmer<br>
+        <strong>Price: </strong>
+            145.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2 data-sourcepos="3:1-3:73" data-mce-fragment="1"> JRL ONYX TRIMMER 2020T-B</h2>
+<p data-sourcepos="7:1-7:211" data-mce-fragment="1">The JRL Onyx Trimmer 2020T-B is a professional-grade trimmer designed for precision and performance. It's perfect for barbers and stylists alike, but also powerful enough for at-home haircuts and beard trimming.</p>
+<p data-sourcepos="9:1-9:61" data-mce-fragment="1"><strong data-mce-fragment="1">Here's what makes the JRL Onyx Trimmer 2020T-B stand out:</strong></p>
+<ul data-sourcepos="11:1-18:0" data-mce-fragment="1">
+<li data-sourcepos="11:1-11:131" data-mce-fragment="1">
+<strong data-mce-fragment="1">Cordless Convenience:</strong><span data-mce-fragment="1"> </span>Enjoy the freedom of movement that comes with a cordless trimmer. No more being tethered to an outlet!</li>
+<li data-sourcepos="12:1-12:164" data-mce-fragment="1">
+<strong data-mce-fragment="1">Long-Lasting Battery:</strong><span data-mce-fragment="1"> </span>The lithium-ion battery delivers up to 4 hours of runtime on a single charge, so you can power through multiple haircuts without worry.</li>
+<li data-sourcepos="13:1-13:122" data-mce-fragment="1">
+<strong data-mce-fragment="1">Powerful Performance:</strong><span data-mce-fragment="1"> </span>The high-speed motor provides the power you need to tackle even the thickest hair with ease.</li>
+<li data-sourcepos="14:1-14:130" data-mce-fragment="1">
+<strong data-mce-fragment="1">Strong Speeds:</strong><span data-mce-fragment="1"> 8</span>,200 RPM </li>
+<li data-sourcepos="15:1-15:134" data-mce-fragment="1">
+<strong data-mce-fragment="1">Precision Blades:</strong><span data-mce-fragment="1"> </span>The stainless steel blades are designed for close trimming and fading, ensuring clean lines and sharp results.</li>
+<li data-sourcepos="16:1-16:111" data-mce-fragment="1">
+<strong data-mce-fragment="1">Lightweight Design:</strong><span data-mce-fragment="1"> </span>The trimmer is lightweight and ergonomic, reducing hand fatigue during extended use.</li>
+<li data-sourcepos="17:1-18:0" data-mce-fragment="1">
+<strong data-mce-fragment="1">Quiet Operation:</strong><span data-mce-fragment="1"> </span>The JRL Onyx Trimmer operates at a low noise level, making it a comfortable experience for both you and your client.</li>
+</ul>
+<p data-sourcepos="19:1-19:82" data-mce-fragment="1"><strong data-mce-fragment="1">In addition to the features above, the JRL Onyx Trimmer 2020T-B also includes:</strong></p>
+<ul data-sourcepos="21:1-24:0" data-mce-fragment="1">
+<li data-sourcepos="21:1-21:18" data-mce-fragment="1">A charging stand</li>
+<li data-sourcepos="22:1-22:16" data-mce-fragment="1">Cleaning brush</li>
+<li data-sourcepos="23:1-24:0" data-mce-fragment="1">Oil</li>
+</ul>
+<p data-sourcepos="25:1-25:182" data-mce-fragment="1"><strong data-mce-fragment="1">Whether you're a professional barber or a home haircut enthusiast, the JRL Onyx Trimmer 2020T-B is a versatile and powerful tool that will help you achieve salon-quality results.</strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_JRL</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8428338413804</id>
+      <title>Default Title</title>
+      <s:price currency="USD">145.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8227997614316</id>
+    <published>2024-03-05T15:45:33-06:00</published>
+    <updated>2024-03-05T15:45:33-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-professional-onyx-sf-pro-foil-shaver"/>
+    <title>JRL Professional Onyx SF Pro Foil Shaver SH2301</title>
+    <s:type>JRL Shaver</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Shaver_02_1000x_jpg.webp?v=1709675135"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>JRL Shaver<br>
+        <strong>Price: </strong>
+            89.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span><strong>JRL Onyx SF Pro Foil Shaver</strong></span></p>
+<ul>
+<li>Patented Magnetic Levitation Technology<span> suspends blades without physical support, achieving a smoothing and even shave</span><span></span>
+</li>
+<li><span>Ultra-thin and skin-friendly foil for super-close cut performance without applying pressure</span></li>
+<li><span>Super durable and long-lasting foil</span></li>
+<li><span>High-power motor with 8000 RPM</span></li>
+<li><span>2 Hours Charging Time = 3 Hours Run Time; LED Display Shows Battery Status</span></li>
+<li><span>Low noise due to magnetic levitation blade system</span></li>
+<li>
+<span>High-Power Motor with 8000 RPM</span><span></span>
+</li>
+<li><span>Use Cordless or with Cord</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_JRL</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8227997614316</id>
+      <title>Default Title</title>
+      <s:price currency="USD">89.95</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6988434604219</id>
+    <published>2024-01-29T22:11:33-06:00</published>
+    <updated>2024-01-29T22:11:33-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-large-premium-backpack"/>
+    <title>JRL Large Premium Backpack (accessories)</title>
+    <s:type>JRL Accessory</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_png_2011134356.png?v=1635027243"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>JRL Accessory<br>
+        <strong>Price: </strong>
+            89.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<div class="card__header" data-mce-fragment="1">
+<h2 class="card__title heading h3" data-mce-fragment="1">JRL Professional Premium Large Travel Backpack</h2>
+</div>
+<div class="card__section" data-mce-fragment="1">
+<div class="rte text--pull" data-mce-fragment="1">
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Front compartments with a wide access function</li>
+<li data-mce-fragment="1">1 Large top pocket for a better organization</li>
+<li data-mce-fragment="1">8 Individual pockets for small accessories, i.e. blades</li>
+<li data-mce-fragment="1">3 Dedicated shear slots</li>
+<li data-mce-fragment="1">4 Clipper holder to safeguard your tools in the event of a drop or fall</li>
+<li data-mce-fragment="1">1 Hidden elastic strap to secure your tools and prevent movement</li>
+<li data-mce-fragment="1">Equipped with custom-crafted internal compartments for camera and lens</li>
+<li data-mce-fragment="1">Fits most of styling appliances, gels, pomade, toiletries, shaving supplies &amp; more</li>
+<li data-mce-fragment="1">Strong and durable zipper</li>
+<li data-mce-fragment="1">Sturdy foam padded shoulder straps</li>
+<li data-mce-fragment="1">1 Large side pocket for larger sprays/ cans/ bottles</li>
+<li data-mce-fragment="1">1 side strap for camera tripod</li>
+<li data-mce-fragment="1">Durable &amp; Water resistant 1680D fabric</li>
+<li data-mce-fragment="1"><strong data-mce-fragment="1">Zipper comes in GOLD or SILVER color, bag is always black.</strong></li>
+</ul>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">Dimensions: 13 x 17-1/8 x 6 inches (33 x 43.5x 15 cm) Product Weight: 4 lbs (1.8 kg)</strong></p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Accessory</s:tag>
+    <s:tag>Brand_JRL</s:tag>
+    <s:tag>JRL</s:tag>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6988434604219</id>
+      <title>Default Title</title>
+      <s:price currency="USD">89.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>227</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7956380778732</id>
+    <published>2023-07-29T18:57:40-05:00</published>
+    <updated>2023-07-29T18:57:40-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-onyx-clipper"/>
+    <title>JRL Onyx Clipper 2020C-B</title>
+    <s:type>JRL Clipper</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/image_98933770-9f79-4544-ba8e-0383c3c12bc1.jpg?v=1690675065"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>JRL Clipper<br>
+        <strong>Price: </strong>
+            175.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<div class="card__header" data-mce-fragment="1">
+<h2 class="card__title heading h3" data-mce-fragment="1"><span>JRL Professional Onyx Cordless Clipper</span></h2>
+</div>
+<div class="card__section" data-mce-fragment="1">
+<div class="rte text--pull" data-mce-fragment="1">
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">F</strong><strong data-mce-fragment="1">eatures &amp; Benefits</strong></span>:<br data-mce-fragment="1"></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">Patented Reset IQ Charge Technology</strong>: A new way of charging that extends the battery life. This design will consistently charge to 100% even after extended use. 3 Hours For Regular Charging, 5 Hours for Reset IQ Charging.</li>
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">Patented Smart-Clip Technology</strong>: Clipper senses blade resistance and revs up the motor speed, therefore clipper will never drag or stall. Guarantees a smooth even cut every time.</li>
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">Constant power</strong>: 2-Adjustment speeds for cutting versatility, 6,000 &amp; 7,500 RPM and maintains speeds during run time.</li>
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">Equipped with Onyx Fade Precision blade</strong>: Helps get the fresh fade look, Max. length: 3.5mm</li>
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">Quiet Motor</strong>: Creates a quiet work environment</li>
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">Max 5 hours run-time</strong>: <span data-mce-fragment="1">3 hours of charging produces 5 hours battery life</span>
+</li>
+<li data-mce-fragment="1">
+<span data-mce-fragment="1"><strong data-mce-fragment="1">Advanced lever locking feature</strong>: </span>5 Steady level locking adjustments with infinite variable control that maintains over long term use.</li>
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">Patented Cool blade technology</strong>: Special material keeps blade cool to the touch making blade cooler than most clippers in a 30-minute test. Blade is also interchangeable with most professional clipper brands.</li>
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">LED Display</strong>: LED display indicates remaining battery time in the current speed setting.</li>
+<li data-mce-fragment="1"><strong data-mce-fragment="1">Reset iQ charging dock is included</strong></li>
+</ul>
+<p data-mce-fragment="1"><strong data-mce-fragment="1"><span data-mce-fragment="1">Included Accessories</span>:</strong> </p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">1 Screwdriver</li>
+<li data-mce-fragment="1">1 Brush,</li>
+<li data-mce-fragment="1">1 Lubricant Oil</li>
+<li data-mce-fragment="1">1 Blade Protector</li>
+<li data-mce-fragment="1">10 Comb Guards (½#, 1#, 1-1/2#, 2#, 3#, 4#, 5#, 6#, 7#, 8#)</li>
+<li data-mce-fragment="1">1 U.S. Plug</li>
+</ul>
+<p data-mce-fragment="1"> <br data-mce-fragment="1"></p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_JRL</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7956380778732</id>
+      <title>Default Title</title>
+      <s:price currency="USD">175.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7915625054444</id>
+    <published>2023-04-27T09:19:18-05:00</published>
+    <updated>2023-04-27T09:19:18-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-blow-dryer-forte-pro"/>
+    <title>JRL Blow Dryer Forte Pro</title>
+    <s:type>JRL Dryer</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/image.webp?v=1688060014"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>JRL Dryer<br>
+        <strong>Price: </strong>
+            229.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="product-block-list__item product-block-list__item--description">
+<div class="card">
+<div class="card__header">
+<h2 class="card__title heading h3">JRL Professional Forte Hair Dryer</h2>
+</div>
+<div class="card__section ">
+<div class="rte text--pull">
+<p><span><strong>Features &amp; Benefits:</strong></span></p>
+<ul>
+<li>Powerful and Fast with motor speeds of up to 100,000 RPM and power of 1,850W</li>
+<li>Auto-cleaning function</li>
+<li>Washable filter to enhance motor protection</li>
+<li>Built-in advanced ion generator helps reduce drying time frizz &amp; static while providing hydration</li>
+<li>JRL LED light indicates the status of the dryer. I.E. Regular cleaning warning, Autocleaning warning</li>
+<li>Ultra lightweight and compact</li>
+</ul>
+<p><span><strong>Includes:</strong></span></p>
+<ul>
+<li>1 Diffuser</li>
+<li>2 Nozzle sizes</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="product-block-list__item product-block-list__item--reviews"></div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7915625054444</id>
+      <title>Default Title</title>
+      <s:price currency="USD">229.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7763352617196</id>
+    <published>2022-09-14T11:09:23-05:00</published>
+    <updated>2022-09-14T11:09:23-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-barber-mat"/>
+    <title>JRL BARBER MAGNETIC MAT</title>
+    <s:type>JRL Accessory</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/jrl3mat.png?v=1689361698"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>JRL Accessory<br>
+        <strong>Price: </strong>
+            39.00 - 63.99
+            <a href="https://thebarberplug.com/products/jrl-barber-mat">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<p>Comes in two sizes 6 or 3 magnetic plates for clippers and trimmers.</p>
+<ul data-rte-list="default">
+<li>
+<p class="">Nonslip surface keeps tools organized</p>
+</li>
+<li>
+<p class="">Durable and easy to clean</p>
+</li>
+<li>
+<p class="">Heat resistant up to 360 degrees</p>
+</li>
+<li>
+<p class="">Dimensions: 19-1/4” L x 12-1/2” w (6 plate)</p>
+</li>
+<li>
+<p class="">Dimensions: 16-1/2” L x 12-1/2” w (3 Plate)</p>
+</li>
+<li>
+<p class="">Tools and accessories are not inclded</p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>accessories</s:tag>
+    <s:tag>Accessory</s:tag>
+    <s:tag>Brand_JRL</s:tag>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7763352617196</id>
+      <title>Small</title>
+      <s:price currency="USD">39.00</s:price>
+      <s:sku>675f8cf3671b5</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7763352617196</id>
+      <title>Large</title>
+      <s:price currency="USD">63.99</s:price>
+      <s:sku>675f8cf2acbfc</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7607267950828</id>
+    <published>2022-04-20T12:08:51-05:00</published>
+    <updated>2022-04-20T12:08:51-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-charging-dock"/>
+    <title>JRL Charging Dock</title>
+    <s:type>JRL Accessory</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_e0dcfbb7-0a68-4fc6-a5b8-3129baee6a65.jpg?v=1650474536"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>JRL Accessory<br>
+        <strong>Price: </strong>
+            17.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p class="" data-mce-fragment="1"><span>The</span><span> JRL Charging Dock</span><span> fits either the FF</span><span>2020C Clipper</span><span> or the FF2020T Trimmer.</span></p>
+<p class="" data-mce-fragment="1">(Clipper is not included)</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_JRL</s:tag>
+    <s:tag>JRL</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7607267950828</id>
+      <title>Default Title</title>
+      <s:price currency="USD">17.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

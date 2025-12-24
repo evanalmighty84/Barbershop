@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/supreme-trimmer-trimmer.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2024-10-10T21:23:30-05:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245478636</id>
+    <published>2024-10-10T21:23:30-05:00</published>
+    <updated>2024-10-10T21:23:30-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/t-shaper%E2%84%A2-dlc-trimmer"/>
+    <title>T-Shaper™ DLC Trimmer</title>
+    <s:type>Trimmers</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/shopify_14_170d39a4-fa1f-44b4-aa5e-e0c7aa00f4c6.png?v=1766424595"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Trimmers<br>
+        <strong>Price: </strong>
+            54.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="2">The T-Shaper™ DLC Trimmer takes the gentle precision of the original series and upgrades it with professional-grade hardware. Now featuring a DLC (low cool) blade and an improved motor, it is the ideal choice for handling tough haircuts with ease while remaining safe for sensitive skin.</p>
+<ul data-path-to-node="3">
+<li>
+<p data-path-to-node="3,0,0"><b data-path-to-node="3,0,0" data-index-in-node="0">DLC Low-Cool Blade:</b> Features an advanced Diamond-Like Carbon blade that stays cooler during extended use for maximum client comfort.</p>
+</li>
+<li>
+<p data-path-to-node="3,1,0"><b data-path-to-node="3,1,0" data-index-in-node="0">Upgraded Performance:</b> Equipped with an improved motor and enhanced battery life to provide more power for de-bulking and detailing.</p>
+</li>
+<li>
+<p data-path-to-node="3,2,0"><b data-path-to-node="3,2,0" data-index-in-node="0">Deep Tooth Blade:</b> The no-snag, no-pull design ensures smooth, clean cuts every time, even on the most sensitive skin types.</p>
+</li>
+<li>
+<p data-path-to-node="3,3,0"><b data-path-to-node="3,3,0" data-index-in-node="0">Low-Vibration Operation:</b> Specifically engineered to deliver professional results without harsh vibrations, making it perfect for children, the elderly, or those with special needs.</p>
+</li>
+<li>
+<p data-path-to-node="3,4,0"><b data-path-to-node="3,4,0" data-index-in-node="0">Comprehensive Professional Set:</b> Includes four guards, a charging base, a travel bag, and a cleaning brush to keep your tool ready for any task.</p>
+</li>
+</ul>
+<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">The Evolution of Comfort:</b> The T-Shaper™ DLC combines premium cooling technology with the series' signature gentle touch, making it an essential addition to any grooming collection.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245478636</id>
+      <title>Black</title>
+      <s:price currency="USD">54.99</s:price>
+      <s:sku>ST5206/BLK</s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245478636</id>
+      <title>Red</title>
+      <s:price currency="USD">54.99</s:price>
+      <s:sku>ST5215/RD</s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245478636</id>
+      <title>Acid</title>
+      <s:price currency="USD">54.99</s:price>
+      <s:sku>ST5215/ACID</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245478636</id>
+      <title>Blue</title>
+      <s:price currency="USD">54.99</s:price>
+      <s:sku>ST5205/BLUE</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245478636</id>
+      <title>Pink</title>
+      <s:price currency="USD">54.99</s:price>
+      <s:sku>ST5205/PINK</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686244987116</id>
+    <published>2024-10-10T21:23:24-05:00</published>
+    <updated>2024-10-10T21:23:24-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/t-shaper%E2%84%A2-trimmer"/>
+    <title>T-Shaper™ Trimmer</title>
+    <s:type>Trimmers</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/ST5210_GD_575fa8cb-791a-46fc-95bb-891f81d42bab.png?v=1766424145"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Trimmers<br>
+        <strong>Price: </strong>
+            42.99 - 44.99
+            <a href="https://thebarberplug.com/products/t-shaper%E2%84%A2-trimmer">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="2">The T-Shaper™ is expertly engineered for those who require a delicate yet effective grooming experience. Designed specifically with young adults, the elderly, and special needs clients in mind, this trimmer provides smooth results without harsh vibrations, making it an essential tool for sensitive skin.</p>
+<ul data-path-to-node="3">
+<li>
+<p data-path-to-node="3,0,0"><b data-path-to-node="3,0,0" data-index-in-node="0">Sensitive Skin Engineering:</b> Developed to handle the toughest haircuts effortlessly while remaining gentle on sensitive skin.</p>
+</li>
+<li>
+<p data-path-to-node="3,1,0"><b data-path-to-node="3,1,0" data-index-in-node="0">Deep Tooth Blade:</b> Equipped with a no-snag, no-pull blade design that ensures a smooth glide through hair without discomfort.</p>
+</li>
+<li>
+<p data-path-to-node="3,2,0"><b data-path-to-node="3,2,0" data-index-in-node="0">Reduced Vibration Technology:</b> Engineered to cut and de-bulk without harsh vibrations, providing a calmer experience for sensitive clients.</p>
+</li>
+<li>
+<p data-path-to-node="3,3,0"><b data-path-to-node="3,3,0" data-index-in-node="0">Complete Grooming Kit:</b> Comes with three guards, a charging base, a travel bag, and a cleaning brush to maintain your tool's performance.</p>
+</li>
+<li>
+<p data-path-to-node="3,4,0"><b data-path-to-node="3,4,0" data-index-in-node="0">Versatile Use:</b> Ideal for both professional barbers and home users who prioritize safety and precision in their grooming collection.</p>
+</li>
+</ul>
+<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">Gentle by Design:</b> The T-Shaper™ offers the perfect balance of cutting power and comfort, ensuring a professional finish for every client type.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686244987116</id>
+      <title>Black/Gold</title>
+      <s:price currency="USD">44.99</s:price>
+      <s:sku>ST5210/GOLD</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686244987116</id>
+      <title>Gold</title>
+      <s:price currency="USD">42.99</s:price>
+      <s:sku>sku-51250975146197</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8685354844396</id>
+    <published>2024-10-09T15:31:08-05:00</published>
+    <updated>2024-10-09T15:31:08-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/2spee-trimmer"/>
+    <title>2Spee Trimmer</title>
+    <s:type>Trimmers</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/ST622_BLK_MAIN_60295839-5497-41a5-aef6-329e35d321b8.png?v=1766184596"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Trimmers<br>
+        <strong>Price: </strong>
+            79.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="4">The 2Spee Trimmer blends a sleek, ergonomic design with powerful performance to deliver professional-grade precision. Engineered for ultra-quiet operation, this tool makes achieving the perfect trim effortless and efficient without the noise.</p>
+<ul data-path-to-node="5">
+<li>
+<p data-path-to-node="5,0,0"><b data-path-to-node="5,0,0" data-index-in-node="0">Dual-Speed Performance:</b> Easily toggle between two speed settings to customize your power based on the detail and texture of the hair.</p>
+</li>
+<li>
+<p data-path-to-node="5,1,0"><b data-path-to-node="5,1,0" data-index-in-node="0">Detachable Blade System:</b> Designed for quick swaps and easy cleaning, ensuring your workflow remains fast and hygienic.</p>
+</li>
+<li>
+<p data-path-to-node="5,2,0"><b data-path-to-node="5,2,0" data-index-in-node="0">Ultra-Quiet Operation:</b> Delivers a high-performance experience with reduced noise for a more comfortable environment for both you and your client.</p>
+</li>
+<li>
+<p data-path-to-node="5,3,0"><b data-path-to-node="5,3,0" data-index-in-node="0">Custom Color Blade Configurations:</b> The specific blade type included is determined by the trimmer color—be sure to review the technical specs for your selection.</p>
+</li>
+</ul>
+<p data-path-to-node="6"><b data-path-to-node="6" data-index-in-node="0">Efficiency in Every Detail:</b> With the perfect balance of speed and silence, the 2Spee Trimmer is the ideal tool for crisp lines and flawless detailing.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354844396</id>
+      <title>Black</title>
+      <s:price currency="USD">79.99</s:price>
+      <s:sku>ST622/BLK</s:sku>
+      <s:grams>57</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354844396</id>
+      <title>Gold</title>
+      <s:price currency="USD">79.99</s:price>
+      <s:sku>ST622/GOLD</s:sku>
+      <s:grams>57</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354844396</id>
+      <title>White</title>
+      <s:price currency="USD">79.99</s:price>
+      <s:sku>ST622/WHITE</s:sku>
+      <s:grams>57</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354844396</id>
+      <title>Red</title>
+      <s:price currency="USD">79.99</s:price>
+      <s:sku>ST622/RED</s:sku>
+      <s:grams>57</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8685354778860</id>
+    <published>2024-10-09T15:30:45-05:00</published>
+    <updated>2024-10-09T15:30:45-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/recharge-%E2%9A%A1%EF%B8%8F-trimmer"/>
+    <title>RECHARGE ⚡️ Trimmer</title>
+    <s:type>Trimmers</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/ST777_BLK_MAIN_300f6332-41da-4f8a-a839-65d20d9ea061.png?v=1766184415"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Trimmers<br>
+        <strong>Price: </strong>
+            129.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="4">Take your barbering game to the next level with the RECHARGE Trimmer. Engineered for unbeatable versatility and non-stop performance, this trimmer ensures you are always ready for sharp, precise detail work.</p>
+<ul data-path-to-node="5">
+<li>
+<p data-path-to-node="5,0,0"><b data-path-to-node="5,0,0" data-index-in-node="0">Continuous Performance:</b> Equipped with a removable external battery, allowing you to swap power on the fly for uninterrupted grooming.</p>
+</li>
+<li>
+<p data-path-to-node="5,1,0"><b data-path-to-node="5,1,0" data-index-in-node="0">Triple-Threat Charging:</b> Features three versatile charging options, making it the perfect tool for both busy shops and mobile barbers on the go.</p>
+</li>
+<li>
+<p data-path-to-node="5,2,0"><b data-path-to-node="5,2,0" data-index-in-node="0">Sharp, Precise Trimming:</b> Designed for high-performance detailing, ensuring clean lines and crisp finishes on every cut.</p>
+</li>
+<li>
+<p data-path-to-node="5,3,0"><b data-path-to-node="5,3,0" data-index-in-node="0">Customized Blade Options:</b> Blade types are specifically matched to the trimmer color—check the technical specifications for your chosen model.</p>
+</li>
+</ul>
+<p data-path-to-node="6"><b data-path-to-node="6" data-index-in-node="0">Unmatched Versatility:</b> Whether you are in the chair or on the move, the RECHARGE Trimmer provides the reliability and power needed to tackle any style with confidence.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354778860</id>
+      <title>Black</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku>ST777/BLK</s:sku>
+      <s:grams>1814</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354778860</id>
+      <title>Gold</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku>sku-50812522627285</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354778860</id>
+      <title>White</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku>ST777/WHT</s:sku>
+      <s:grams>1814</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354778860</id>
+      <title>Red</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku>ST777/RED</s:sku>
+      <s:grams>1814</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354778860</id>
+      <title>Acid</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku>sku-50812522594517</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354778860</id>
+      <title>Gray</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku>sku-50812522660053</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8685354811628</id>
+    <published>2024-10-09T15:30:22-05:00</published>
+    <updated>2024-10-09T15:30:22-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/vader%E2%84%A2-trimmer"/>
+    <title>VADER™ Trimmer</title>
+    <s:type>Trimmers</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/shopify_15_c6b3e91c-e13d-47eb-bc4a-6e95a437f22f.png?v=1766185021"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Trimmers<br>
+        <strong>Price: </strong>
+            79.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="2">The Vader Trimmer by Supreme Trimmer is the ultimate companion for creating sharp, straight lines and detailed finishes. Combining an ergonomic, stylish design with professional-grade power, it is built to deliver precision and comfort in every stroke.</p>
+<ul data-path-to-node="3">
+<li>
+<p data-path-to-node="3,0,0"><b data-path-to-node="3,0,0" data-index-in-node="0">High-Performance Detailing:</b> Perfect for debulking and creating crisp, sharp lines for a professional finish.</p>
+</li>
+<li>
+<p data-path-to-node="3,1,0"><b data-path-to-node="3,1,0" data-index-in-node="0">Stay-Cool DLC Blades:</b> Equipped with premium Diamond-Like Carbon blades that resist heat buildup and maintain a sharp edge.</p>
+</li>
+<li>
+<p data-path-to-node="3,2,0"><b data-path-to-node="3,2,0" data-index-in-node="0">Dual Charging Options:</b> Features convenient USB-C charging for the modern barber on the go and includes a dedicated charging stand for your station.</p>
+</li>
+<li>
+<p data-path-to-node="3,3,0"><b data-path-to-node="3,3,0" data-index-in-node="0">Smart Power Management:</b> Includes an integrated LED battery indicator so you can monitor your power levels at a glance.</p>
+</li>
+<li>
+<p data-path-to-node="3,4,0"><b data-path-to-node="3,4,0" data-index-in-node="0">Ergonomic Side-Switch:</b> Designed with an easy-access side switch power button for seamless operation and maximum control.</p>
+</li>
+</ul>
+<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">Define Your Craft:</b> Whether you are lining up a beard or finishing a skin fade, the Vader Trimmer provides the precision and reliability required for elite-level barbering.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354811628</id>
+      <title>Black</title>
+      <s:price currency="USD">79.99</s:price>
+      <s:sku>ST3778/BLK</s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354811628</id>
+      <title>Red</title>
+      <s:price currency="USD">79.99</s:price>
+      <s:sku>ST3778/RD</s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354811628</id>
+      <title>Acid</title>
+      <s:price currency="USD">79.99</s:price>
+      <s:sku>ST3778/AG</s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354811628</id>
+      <title>Light Blue</title>
+      <s:price currency="USD">79.99</s:price>
+      <s:sku>ST3778/LB</s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+  </entry>
+</feed>

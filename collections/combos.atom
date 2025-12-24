@@ -1,0 +1,1978 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/combos.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2025-09-30T15:37:21-05:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/9028817518828</id>
+    <published>2025-09-30T15:37:21-05:00</published>
+    <updated>2025-09-30T15:37:21-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro-corefx-trimmer-shaver-combo"/>
+    <title>BaBylissPRO CoreFX Trimmer + Shaver Combo</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/PRODUCTS_corefx-3.png?v=1759264613"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            239.90
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="card__header">
+<h2 class="card__title heading h3">BaBylissPRO CoreFX Cordless Double Foil Shaver (FX75FS2)</h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<p>The<span> </span>COREFX<strong><span> </span></strong>Double-Foil Shaver brings professional power to your station. Hypoallergenic titanium foils provide a close, irritation-free shave, while the waterproof design ensures smooth performance however you like to groom. Lightweight and cordless, it’s perfect for finishing bald fades, blending edges, or keeping your beard and stubble clean. An additional blade between the foils cuts longer lengths for a smooth shave every time. </p>
+<p>Perfect for finishing fades, cleaning up facial hair, and irritation-free grooming behind the chair or at home. Use for finishing bald fades, cleaning necklines, or achieving a smooth daily shave.  </p>
+<p><span><strong>Features &amp; Benefits</strong></span>:</p>
+<ul class="b-features" id="collapsible-details-null">
+<li class="b-features__item">Magnetic Shaver Cap Protects Foils</li>
+<li class="b-features__item">Hypoallergenic Titanium Double Foil</li>
+<li class="b-features__item">Offset Double-Foil System for Double-or Single-Foil Use</li>
+<li class="b-features__item">Cutting Blade Between Foils Cuts Longer Lengths</li>
+<li class="b-features__item">High-Speed Motor–9,000 RPM for Efficient Shaving</li>
+<li class="b-features__item">NEW High-Capacity Lithium-Ion Battery - 1.5 Hours of Runtime</li>
+<li class="b-features__item">NEW Ergonomic Design</li>
+<li class="b-features__item">Durable Nonslip Metal Grip</li>
+<li class="b-features__item">Finger and Thumb Rests</li>
+<li class="b-features__item">NEW Waterproof Housing</li>
+<li class="b-features__item">Flexible Wet/Dry Use</li>
+<li class="b-features__item">Universal USB-C Charging (Cord Included)</li>
+</ul>
+<div class="card__header">
+<h2 class="card__title heading h3">BaBylissPRO CoreFX Cordless Trimmer (FX76)</h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<p>The COREFX Trimmer gives you the power to create clean lines and sharp details, whether you’re shaping a beard or finishing a line-up. Its high-speed motor and durable, stainless-steel T-blade deliver precise trimming every time, while the lightweight, cordless design makes it comfortable to handle for long grooming sessions. The<span> </span>COREFX<strong><span> </span></strong>trimmer provides consistent professional power and performance both behind the chair and at home. </p>
+<p>Use for shaping beards, trimming edges, or perfecting lineups at the shop or at home. </p>
+<p><span><strong>Features &amp; Benefits</strong></span>:</p>
+<ul class="b-features" id="collapsible-details-null">
+<li class="b-features__item">NEW Stainless Steel Standard-Tooth T-Blade (FX707J)</li>
+<li class="b-features__item">High Strength</li>
+<li class="b-features__item">Corrosion Resistant</li>
+<li class="b-features__item">Zero Gap Adjustable</li>
+<li class="b-features__item">High-Speed Motor – 6,800 RPM for Efficient Lining and Detailing</li>
+<li class="b-features__item">High-Capacity Lithium-Ion Battery - 1.5 Hours Runtime</li>
+<li class="b-features__item">NEW Ergonomic Design</li>
+<li class="b-features__item">Durable Nonslip Metal Grip</li>
+<li class="b-features__item">Finger and Thumb Rests</li>
+<li class="b-features__item">Universal USB-C Charging (Cord Included)</li>
+</ul>
+</div>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9028817518828</id>
+      <title>Default Title</title>
+      <s:price currency="USD">239.90</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/9028815880428</id>
+    <published>2025-09-30T15:35:31-05:00</published>
+    <updated>2025-09-30T15:35:31-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro-corefx-clipper-trimmer"/>
+    <title>BaBylissPRO Compact CoreFX Clipper + Trimmer Combo</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/PRODUCTS_corefx-2.png?v=1759264509"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            239.90
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="card__header">
+<h2 class="card__title heading h3">BaBylissPRO CoreFX Cordless Clipper (FX86)</h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<p>The<span> </span>COREFX<strong><span> </span></strong>Clipper brings professional cutting performance and power wherever you go. Equipped with a high-speed 6,800RPM motor and durable stainless-steel blades, it delivers smooth cuts and reliable performance behind the chair or at home. The lightweight design, 2-hour cordless runtime, and USB-C compatibility keep you powered up for long cutting sessions, and 6 included clipper guards allow for blending and fading different lengths.</p>
+<p>Cut with confidence – the<span> </span>COREFX<strong><span> </span></strong>Clipper brings professional performance and power to your haircuts. Use for fades, tapers, and all-around haircuts. Great for students, at-home users, and pros of all skill levels. </p>
+<p><span><strong>Features &amp; Benefits</strong></span>:</p>
+<ul>
+<li>Stainless Steel Taper Blade (FX801J)
+<ul>
+<li>High Strength</li>
+<li>Corrosion Resistant</li>
+<li>Zero Gap Adjustable</li>
+</ul>
+</li>
+<li>High-Capacity Lithium-Ion Battery
+<ul>
+<li>2 Hours of Runtime</li>
+</ul>
+</li>
+<li>NEW Ergonomic Design
+<ul>
+<li>Durable Nonslip Metal Grip</li>
+<li>Finger and Thumb Rests</li>
+</ul>
+</li>
+<li>High-Speed Motor – 6,800 RPM for Faster Cutting</li>
+<li>5-Position Locking Extended Taper Lever for Precision and Control</li>
+<li>Universal USB-C Charging (Cord Included)</li>
+</ul>
+<div class="card__header">
+<h2 class="card__title heading h3">BaBylissPRO CoreFX Cordless Trimmer (FX76)</h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<p>The COREFX Trimmer gives you the power to create clean lines and sharp details, whether you’re shaping a beard or finishing a line-up. Its high-speed motor and durable, stainless-steel T-blade deliver precise trimming every time, while the lightweight, cordless design makes it comfortable to handle for long grooming sessions. The<span> </span>COREFX<strong><span> </span></strong>trimmer provides consistent professional power and performance both behind the chair and at home. </p>
+<p>Use for shaping beards, trimming edges, or perfecting lineups at the shop or at home. </p>
+<p><span><strong>Features &amp; Benefits</strong></span>:</p>
+<ul class="b-features" id="collapsible-details-null">
+<li class="b-features__item">NEW Stainless Steel Standard-Tooth T-Blade (FX707J)</li>
+<li class="b-features__item">High Strength</li>
+<li class="b-features__item">Corrosion Resistant</li>
+<li class="b-features__item">Zero Gap Adjustable</li>
+<li class="b-features__item">High-Speed Motor – 6,800 RPM for Efficient Lining and Detailing</li>
+<li class="b-features__item">High-Capacity Lithium-Ion Battery - 1.5 Hours Runtime</li>
+<li class="b-features__item">NEW Ergonomic Design</li>
+<li class="b-features__item">Durable Nonslip Metal Grip</li>
+<li class="b-features__item">Finger and Thumb Rests</li>
+<li class="b-features__item">Universal USB-C Charging (Cord Included)</li>
+</ul>
+</div>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9028815880428</id>
+      <title>Default Title</title>
+      <s:price currency="USD">239.90</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/9028812898540</id>
+    <published>2025-09-30T15:31:28-05:00</published>
+    <updated>2025-09-30T15:31:28-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro-corefx-3-piece-combo"/>
+    <title>BaBylissPRO Compact CoreFX 3 Piece Combo</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/PRODUCTS_corefx.png?v=1759264114"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            359.85
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="card__header">
+<h2 class="card__title heading h3">BaBylissPRO CoreFX Cordless Clipper (FX86)</h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<p>The<span> </span>COREFX<strong><span> </span></strong>Clipper brings professional cutting performance and power wherever you go. Equipped with a high-speed 6,800RPM motor and durable stainless-steel blades, it delivers smooth cuts and reliable performance behind the chair or at home. The lightweight design, 2-hour cordless runtime, and USB-C compatibility keep you powered up for long cutting sessions, and 6 included clipper guards allow for blending and fading different lengths.</p>
+<p>Cut with confidence – the<span> </span>COREFX<strong><span> </span></strong>Clipper brings professional performance and power to your haircuts. Use for fades, tapers, and all-around haircuts. Great for students, at-home users, and pros of all skill levels. </p>
+<p><span><strong>Features &amp; Benefits</strong></span>:</p>
+<ul>
+<li>Stainless Steel Taper Blade (FX801J)
+<ul>
+<li>High Strength</li>
+<li>Corrosion Resistant</li>
+<li>Zero Gap Adjustable</li>
+</ul>
+</li>
+<li>High-Capacity Lithium-Ion Battery
+<ul>
+<li>2 Hours of Runtime</li>
+</ul>
+</li>
+<li>NEW Ergonomic Design
+<ul>
+<li>Durable Nonslip Metal Grip</li>
+<li>Finger and Thumb Rests</li>
+</ul>
+</li>
+<li>High-Speed Motor – 6,800 RPM for Faster Cutting</li>
+<li>5-Position Locking Extended Taper Lever for Precision and Control</li>
+<li>Universal USB-C Charging (Cord Included)</li>
+</ul>
+<div class="card__header">
+<h2 class="card__title heading h3">BaBylissPRO CoreFX Cordless Double Foil Shaver (FX75FS2)</h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<p>The<span> </span>COREFX<strong><span> </span></strong>Double-Foil Shaver brings professional power to your station. Hypoallergenic titanium foils provide a close, irritation-free shave, while the waterproof design ensures smooth performance however you like to groom. Lightweight and cordless, it’s perfect for finishing bald fades, blending edges, or keeping your beard and stubble clean. An additional blade between the foils cuts longer lengths for a smooth shave every time. </p>
+<p>Perfect for finishing fades, cleaning up facial hair, and irritation-free grooming behind the chair or at home. Use for finishing bald fades, cleaning necklines, or achieving a smooth daily shave.  </p>
+<p><span><strong>Features &amp; Benefits</strong></span>:</p>
+<ul id="collapsible-details-null" class="b-features">
+<li class="b-features__item">Magnetic Shaver Cap Protects Foils</li>
+<li class="b-features__item">Hypoallergenic Titanium Double Foil</li>
+<li class="b-features__item">Offset Double-Foil System for Double-or Single-Foil Use</li>
+<li class="b-features__item">Cutting Blade Between Foils Cuts Longer Lengths</li>
+<li class="b-features__item">High-Speed Motor–9,000 RPM for Efficient Shaving</li>
+<li class="b-features__item">NEW High-Capacity Lithium-Ion Battery - 1.5 Hours of Runtime</li>
+<li class="b-features__item">NEW Ergonomic Design</li>
+<li class="b-features__item">Durable Nonslip Metal Grip</li>
+<li class="b-features__item">Finger and Thumb Rests</li>
+<li class="b-features__item">NEW Waterproof Housing</li>
+<li class="b-features__item">Flexible Wet/Dry Use</li>
+<li class="b-features__item">Universal USB-C Charging (Cord Included)</li>
+</ul>
+<div class="card__header">
+<h2 class="card__title heading h3">BaBylissPRO CoreFX Cordless Trimmer (FX76)</h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<p>The COREFX Trimmer gives you the power to create clean lines and sharp details, whether you’re shaping a beard or finishing a line-up. Its high-speed motor and durable, stainless-steel T-blade deliver precise trimming every time, while the lightweight, cordless design makes it comfortable to handle for long grooming sessions. The<span> </span>COREFX<strong><span> </span></strong>trimmer provides consistent professional power and performance both behind the chair and at home. </p>
+<p>Use for shaping beards, trimming edges, or perfecting lineups at the shop or at home. </p>
+<p><span><strong>Features &amp; Benefits</strong></span>:</p>
+<ul id="collapsible-details-null" class="b-features">
+<li class="b-features__item">NEW Stainless Steel Standard-Tooth T-Blade (FX707J)</li>
+<li class="b-features__item">High Strength</li>
+<li class="b-features__item">Corrosion Resistant</li>
+<li class="b-features__item">Zero Gap Adjustable</li>
+<li class="b-features__item">High-Speed Motor – 6,800 RPM for Efficient Lining and Detailing</li>
+<li class="b-features__item">High-Capacity Lithium-Ion Battery - 1.5 Hours Runtime</li>
+<li class="b-features__item">NEW Ergonomic Design</li>
+<li class="b-features__item">Durable Nonslip Metal Grip</li>
+<li class="b-features__item">Finger and Thumb Rests</li>
+<li class="b-features__item">Universal USB-C Charging (Cord Included)</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9028812898540</id>
+      <title>Default Title</title>
+      <s:price currency="USD">359.85</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/9025267597548</id>
+    <published>2025-09-30T14:02:35-05:00</published>
+    <updated>2025-09-30T14:02:35-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/stylecraft-saber-ii-clipper-saber-trimmer-combo-white-free-barber-plug-comb-brush"/>
+    <title>StyleCraft Saber II Clipper &amp; Saber Trimmer Combo White - Free Barber Plug comb brush (Pre Order)</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/E96D1BEF-DFB6-461E-BD31-5C01A46457EC.jpg?v=1758901010"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            500.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<div class="card__header">
+<h2 class="card__title heading h3">Stylecraft Saber Cordless Clipper </h2>
+<h1></h1>
+<p><span>Secure your StyleCraft White Saber II Clipper now</span></p>
+<p><span>Please ignore any “In-stock Ready to Ship” verbiage. This product will not ship until later. Expect a tracking number via email beforehand. We do this to clear our fulfillment queue. However, please note that this doesn't signify shipment. A confirmation email will be sent once your order ships. Kindly refrain from multiple update requests, as we will not have any updates for you until mid-late summer.</span></p>
+<p><span>Shipment of your in-stock items may be delayed until your preorder item is ready for shipping. To ensure faster delivery of your in-stock items, we recommend making two separate orders - one for your pre-order items and one for your in-stock items.</span></p>
+<p><span>When choosing "Pick Up" during checkout, expect an email notification once your order is prepared, anticipated for late October 2024.</span></p>
+<p> </p>
+<p><span><b>White Saber II Clipper</b></span></p>
+<p><span>• EON Digital Brushless Motor<br>• Efficient, Optimized, Noise Reduction<br>• Heavy-duty full metal (aluminum) body<br>• Premium DLC “ECHO” blade with thinner and deeper ridges for<br>a louder “CRUNCH”<br>• Magnetic drop-top for easy cleaning<br>• 7,200 rpm, High torque, low vibration offering more powerful,<br>efficient and, quiet cutting<br>• 2.5 hours of continuous run-time<br>• 120 Minute Re-charge<br>• Tight or stretch taper bracket kits for long or short taper<br>modifications<br>• Chaigng base<br>• USB-C rechargeable<br>• 4 Double magnetic tight guards:<br>• # ½<br>• #1<br>• # 1.5<br>• #2<br>Item: <br></span></p>
+<p> </p>
+<div class="card__header">
+<h2 class="card__title heading h3">StyleCraft Saber Cordless Digital Brushless Motor Metal Trimmer White </h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<p>Experience the new gold standard with the Saber Professional Brushless Motor Hair Trimmer. With a whisper quiet digital motor and the perfect blade combination - the Saber crunches so loud you can hear the cutting echo.  The high torque, low vibration digital brushless motor runs at 7,500 rpms offering more power with efficient, quiet hair cutting.  The Digital brushless motor offers a power transfer that results in a smoother operation and reduction of heat.</p>
+<p><span>Unlike other hair trimmers, the StyleCraft Saber Trimmer, in gold, has a sleek and modern slim tapered design with a full metal super durable body, that incredibly only weighs in at 3.5 ounces offering the ultimate in comfort and agility.  Totally rechargeable for corded or cordless use with a universal micro-USB cord and charging stand included in the box. For the Saber this is just the beginning of the features and benefits, touting a 4-hour cordless run-time, it is a game changer in the shop, salon, at home and on the go. </span></p>
+<p><span>Assembled with a Gold Titanium X-Pro wide blade and with "The One" cutter, this metal hair trimmer is able to edge up with laser lines and also blast through bulk.  And, with a slim skeleton style design to expose the blade for cooler operation, better sight line, and enhanced precision. “The One” deep tooth cutting blade for crunchiest, smoothest cutting with no pulling or snagging.</span></p>
+<p><span><strong>Features &amp; Benefits</strong>:</span></p>
+<ul>
+<li><span>Long-life digital brushless motor runs at 7,500 rpms</span></li>
+<li>Heavy-duty full metal body </li>
+<li><span>Gold titanium X-PRO Wide fixed blade and The One deep tooth black diamond carbon DLC moving blade</span></li>
+<li><span>Lithium-ion battery delivers 4 hours of cordless run-time</span></li>
+<li><span>Fully adjustable zero gap blade </span></li>
+<li><span>Universal USB rechargeable</span></li>
+<li><span>Engineered and designed in USA</span></li>
+</ul>
+<p><span><strong>Includes</strong>: </span></p>
+<ul>
+<li>StyleCraft Saber Trimmer</li>
+<li><span>Gold Titanium fixed wide X-Pro blade</span></li>
+<li><span>The One Black Diamond Carbon DLC moving blade</span></li>
+<li><span>Blade cap protector</span></li>
+<li><span>Micro USB charging cord</span></li>
+<li><span>Charging stand</span></li>
+<li><span>Mini screwdriver</span></li>
+</ul>
+<p> </p>
+</div>
+</div>
+<p> </p>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Gamma</s:tag>
+    <s:tag>Clipper</s:tag>
+    <s:tag>Gamma</s:tag>
+    <s:tag>Gamma+StyleCraft</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9025267597548</id>
+      <title>White</title>
+      <s:price currency="USD">500.00</s:price>
+      <s:sku/>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8986528252140</id>
+    <published>2025-08-14T18:19:41-05:00</published>
+    <updated>2025-08-14T18:19:41-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-influencer-combo"/>
+    <title>Babyliss Influencer Combo</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/2_c94f9fde-a78f-418e-8f0c-5e2fac4ed837.png?v=1755213577"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            160.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Insane Babyliss Deal- Grab any Babyliss Influencer FX Clipper &amp; Lo-ProFX Trimmer combo pack for only $160. </p>
+<h1 class="h2 product-single__title">BaByliss Influencer Clipper FX870RI</h1>
+<ul>
+<li>NEW Higher Speed, Higher Torque Brushless Motor – 6800 RPM</li>
+<li>NEW DLC Fade Blade (Replacement blade FX8010D)</li>
+<li>NEW Diamond-Textured Rubber Handle</li>
+<li>NEW Over 2-Hour Runtime</li>
+<li>5-Detent Taper Control</li>
+<li>All-Metal Housing</li>
+<li>Cord/cordless &amp; Dual Voltage</li>
+<li>Detent Hanging Hook</li>
+<li>Includes 8 Comb Attachments</li>
+<li>Limited 2-year warranty</li>
+</ul>
+<h1 class="h2 product-single__title">BaByliss Influencer Lo-PRO FX Trimmer</h1>
+<ul>
+<li class="b-features__item">Ultra-Low Profile Metal Shield Cover</li>
+<li class="b-features__item">High-Performance / High-Torque Brushless Motor</li>
+<li class="b-features__item">6,800 RPM</li>
+<li class="b-features__item">13,600 SPM</li>
+<li class="b-features__item">Lithium Ion Battery - Cord/Cordless</li>
+<li class="b-features__item">Up to 2.5 Hour Run Time</li>
+<li class="b-features__item">Zero-Gap Adjustable Black DLC Deep Tooth 2.0MM T-Blade (Replacement #FX707BD2)</li>
+<li class="b-features__item">Ergonomic Grip Housing</li>
+<li class="b-features__item">Dual Voltage</li>
+<li class="b-features__item">Limited 2-year warranty</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8986528252140</id>
+      <title>Red / Blue</title>
+      <s:price currency="USD">160.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8986528252140</id>
+      <title>Red / Yellow</title>
+      <s:price currency="USD">160.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8986528252140</id>
+      <title>Red / Red</title>
+      <s:price currency="USD">160.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8986528252140</id>
+      <title>Green / Blue</title>
+      <s:price currency="USD">160.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8986528252140</id>
+      <title>Green / Yellow</title>
+      <s:price currency="USD">160.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8986528252140</id>
+      <title>Green / Red</title>
+      <s:price currency="USD">160.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8986528252140</id>
+      <title>Purple / Blue</title>
+      <s:price currency="USD">160.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8986528252140</id>
+      <title>Purple / Yellow</title>
+      <s:price currency="USD">160.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8986528252140</id>
+      <title>Purple / Red</title>
+      <s:price currency="USD">160.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8985124471020</id>
+    <published>2025-08-12T11:48:40-05:00</published>
+    <updated>2025-08-12T11:48:40-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-lo-pro-fx-one-tan-clipper-trimmer-combo"/>
+    <title>Babyliss Lo Pro FX One Tan Clipper &amp; Trimmer Combo</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-4741.png?v=1755017303"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            259.98
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8985124471020</id>
+      <title>Default Title</title>
+      <s:price currency="USD">259.98</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8968037597420</id>
+    <published>2025-07-17T18:09:21-05:00</published>
+    <updated>2025-07-17T18:09:21-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-professional-x-lamborghini-diamante-cordless-set"/>
+    <title>JRL Professional X Lamborghini Diamante Cordless Clipper and Trimmer Combo (PREORDER)</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-1597.png?v=1752794030"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            399.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_JRL</s:tag>
+    <s:tag>JRL</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8968037597420</id>
+      <title>Yellow</title>
+      <s:price currency="USD">399.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8968037597420</id>
+      <title>Black</title>
+      <s:price currency="USD">399.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8963391914220</id>
+    <published>2025-07-10T16:09:33-05:00</published>
+    <updated>2025-07-10T16:09:33-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/5-tint-semi-permanent-enhancement-dye-combo-pack"/>
+    <title>5% Tint Semi-Permanent Enhancement Dye Combo Pack</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-2679.png?v=1752181791"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>No gimmicks. No shortcuts. Just real results.</span></p>
+<p><span>5% TINT was developed with barbers in mind—crafted for performance, not empty promises.</span></p>
+<p><span>No mixing. No shaking. No unnecessary steps.</span></p>
+<p><span>This formula is rub-proof, sweat-proof, and water-resistant. Designed for lasting, natural-looking results that both barbers and clients can rely on.</span></p>
+<p><span>Key features:</span></p>
+<ul>
+<li><span>Long-lasting, vibrant color</span></li>
+<li><span>Natural matte finish</span></li>
+<li><span>Ready-to-use, no dilution needed</span></li>
+<li><span>Compatible with both cordless and corded airbrush systems</span></li>
+</ul>
+<p>If you’re serious about your craft, it’s time to upgrade your color enhancement.</p>
+<p><span>Includes: (2) 4oz bottle of Barber Plug 5% Tint Semi-Permanent Enhancement</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8963391914220</id>
+      <title>Black</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8963391914220</id>
+      <title>Brown</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8963391914220</id>
+      <title>Mixed Pack</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8428314296556</id>
+    <published>2025-05-26T15:24:27-05:00</published>
+    <updated>2025-05-26T15:24:27-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-ghost-clipper-trimmer-shaver-combo"/>
+    <title>JRL Ghost Clipper Trimmer &amp; Shaver Combo</title>
+    <s:type>JRL Combo</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-9596.png?v=1717718174"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>JRL Combo<br>
+        <strong>Price: </strong>
+            425.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2 data-sourcepos="3:1-3:73" data-mce-fragment="1"><span style="color: #ff2a00;">This is a PREORDER Item.</span></h2>
+<p><span style="color: #ff2a00;">Secure your JRL Ghost Combo now for anticipated shipping in late summer 2024 <em>(subject to change | updates will be provided if this occurs)</em>. Expect a tracking number via email beforehand. We do this to clear our fulfillment queue. However, please note that this doesn't signify shipment. A confirmation email will be sent once your order ships. Kindly refrain from multiple update requests, as we will not have any updates for you until mid-late summer. </span></p>
+<p><span style="color: #ff2a00;">Shipment of your in-stock items may be delayed until your pre-order item is ready for shipping. To ensure faster delivery of your in-stock items, we recommend making two separate orders - one for your pre-order items and one for your in-stock items.</span></p>
+<p><span style="color: #ff2a00;" data-mce-fragment="1">When choosing "Pick Up" during checkout, expect an email notification once your order is prepared, anticipated for late summer 2024.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8428314296556</id>
+      <title>Default Title</title>
+      <s:price currency="USD">425.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8911201632492</id>
+    <published>2025-05-23T11:14:43-05:00</published>
+    <updated>2025-05-23T11:14:43-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro-fxone-loprofx-compact-clipper-trimmer-combo-pre-order"/>
+    <title>BaBylissPRO FXONE LoPROFX Compact Clipper &amp; Trimmer Combo</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/product_fxonecompact.png?v=1748016856"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            275.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-start="151" data-end="265" class=""><strong data-start="151" data-end="194">LoPROFX Compact Clipper + Trimmer Combo</strong><br data-start="194" data-end="197"><em data-start="197" data-end="265">Precision in a Smaller Package – Full Performance, Zero Compromise</em></p>
+<p data-start="267" data-end="578" class="">The <strong data-start="271" data-end="316">LoPROFX Compact Clipper and Trimmer Combo</strong> is engineered for barbers who demand top-tier performance in a sleek, compact design. Both tools feature powerful high-speed motors, long-lasting lithium-ion batteries, and durable anodized aluminum housings—built to keep up with your workflow without the bulk.</p>
+<p data-start="580" data-end="601" class=""><strong data-start="580" data-end="601">Clipper Features:</strong></p>
+<ul data-start="602" data-end="1176">
+<li data-start="602" data-end="642" class="">
+<p data-start="604" data-end="642" class="">Compact size with full cutting power</p>
+</li>
+<li data-start="643" data-end="682" class="">
+<p data-start="645" data-end="682" class="">High-speed motor delivers 6,500 RPM</p>
+</li>
+<li data-start="683" data-end="760" class="">
+<p data-start="685" data-end="760" class="">Up to 2.5 hours of runtime with the new high-capacity lithium-ion battery</p>
+</li>
+<li data-start="761" data-end="817" class="">
+<p data-start="763" data-end="817" class="">Durable, scratch-resistant anodized aluminum housing</p>
+</li>
+<li data-start="818" data-end="889" class="">
+<p data-start="820" data-end="889" class="">Black Titanium MIM Fade Blade (FX8022B) for smooth, precision fades</p>
+</li>
+<li data-start="890" data-end="954" class="">
+<p data-start="892" data-end="954" class="">Built-in oil reservoir keeps the blade lubricated during use</p>
+</li>
+<li data-start="955" data-end="1002" class="">
+<p data-start="957" data-end="1002" class="">Zero gap adjustable for ultra-close cutting</p>
+</li>
+<li data-start="1003" data-end="1042" class="">
+<p data-start="1005" data-end="1042" class="">Includes 6 clipper comb attachments</p>
+</li>
+<li data-start="1043" data-end="1088" class="">
+<p data-start="1045" data-end="1088" class="">USB-C charging compatible (cord included)</p>
+</li>
+<li data-start="1089" data-end="1141" class="">
+<p data-start="1091" data-end="1141" class="">Compatible with all COMPACT LoPROFX Series tools</p>
+</li>
+<li data-start="1142" data-end="1176" class="">
+<p data-start="1144" data-end="1176" class="">Includes 3-in-1 charging stand</p>
+</li>
+</ul>
+<p data-start="1178" data-end="1199" class=""><strong data-start="1178" data-end="1199">Trimmer Features:</strong></p>
+<ul data-start="1200" data-end="1639">
+<li data-start="1200" data-end="1251" class="">
+<p data-start="1202" data-end="1251" class="">Compact, lightweight design ideal for detailing</p>
+</li>
+<li data-start="1252" data-end="1284" class="">
+<p data-start="1254" data-end="1284" class="">High-speed motor (6,500 RPM)</p>
+</li>
+<li data-start="1285" data-end="1322" class="">
+<p data-start="1287" data-end="1322" class="">Up to 2 hours of cordless runtime</p>
+</li>
+<li data-start="1323" data-end="1409" class="">
+<p data-start="1325" data-end="1409" class="">Black Graphite Deep-Tooth T-Blade (FX707B2) for crisp outlines and sharp detailing</p>
+</li>
+<li data-start="1410" data-end="1456" class="">
+<p data-start="1412" data-end="1456" class="">Zero gap adjustable for ultimate precision</p>
+</li>
+<li data-start="1457" data-end="1493" class="">
+<p data-start="1459" data-end="1493" class="">USB-C compatible (cord included)</p>
+</li>
+<li data-start="1494" data-end="1551" class="">
+<p data-start="1496" data-end="1551" class="">Rugged anodized aluminum housing built for durability</p>
+</li>
+<li data-start="1552" data-end="1604" class="">
+<p data-start="1554" data-end="1604" class="">Compatible with all COMPACT LoPROFX Series tools</p>
+</li>
+<li data-start="1605" data-end="1639" class="">
+<p data-start="1607" data-end="1639" class="">Includes 3-in-1 charging stand</p>
+</li>
+</ul>
+<p data-start="1641" data-end="1902" class=""><strong data-start="1641" data-end="1677">The Complete Compact Powerhouse.</strong><br data-start="1677" data-end="1680">Designed for efficiency and control, this combo gives you the freedom of full performance in a streamlined format—ideal for tight workspaces, mobile barbers, or anyone who prefers lighter tools without sacrificing results.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8911201632492</id>
+      <title>Default Title</title>
+      <s:price currency="USD">275.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8905618850028</id>
+    <published>2025-05-19T11:32:48-05:00</published>
+    <updated>2025-05-19T11:32:48-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-fxone-lopro-clipper-fx02-foil-shaver-combo"/>
+    <title>Babyliss FXONE LoPro Clipper + FX02 Foil Shaver Combo</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/product_fxone_fx02.png?v=1747672255"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            299.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-start="0" data-end="57" class=""><strong data-start="0" data-end="57">FXONE LoPRO Clipper + FOILFX02 Shaver Ultimate Bundle</strong></p>
+<p data-start="59" data-end="274" class="">Level up your grooming game with this powerhouse bundle, combining the precision of the <strong data-start="147" data-end="184">BaBylissPRO FXONE LoPROFX Clipper</strong> with the ultra-smooth finish of the <strong data-start="221" data-end="273">BaBylissPRO FOILFX02 Cordless Double Foil Shaver</strong>.</p>
+<hr data-start="276" data-end="279" class="">
+<p data-start="281" data-end="301" class=""><strong data-start="281" data-end="301">What’s Included:</strong></p>
+<ul data-start="303" data-end="1200">
+<li data-start="303" data-end="847" class="">
+<p data-start="305" data-end="349" class=""><strong data-start="305" data-end="347">FXONE LoPROFX High Performance Clipper</strong></p>
+<ul data-start="352" data-end="847">
+<li data-start="352" data-end="403" class="">
+<p data-start="354" data-end="403" class="">NEW N1 Brushless Motor (6,800 RPM / 13,600 SPM)</p>
+</li>
+<li data-start="406" data-end="451" class="">
+<p data-start="408" data-end="451" class="">Dual Ball Bearings for smoother operation</p>
+</li>
+<li data-start="454" data-end="515" class="">
+<p data-start="456" data-end="515" class="">NEW MIM Blade with built-in oil reservoir</p>
+</li>
+<li data-start="518" data-end="565" class="">
+<p data-start="520" data-end="565" class="">Lower blade temperature for comfortable use</p>
+</li>
+<li data-start="568" data-end="614" class="">
+<p data-start="570" data-end="614" class="">Zero-gap adjustable for ultra-precise cuts</p>
+</li>
+<li data-start="617" data-end="653" class="">
+<p data-start="619" data-end="653" class="">NEW 5-detent locking taper lever</p>
+</li>
+<li data-start="656" data-end="706" class="">
+<p data-start="658" data-end="706" class="">Interchangeable FXONE lithium battery (FXBB24)</p>
+</li>
+<li data-start="709" data-end="741" class="">
+<p data-start="711" data-end="741" class="">Quick battery release button</p>
+</li>
+<li data-start="744" data-end="783" class="">
+<p data-start="746" data-end="783" class="">Ultra-low-profile all-metal housing</p>
+</li>
+<li data-start="786" data-end="817" class="">
+<p data-start="788" data-end="817" class="">Includes 8 comb attachments<br></p>
+</li>
+</ul>
+</li>
+<li data-start="849" data-end="880" class="">
+<p data-start="851" data-end="880" class=""><strong data-start="851" data-end="878">Universal FXONE Battery</strong></p>
+</li>
+<li data-start="881" data-end="908" class="">
+<p data-start="883" data-end="908" class=""><strong data-start="883" data-end="906">FXONE Charging Base</strong></p>
+</li>
+<li data-start="910" data-end="1200" class="">
+<p data-start="912" data-end="972" class=""><strong data-start="912" data-end="970">BaBylissPRO FOILFX02 Cordless Metal Double Foil Shaver</strong></p>
+<ul data-start="975" data-end="1200">
+<li data-start="975" data-end="1032" class="">
+<p data-start="977" data-end="1032" class="">Hypoallergenic gold foils / offset double-foil system</p>
+</li>
+<li data-start="1035" data-end="1086" class="">
+<p data-start="1037" data-end="1086" class="">Powerful rotary motor (10,000 RPM / 20,000 SPM)</p>
+</li>
+<li data-start="1089" data-end="1123" class="">
+<p data-start="1091" data-end="1123" class="">Up to 3 hours cordless runtime</p>
+</li>
+<li data-start="1126" data-end="1171" class="">
+<p data-start="1128" data-end="1171" class="">All-metal housing with auto cover shutoff</p>
+</li>
+<li data-start="1174" data-end="1200" class="">
+<p data-start="1176" data-end="1200" class="">Includes storage pouch</p>
+</li>
+</ul>
+</li>
+</ul>
+<hr data-start="1202" data-end="1205" class="">
+<p data-start="1207" data-end="1230" class=""><strong data-start="1207" data-end="1230">Why You'll Love It:</strong></p>
+<p data-start="1232" data-end="1500" class="">This dynamic duo delivers unmatched power and precision from fade to finish. Use the LoPRO clipper for effortless bulk removal, blending, and detailed taper work — then clean up necklines, facial hair, and edges with the FOILFX02 for that flawless, skin-close shave.</p>
+<p data-start="1502" data-end="1664" class=""><strong data-start="1502" data-end="1541">Powered by the FXONE Battery System</strong> — one battery for unlimited tools. Perfect for pro barbers or anyone who demands elite-level performance from their tools.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8905618850028</id>
+      <title>Default Title</title>
+      <s:price currency="USD">299.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7739786133740</id>
+    <published>2025-05-15T08:10:08-05:00</published>
+    <updated>2025-05-15T08:10:08-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-lo-pro-gold-combo-limited-edition"/>
+    <title>BaByliss Lo-PRO FX Gold Combo Limited Edition</title>
+    <s:type>Babyliss Combo</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_bf8c0448-58f0-4ae2-81e5-f59689032729.webp?v=1688058445"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>Babyliss Combo<br>
+        <strong>Price: </strong>
+            239.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<p data-mce-fragment="1"><strong data-mce-fragment="1"><span data-mce-fragment="1">BABYLISS LO PRO FX GOLD CLIPPER &amp; TRIMMER COMBO LIMITED EDITION FEATURES AND BENEFITS</span></strong><br data-mce-fragment="1"><span data-mce-fragment="1">CLIPPER:<br data-mce-fragment="1">• Ultra-Low Profile Metal Shield Cover<br data-mce-fragment="1">• High-Performance, High-Torque Brushless Motor - 6800RPM<br data-mce-fragment="1">• 5-Position Locking Metal Taper Arm<br data-mce-fragment="1">• Lithium-Ion Battery with 2.5 Hour Runtime<br data-mce-fragment="1">• Gold Titanium Fade Blade (Replacement: FX8010G)</span></p>
+<p data-mce-fragment="1"><span data-mce-fragment="1">TRIMMER:<br data-mce-fragment="1">• High-Performance, High-Torque Brushless Motor - 13,600 SPM<br data-mce-fragment="1">• Lithium-Ion Battery with 4 Hour Runtime<br data-mce-fragment="1">• Gold Titanium Deep Tooth T-Blade (Replacement: FX707G2)</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Combo</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7739786133740</id>
+      <title>Rose Gold</title>
+      <s:price currency="USD">239.95</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7739786133740</id>
+      <title>Gold</title>
+      <s:price currency="USD">239.95</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7871077155052</id>
+    <published>2025-05-15T08:08:50-05:00</published>
+    <updated>2025-05-15T08:08:50-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-pro-fx-combo-includes-free-babyliss-gift-kit"/>
+    <title>BaByliss FX3 Combo (Includes FREE Babyliss Gift Kit)</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/blackoutFX3_gift.png?v=1675124733"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            389.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="mb3">
+<div class="dangerous-html mb3">
+<div class="mb3">
+<div class="dangerous-html mb3">Brand New Factory Sealed BaByliss FX3 Professional High Torque Clipper #FXX3C (Dual Voltage) PRODUCT OVERVIEW The FX3 Collection is the 3rd generation of Ferrari-powered products from BaBylissPRO®. Every item features advanced high-torque brushless engines, ultra-sleek ergonomic European housings, and a unique embedded carbon texture grip surface.</div>
+<div class="dangerous-html mb3"></div>
+<div class="dangerous-html mb3">FEATURES AND BENEFITS • DLC/nickel titanium ultra-thin fade blade • Lithium polymer battery • 5 detent locking quick taper • 2 Speeds: 6,000 RPM and 7,000 RPM • 8 comb attachments • New Ferrari-designed high efficiency/torque brushless engine • 5-Hour runtime • Ergonomic design • 4 stage LED battery indicator • Hanging hook and hanging strap</div>
+</div>
+<div class="mb3">
+<div class="dangerous-html mb3">Babyliss Pro RED Ferrari Designed X3 Cord/Cordless, Adjustable Clipper FXX3C</div>
+</div>
+</div>
+<div class="dangerous-html mb3"><br></div>
+<div class="dangerous-html mb3"><br></div>
+<div class="dangerous-html mb3">Brand New Factory Sealed BaByliss FX3 Professional High Torque Trimmer #FXX3T (Dual Voltage) PRODUCT OVERVIEW The FX3 Collection is the 3rd generation of Ferrari-powered products from BaBylissPRO®. Every item features advanced high-torque brushless engines, ultra-sleek ergonomic European housings, and a unique embedded carbon texture grip surface. FEATURES AND BENEFITS • DLC/titanium zero-gap T-blade • Lithium polymer battery • 7,200 RPM • New Ferrari-designed high efficiency/torque brushless engine • 4-hour runtime • Ultra-thin ergonomic design • 4 stage LED battery indicator • 360 degree exposed blade • Hanging hook and hanging strap • Limited 2-year warranty<br>
+</div>
+</div>
+<div class="mb3">
+<div class="dangerous-html mb3">
+<ul>
+<li>The 3 Collection is the 3rd generation of Ferrari-powered products from BaBylissPRO. Every item features advanced high-torque engines ultra-sleek ergonomic European housings, and a unique embedded carbon texture grip surface. The BaBylissPRO 3 Collection is the ultimate combination of POWER, DESIGN, &amp; CUTTING PERFORMANCE.</li>
+<li>DLC / Nickel Titanium Zero-Gap T-Blade</li>
+<li>Lithium Polymer Battery</li>
+<li>Ergonomic Design</li>
+<li>4 Stage Led Battery Indicator</li>
+</ul>
+<div class="mb3">
+<div class="dangerous-html mb3">Auto shutoff cover Hypoallergenic gold-color titanium foils Lithium Ion battery High-speed rotary engine-10,000 RPM Cord/cordless Offset double-foil system 3-hour runtime Ergonomic design 4 stage LED battery indicator Hanging hook and strap included 100-240V WORLDWIDE USE</div>
+</div>
+<div class="mb3">
+<div class="dangerous-html mb3">BaByliss PRO FXX3S FX3 Collection Red High-Speed Off-Set Double Foil Shaver NEW</div>
+</div>
+<p> <br></p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Combo</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7871077155052</id>
+      <title>Default Title</title>
+      <s:price currency="USD">389.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8901043814636</id>
+    <published>2025-05-14T13:06:47-05:00</published>
+    <updated>2025-05-14T13:06:47-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-fxone-trimmer-shaver-combo"/>
+    <title>Babyliss FXONE Trimmer &amp; Shaver Combo</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/200.png?v=1759261786"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            351.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-start="143" data-end="241" class=""><strong data-start="143" data-end="187">BaBylissPRO FXONE Custom Grooming Bundle</strong><br data-start="187" data-end="190"><strong data-start="190" data-end="241">Choose 1 Trimmer + 1 Shaver | BlackFX or GoldFX</strong></p>
+<p data-start="243" data-end="542" class="">Experience next-level performance with the BaBylissPRO FXONE Custom Grooming Bundle. This set allows you to choose <strong data-start="358" data-end="373">one trimmer</strong> and <strong data-start="378" data-end="397">one foil shaver</strong> from the latest FXONE lineup. All tools are powered by the universal FXONE battery system, giving you extended runtime and ultimate convenience.</p>
+<h3 data-start="544" data-end="564" class="">Bundle Includes:</h3>
+<p data-start="565" data-end="596" class=""><strong data-start="565" data-end="596">One Trimmer of Your Choice:</strong></p>
+<ul data-start="597" data-end="852">
+<li data-start="597" data-end="726" class="">
+<p data-start="599" data-end="726" class=""><strong data-start="599" data-end="635">BlackFX FXONE Trimmer (FX799MB):</strong> Features a black graphite deep-tooth T-blade, knurled metal grip, and sleek black housing.</p>
+</li>
+<li data-start="727" data-end="852" class="">
+<p data-start="729" data-end="852" class=""><strong data-start="729" data-end="763">GoldFX FXONE Trimmer (FX799G):</strong> Comes with a DLC/titanium standard-tooth T-blade, gold metal body, and ergonomic design.</p>
+</li>
+</ul>
+<p data-start="854" data-end="884" class=""><strong data-start="854" data-end="884">One Shaver of Your Choice:</strong></p>
+<ul data-start="885" data-end="1131">
+<li data-start="885" data-end="1016" class="">
+<p data-start="887" data-end="1016" class=""><strong data-start="887" data-end="928">BlackFX FXONE Foil Shaver (FX79FSMB):</strong> Matte black finish, gold titanium foils, and pivoting foil head with locking mechanism.</p>
+</li>
+<li data-start="1017" data-end="1131" class="">
+<p data-start="1019" data-end="1131" class=""><strong data-start="1019" data-end="1058">GoldFX FXONE Foil Shaver (FX79FSG):</strong> Signature gold body, dual counter-cutting blades, and precision control.</p>
+</li>
+</ul>
+<h3 data-start="1133" data-end="1159" class="">FXONE System Features:</h3>
+<ul data-start="1160" data-end="1335">
+<li data-start="1160" data-end="1202" class="">
+<p data-start="1162" data-end="1202" class="">Interchangeable lithium battery (FXBB24)</p>
+</li>
+<li data-start="1203" data-end="1229" class="">
+<p data-start="1205" data-end="1229" class="">Up to 3 hours of runtime</p>
+</li>
+<li data-start="1230" data-end="1278" class="">
+<p data-start="1232" data-end="1278" class="">Quick-release button and LED battery indicator</p>
+</li>
+<li data-start="1279" data-end="1335" class="">
+<p data-start="1281" data-end="1335" class="">High-performance N1 brushless motor with dual bearings</p>
+</li>
+</ul>
+<h3 data-start="1337" data-end="1355" class="">Trimmer Specs:</h3>
+<ul data-start="1356" data-end="1458">
+<li data-start="1356" data-end="1380" class="">
+<p data-start="1358" data-end="1380" class="">7,200 RPM / 14,400 SPM</p>
+</li>
+<li data-start="1381" data-end="1410" class="">
+<p data-start="1383" data-end="1410" class="">Ergonomic all-metal housing</p>
+</li>
+<li data-start="1411" data-end="1458" class="">
+<p data-start="1413" data-end="1458" class="">Removable hair pocket and hidden hanging hook</p>
+</li>
+</ul>
+<h3 data-start="1460" data-end="1477" class="">Shaver Specs:</h3>
+<ul data-start="1478" data-end="1611">
+<li data-start="1478" data-end="1503" class="">
+<p data-start="1480" data-end="1503" class="">10,000 RPM / 20,000 SPM</p>
+</li>
+<li data-start="1504" data-end="1571" class="">
+<p data-start="1506" data-end="1571" class="">Offset double foil system with hypoallergenic gold titanium foils</p>
+</li>
+<li data-start="1572" data-end="1611" class="">
+<p data-start="1574" data-end="1611" class="">Magnetic foil cap and tapered end cap</p>
+</li>
+</ul>
+<p data-start="1613" data-end="1778" class="">Built for professionals who demand power, precision, and flexibility, the FXONE Custom Grooming Bundle gives you everything you need to perform at the highest level.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8901043814636</id>
+      <title>Black / Black</title>
+      <s:price currency="USD">351.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8901043814636</id>
+      <title>Black / Gold</title>
+      <s:price currency="USD">351.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8901043814636</id>
+      <title>Gold / Black</title>
+      <s:price currency="USD">351.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8901043814636</id>
+      <title>Gold / Gold</title>
+      <s:price currency="USD">351.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8897687060716</id>
+    <published>2025-05-09T17:35:05-05:00</published>
+    <updated>2025-05-09T17:35:05-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro-limitedfx-black-bluetrimmer-double-foil-shaver-combo-fxduofs2tbl"/>
+    <title>BaBylissPRO LimitedFX Black &amp; BlueTrimmer &amp; Double Foil Shaver Combo (FXDUOFS2TBL)</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/FXDUOFS2TBL_grp_2_900x_jpg.webp?v=1746830015"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            249.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="card__header">
+<h2 class="card__title heading h3">BaBylissPRO Limited FX Black &amp; Blue Cord/Cordless Trimmer &amp; Double Foil Shaver Set (FXDUOFS2TBL)</h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<p><span><strong>Features &amp; Benefits</strong></span>:</p>
+<ul>
+<li>Blue DLC/Titanium Standard-Tooth T-Blade (FX707BL)
+<ul>
+<li> Zero Gap Adjustable</li>
+</ul>
+</li>
+<li>Longer-Life N1 Brushless Motor
+<ul>
+<li>7,200 RPM / 14,400 SPM</li>
+</ul>
+</li>
+<li>High-Performance Lithium-Ion Battery
+<ul>
+<li>Up to 4 Hours of Runtime</li>
+<li>High Capacity — 3,300 mAh</li>
+</ul>
+</li>
+<li>All-Metal Housing with Textured Rubber Grip</li>
+<li>Inset Hanging Hook</li>
+<li>USB-C Compatible</li>
+<li>Hypoallergenic Blue Titanium Foils</li>
+<li>Offset Double-Foil System with Dual Counter-Cutting Blades</li>
+<li>All-Metal Housing Features Auto-Shutoff When Cap Is Placed on Shaver</li>
+<li>9,500 RPM High-Speed Motor</li>
+<li>Up to 3 Hours of Cordless Runtime</li>
+<li>Storage Pouch Included</li>
+</ul>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8897687060716</id>
+      <title>Default Title</title>
+      <s:price currency="USD">249.95</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8048745447660</id>
+    <published>2025-03-17T22:24:26-05:00</published>
+    <updated>2025-03-17T22:24:26-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/gamma-cyborg-combo"/>
+    <title>Gamma+ Cyborg Combo</title>
+    <s:type>SC | Gamma Combo</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Product_cyborgcombo.png?v=1698258480"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>SC | Gamma Combo<br>
+        <strong>Price: </strong>
+            299.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>This combo includes the Gamma+ Cyborg Clipper and Trimmer. </p>
+<p><strong>Cyborg Clipper Features &amp; Benefits</strong>:<br></p>
+<ul>
+<li>Assembled with a Fixed Black Diamond Faper blade and<span> </span>Black Diamond Deep Slim cutting blade<span> </span>for the smoothest operation and most efficient performances.</li>
+<li>7500 RPM Digital motor offers more efficient power transfer for smoother operation.</li>
+<li>High torque density with<span> </span>low vibration and sound.</li>
+<li>2 customizable click or floating levers* for left or right handed operation.</li>
+<li>Anti-sliding heavy-duty docking station with LED light.</li>
+<li>Charging time:<span> </span>150 minutes.</li>
+<li>Rechargeable battery. 4 LED lights indicate different battery level.</li>
+<li>Runtime:<span> </span>200 minutes.</li>
+<li>Heavy duty<span> </span>full metal body with ergonomic design. Recessed hand grip provides increased stability and safer handling.</li>
+</ul>
+<p><span><strong><meta charset="UTF-8">Cyborg Trimmer Features &amp; Benefits</strong></span>:</p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Low noise &amp; vibration</li>
+<li data-mce-fragment="1">Heavy duty metal body</li>
+<li data-mce-fragment="1">Digital brushless motor</li>
+<li data-mce-fragment="1">USB-C rechargeable</li>
+<li data-mce-fragment="1">Adjustable zero gap blade</li>
+<li data-mce-fragment="1">3 hour run-time lithium-ion battery</li>
+<li data-mce-fragment="1">Battery life indicator </li>
+</ul>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Gamma</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8048745447660</id>
+      <title>Default Title</title>
+      <s:price currency="USD">299.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8778718445804</id>
+    <published>2025-01-21T09:53:46-06:00</published>
+    <updated>2025-01-21T09:53:46-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-t45-clipper-t45-trimmer-combo-pre-order"/>
+    <title>Babyliss Tomb 45 T45 Clipper &amp; T45 Trimmer Combo (FXT45C) (FXT45T)</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG_3180_jpg.webp?v=1744044742"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            379.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>Meet the T45 Clipper. </span><span><strong>Features &amp; Benefits</strong>:</span></p>
+<ul id="collapsible-details-null" class="b-features">
+<li class="b-features__item">Black Titanium Metal Injection Molded (MIM) Fade Blade</li>
+<li class="b-features__item">5-Position Locking Stretch Taper Lever</li>
+<li class="b-features__item">Dual High-Capacity Lithium-Ion Batteries</li>
+<li class="b-features__item">Up to 4 Hours of Runtime</li>
+<li class="b-features__item">Compact Ergonomic Design</li>
+<li class="b-features__item">Rubber Grip and Secure Finger Grooves for Comfort and Control</li>
+<li class="b-features__item">Wireless Charging Compatible</li>
+<li class="b-features__item">DS1 Dual-Speed Motor</li>
+<li class="b-features__item">High Speed — 7,500 RPM</li>
+<li class="b-features__item">Low Speed — 6,800 RPM</li>
+<li class="b-features__item">Battery-Level LED Indicator Screen</li>
+<li class="b-features__item">Includes 6 Precision Comb Attachments</li>
+<li class="b-features__item">USB-C and FXCORD Compatible for Cord/ Cordless Use</li>
+</ul>
+<p><span>Meet the T45 Trimmer. </span><span><strong>Features &amp; Benefits</strong>:</span></p>
+<ul id="collapsible-details-null" class="b-features">
+<li class="b-features__item">Reversed Blade Orientation - Engineered for Line-Ups</li>
+<li class="b-features__item">Deep-Tooth Metal Injection Molded (MIM) T-Blade</li>
+<li class="b-features__item">Lower Blade Temperature</li>
+<li class="b-features__item">Built-In Oil Reservoir for Constant Lubrication</li>
+<li class="b-features__item">Zero Gap Adjustable</li>
+<li class="b-features__item">High-Capacity Lithium-Ion Battery</li>
+<li class="b-features__item">Up to 3 Hours of Runtime</li>
+<li class="b-features__item">Compact Ergonomic Design</li>
+<li class="b-features__item">Rubber Grip and Secure Finger Grooves for Comfort and Control</li>
+<li class="b-features__item">Magnetic Hair Pocket Door</li>
+<li class="b-features__item">Wireless Charging Compatible</li>
+<li class="b-features__item">DS1 Dual-Speed Motor</li>
+<li class="b-features__item">High Speed — 7,500 RPM</li>
+<li class="b-features__item">Low Speed — 6,800 RPM</li>
+<li class="b-features__item">Battery-Level LED Indicator Screen</li>
+</ul>
+<p><span>Combo includes 2 wireless charging pads.</span></p>
+<p><span><strong>Features &amp; Benefits</strong>:</span></p>
+<ul id="collapsible-details-null" class="b-features">
+<li class="b-features__item">USB-C Cord Compatible (Not Included)</li>
+<li class="b-features__item">Compatible with BaBylissPRO® Tomb45® Clipper (FXT45C) and Trimmer (FXT45T) (Sold Separately)</li>
+<li class="b-features__item">Tool Automatically Turns Off When Placed on Mat</li>
+<li class="b-features__item">Charge Any Wireless-Charging Compatible Device</li>
+<li class="b-features__item">LED Rim Indicates Active Charging</li>
+<li class="b-features__item">Align Base of Tool with Center of Charging Circle</li>
+</ul>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8778718445804</id>
+      <title>Default Title</title>
+      <s:price currency="USD">379.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8703749423340</id>
+    <published>2024-11-02T12:06:20-05:00</published>
+    <updated>2024-11-02T12:06:20-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/alpha-clipper-cyborg-trimmer-combo"/>
+    <title>Alpha Clipper + Cyborg Trimmer Combo</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/product_combo_instinctx_Saber-2.png?v=1730567028"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            318.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>This exclusive Barber Plug combo includes either a SC or Gamma+ Clipper and a Gamma+ Cyborg Trimmer. </p>
+<div class="card__header" data-mce-fragment="1">
+<h2 class="card__title heading h3" data-mce-fragment="1">StyleCraft Absolute Alpha Clipper</h2>
+</div>
+<div class="card__section" data-mce-fragment="1">
+<div class="rte text--pull" data-mce-fragment="1">
+<p data-mce-fragment="1"><strong data-mce-fragment="1">*Comes with all 3 colored lids (Black, Pink, &amp; Blue)</strong></p>
+<p data-mce-fragment="1"><span data-mce-fragment="1">A classic re-imagined. The StyleCraft Absolute Alpha clipper features our supercharged rotary motor that is more powerful, quieter, and lighter weight than similar clippers in its class<strong>.</strong> The Alpha not only includes a stand and magnetic guards, but is assembled with a universal modification bracket with 4 holes, for use with almost any other fixed blade. </span></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1"><span data-mce-fragment="1">Lithium-ion battery delivers an industry leading 240 minutes of cordless run-time with a 2-hour rapid charge. Featuring not only a hanging hook but a heavy-duty charging stand that is anchored by the hook for the ultimate stability and first of its kind universal mini-USB charging for global use.</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Equipped with shallow tooth cutting blade for general cutting and includes spare Gold Titanium deep tooth cutting blade for superior blending. Highest quality Black Diamond Carbon fixed blade stays cooler, rust free, and sharper longer. Fully adjustable blade can be easily zero gapped for the closest cut and finish.</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Includes universal bracket mod with 4 holes for use with other fixed blades (ideal for use with deep tooth Gamma+ cutter). 5-position click taper control for consistent precision accuracy. </span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Additional housing options including signature S|C Matte Black, Matte Metallic Pink and Matte Metallic Blue for 3 different modular, customizable modifications. </span></li>
+</ul>
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">Includes: </strong></span></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Stretch bracket</li>
+<li data-mce-fragment="1">Fusion blade</li>
+<li data-mce-fragment="1">Multiple lever colors</li>
+<li data-mce-fragment="1">5 magnetic guards (1/16”, 1/8”, 1/4”, 3/8”, 1/2”)</li>
+<li data-mce-fragment="1">Charging stand</li>
+<li data-mce-fragment="1">Mini screwdriver</li>
+<li data-mce-fragment="1">2 cutters</li>
+<li data-mce-fragment="1">4-hole universal bracket mod</li>
+<li data-mce-fragment="1">Cleaning/maintenance kit.</li>
+</ul>
+<div class="card__header" data-mce-fragment="1">
+<h2 class="card__title heading h3" data-mce-fragment="1">Gamma+ Absolute Alpha Clipper</h2>
+</div>
+<div class="card__section" data-mce-fragment="1">
+<div class="rte text--pull" data-mce-fragment="1">
+<p data-mce-fragment="1"><strong data-mce-fragment="1">3 Cases, 1 Clipper</strong></p>
+<p data-mce-fragment="1">A classic re-imagined. <span> </span><span>The </span><span>Gamma+ Absolute Alpha Clipper</span><span> features our supercharged rotary motor that is more powerful, quieter, and lighter weight than similar clippers in its class</span><span>.</span> The Alpha not only includes a stand and magnetic guards, but is assembled with a universal modification bracket with 4 holes, for use with almost any other fixed blade.</p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">
+<strong data-mce-fragment="1">4 Hour Cordless Run-time, charging stand &amp; mini USB charging: </strong>Lithium-ion battery delivers an industry leading 240 minutes of cordless run-time with a 2-hour rapid charge. Featuring not only a hanging hook but a heavy-duty charging stand that is anchored by the hook for the ultimate stability and first of its kind universal mini-USB charging for global use. </li>
+<li data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">Black Diamond Fixed Blade, Shallow tooth Cutter, &amp; Gold Deep Tooth Cutter</strong>: Equipped with shallow tooth cutting blade for general cutting and includes spare Gold Titanium deep tooth cutting blade for superior blending. Highest quality Black Diamond Carbon fixed blade stays cooler, rust free, and sharper longer. Fully adjustable blade can be easily zero gapped for the closest cut and finish. </span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">Universal Bracket Mod &amp; Floating Taper:</strong> Includes universal bracket mod with 4 holes for use with other fixed blades (ideal for use with deep tooth Gamma+ cutter). Floating taper control for infinite positions with precision accuracy.</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">Custom Body Kits</strong>: <span> </span><span>Additional housing options including signature Gamma+ Gold, Rose Gold and Chrome for 3 different modular, customizable modifications.</span></span></li>
+</ul>
+<h2 data-mce-fragment="1"><strong><span data-mce-fragment="1">Gamma+ Cyborg Trimmer</span></strong></h2>
+<p data-mce-fragment="1"><span data-mce-fragment="1">Includes 5 magnetic guards (1/16”, 1/8”, 1/4”, 3/8”, 1/2”), charging stand, mini screwdriver, 2 cutters, 4-hole universal bracket mod, &amp; cleaning/maintenance kit.</span></p>
+</div>
+</div>
+<p data-mce-fragment="1"><span data-mce-fragment="1">Boasting a powerful 7500 RPM motor, the Cyborg Trimmer effortlessly glides through hair, delivering highly precise and accurate cuts with minimal vibration. This trimmer's high torque density and superior performance make grooming the easiest part of your day.</span></p>
+<p><span>Equipped with a fixed Stainless-Steel X-Pro Wide blade and The One DLC deep tooth cutting blade, this trimmer guarantees exceptional cutting performance. Whether you're trimming hair, shaping beards, or creating intricate designs, these blades ensure clean and precise cuts every time. The fully adjustable zero-gap blade feature takes customization to the next level, providing the closest cut and finish for a flawless grooming experience.</span></p>
+<p><span>Powered by a long-lasting Lithium-Ion battery, this trimmer offers a remarkable 3-hour run-time, giving you uninterrupted grooming sessions. The 4 LED lights conveniently indicate different battery levels, allowing you to stay on top of your trimming game. When it's time to recharge, the anti-slip LED docking station comes to the rescue. Its innovative and space-saving design charges the trimmer in just 90 minutes. Additionally, you have the option to charge it with a universal USB-C cord, ensuring compatibility and convenience wherever you go.</span></p>
+<p><span>Crafted with a heavy-duty full metal body and an ergonomic design, this trimmer not only exudes durability but also provides increased stability and safer handling. The recessed hand grip adds an extra layer of control, allowing for precise maneuvers and comfortable usage. Its sleek skeleton design enhances visibility, allowing you to achieve maximum cutting precision, even in hard-to-reach areas.</span></p>
+<p><span><strong>Features &amp; Benefits</strong></span>:</p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Low noise &amp; vibration</li>
+<li data-mce-fragment="1">Heavy duty metal body</li>
+<li data-mce-fragment="1">Digital brushless motor</li>
+<li data-mce-fragment="1">USB-C rechargeable</li>
+<li data-mce-fragment="1">Adjustable zero gap blade</li>
+<li data-mce-fragment="1">3 hour run-time lithium-ion battery</li>
+<li data-mce-fragment="1">Battery life indicator </li>
+</ul>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Gamma</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8703749423340</id>
+      <title>Default Title</title>
+      <s:price currency="USD">318.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8048756752620</id>
+    <published>2024-10-13T23:54:56-05:00</published>
+    <updated>2024-10-13T23:54:56-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cocco-hyper-veloce-pro-combo"/>
+    <title>Cocco Hyper Veloce Pro Combo</title>
+    <s:type>Cocco Combo</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/5_9532c94d-3a48-4cde-80c8-b50b7a5669b8.png?v=1737400156"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>Cocco Combo<br>
+        <strong>Price: </strong>
+            390.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>This listing incudes two products. One Cocco clipper and one trimmer. </p>
+<h3>Clipper Description</h3>
+<div>
+<p class="p1"><strong>PROFESSIONAL HIGH TORQUE BRUSHLESS DC MOTOR (Version 2)</strong></p>
+<p class="p1">Our improved world-class brushless DC motor delivers ultra-smooth unmatched power, low noise, and longevity for an ultimate cutting experience</p>
+<p class="p1"><strong>LONG LASTING FAST CHARGING LITHIUM-ION BATTERY</strong></p>
+<p class="p1">Lithium-ion battery charges to full charge in 3 hours and provides 2 hours of run time, allowing continuous usage for busy days. The blue light will blink while charging is in process. Once fully charged, the battery indicator illuminates to a solid blue, and you are ready to go!</p>
+<p class="p1"><strong>DIGITAL GAP™ GRAPHENE TAPER BLADE</strong></p>
+<p class="p1">The HYPER VELOCE PRO CLIPPER features a world-class Digital Gap™ Graphene Taper Blade with an integrated skin protection system. The graphene blade provides natural lubrication, low friction, and temperature during continuous use. The graphene blade stays sharper and cooler longer and delivers a smooth, effortless cutting experience.</p>
+<p class="p1"><strong>ADJUSTABLE BLADE + PREMIUM GUARDS FOR VERSATILE STYLING</strong></p>
+<p class="p1">The HYPER VELOCE PRO CLIPPER features 5 levels of blade adjustment from 0 to 0.6mm and 8 sizes of detachable guards 1.5 mm, 3 mm, 4.8 mm, 6 mm, 10 mm, 13 mm, 16 mm, and 19 mm, ideal to dial in the precise length every time for the perfect cut.</p>
+<p class="p1"><strong>HYPER VELOCE PRO CLIPPER + SPECIAL DESIGN</strong></p>
+<p class="p1">The HYPER VELOCE PRO CLIPPER features all-metal aluminum alloy housing with ultra-lightweight technology, making it ideal for professional use. The special design gives better visual while cutting, which helps to get precision results every time.</p>
+<h4><strong>COCCO HYPER VELOCE PRO CLIPPER</strong></h4>
+<ul>
+<li>NEW Limited Edition Color</li>
+<li>NEW Design &amp; Comfortable Grip with easy power on/off thumb-shift</li>
+<li>Digital Gap™ Ambassador Graphene Taper Blade Pre-Installed</li>
+<li>Digital Gap™ Technology</li>
+<li>Color Matched Base Charging Station</li>
+<li>Set of 8 Cocco Premium Guards</li>
+</ul>
+<p> </p>
+<h3>Trimmer Description</h3>
+<div>
+<p><strong>PROFESSIONAL HIGH TORQUE BRUSHLESS DC MOTOR (Version 2)</strong></p>
+<p>Our improved world-class brushless DC motor delivers ultra-smooth unmatched power, low noise, and longevity for an ultimate cutting experience</p>
+<p><strong>LONG LASTING FAST CHARGING LITHIUM-ION BATTERY</strong></p>
+<p>Lithium-ion battery charges to full charge in 3 hours and provides 2 hours of run time, allowing continuous usage for busy days. The blue light will blink while charging is in process. Once fully charged, the battery indicator illuminates to a solid blue, and you are ready to go!</p>
+<p><strong>DIGITAL GAP™ AMBASSADOR DLC BLADE FOR DETAILING AND OUTLINING</strong></p>
+<p>Cocco Hyper Veloce Pro Trimmer features a world-class Digital Gap™ Ambassador DLC Blade with an integrated skin protection system. The Digital Gap™ Ambassador DLC Blade provides superior performance with touch-and-go lining.</p>
+<p><strong>COCCO HYPER VELOCE PRO TRIMMER + SPECIAL DESIGN</strong></p>
+<p>The HYPER VELOCE PRO Trimmer features all-metal aluminum alloy housing with ultra-lightweight technology, making it ideal for professional use. The special design gives better visuals while cutting, which helps to get precision results every time.</p>
+<p><strong>COCCO HYPER VELOCE PRO TRIMMER</strong></p>
+<ul>
+<li>NEW Limited Edition Color</li>
+<li>NEW Design &amp; Comfortable Grip with easy power on/off thumb-shift</li>
+<li>Digital Gap™ Ambassador DLC Blade Pre-Installed</li>
+<li>Digital Gap™ Technology</li>
+<li>Color Matched Base Charging Station</li>
+<li>
+<a href="https://www.coccohairpro.com/digital-gap-ambassador-graphene-blade.html"><em>add</em></a><span> </span>an Digital Gap™ Ambassador Graphene Trimmer Blade (not included. sold separately) </li>
+</ul>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Cocco</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8048756752620</id>
+      <title>Red</title>
+      <s:price currency="USD">390.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8048756752620</id>
+      <title>Orange</title>
+      <s:price currency="USD">390.00</s:price>
+      <s:sku>67465c971734a</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8048756752620</id>
+      <title>Yellow</title>
+      <s:price currency="USD">390.00</s:price>
+      <s:sku>67465c97eb6b1</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8048756752620</id>
+      <title>Green</title>
+      <s:price currency="USD">390.00</s:price>
+      <s:sku>67465c96467a3</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8048756752620</id>
+      <title>Blue</title>
+      <s:price currency="USD">390.00</s:price>
+      <s:sku>67465c956573c</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7862745006316</id>
+    <published>2024-10-09T23:16:35-05:00</published>
+    <updated>2024-10-09T23:16:35-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-boost-fx-clipper-and-trimmer-all-black"/>
+    <title>BaByliss Boost FX Clipper and Trimmer All Black Combo</title>
+    <s:type>Babyliss Combo</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_edc020eb-2404-4e06-8829-eee9002a252d.jpg?v=1673647026"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>Babyliss Combo<br>
+        <strong>Price: </strong>
+            389.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">BaByliss PRO BOOST+ Matte BLACK Lithium Cordless Clipper &amp; Trimmer combo</strong></span></p>
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">Babyliss Clipper FX870BP-MB</strong></span></p>
+<p data-mce-fragment="1"><span data-mce-fragment="1">The BaBylissPRO Matte Black Boost+ Lithium Clipper comes equipped with a *new* DLC replacement blade(FX8010D) and a new diamond-textured rubber handle, making it more comfortable to use throughout your workday! With a higher speed, a high-torque brushless motor, and a new lithium-ion battery the new Matte Black Boost+ has a run time of over 4 hours!</span></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1"><span data-mce-fragment="1">5-Detent Taper Control</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">All-Metal Housing</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">3300mAh Lithium Ion Battery (4-Hour Run-Time)</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Cord/Cordless</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Dual Voltage</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Hanging Hook</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Includes 8 Comb Attachments</span></li>
+</ul>
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">Babyliss Trimmer FX787BP-MB</strong></span></p>
+<p data-mce-fragment="1"><span data-mce-fragment="1">The BaBylissPRO Matte Black Boost+ Metal Lithium Outlining Trimmer comes equipped with a *new* DLC deep-tooth blade(FX707BD2) and a new diamond-textured rubber handle, making it more comfortable to use throughout your workday! With a high-speed, high-torque brushless motor and a new lithium-ion battery, the new Matte Black Boost+ has a run time of over 4 hours!</span></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1"><span data-mce-fragment="1">All-Metal Housing</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Dual Voltage</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Cord/Cordless</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Detent Hanging Hook</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">3300 mAh Lithium-Ion Battery (Over 4-Hour Runtime)</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">High-Speed, High-Torque Brushless Motor (7200 RPM)</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7862745006316</id>
+      <title>Default Title</title>
+      <s:price currency="USD">389.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7089234084027</id>
+    <published>2024-10-09T23:15:41-05:00</published>
+    <updated>2024-10-09T23:15:41-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-pro-fx-3-clipper-trimmer-and-shaver-combo"/>
+    <title>BaByliss FX3 Clipper, Trimmer, and Shaver Combo</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_da527c13-dacd-42ad-abdf-af04b0ef8546.jpg?v=1674880236"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            389.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="mb3">
+<div class="dangerous-html mb3">
+<div class="mb3">
+<div class="dangerous-html mb3">Brand New Factory Sealed BaByliss FX3 Professional High Torque Clipper #FXX3C (Dual Voltage) PRODUCT OVERVIEW The FX3 Collection is the 3rd generation of Ferrari-powered products from BaBylissPRO®. Every item features advanced high-torque brushless engines, ultra-sleek ergonomic European housings, and a unique embedded carbon texture grip surface.</div>
+<div class="dangerous-html mb3"></div>
+<div class="dangerous-html mb3">FEATURES AND BENEFITS • DLC/nickel titanium ultra-thin fade blade • Lithium polymer battery • 5 detent locking quick taper • 2 Speeds: 6,000 RPM and 7,000 RPM • 8 comb attachments • New Ferrari-designed high efficiency/torque brushless engine • 5-Hour runtime • Ergonomic design • 4 stage LED battery indicator • Hanging hook and hanging strap</div>
+</div>
+<div class="mb3">
+<div class="dangerous-html mb3">Babyliss Pro RED Ferrari Designed X3 Cord/Cordless, Adjustable Clipper FXX3C</div>
+</div>
+</div>
+<div class="dangerous-html mb3"><br></div>
+<div class="dangerous-html mb3"><br></div>
+<div class="dangerous-html mb3">Brand New Factory Sealed BaByliss FX3 Professional High Torque Trimmer #FXX3T (Dual Voltage) PRODUCT OVERVIEW The FX3 Collection is the 3rd generation of Ferrari-powered products from BaBylissPRO®. Every item features advanced high-torque brushless engines, ultra-sleek ergonomic European housings, and a unique embedded carbon texture grip surface. FEATURES AND BENEFITS • DLC/titanium zero-gap T-blade • Lithium polymer battery • 7,200 RPM • New Ferrari-designed high efficiency/torque brushless engine • 4-hour runtime • Ultra-thin ergonomic design • 4 stage LED battery indicator • 360 degree exposed blade • Hanging hook and hanging strap • Limited 2-year warranty<br>
+</div>
+</div>
+<div class="mb3">
+<div class="dangerous-html mb3">
+<ul>
+<li>The 3 Collection is the 3rd generation of Ferrari-powered products from BaBylissPRO. Every item features advanced high-torque engines ultra-sleek ergonomic European housings, and a unique embedded carbon texture grip surface. The BaBylissPRO 3 Collection is the ultimate combination of POWER, DESIGN, &amp; CUTTING PERFORMANCE.</li>
+<li>DLC / Nickel Titanium Zero-Gap T-Blade</li>
+<li>Lithium Polymer Battery</li>
+<li>Ergonomic Design</li>
+<li>4 Stage Led Battery Indicator</li>
+</ul>
+<div class="mb3">
+<div class="dangerous-html mb3">Auto shutoff cover Hypoallergenic gold-color titanium foils Lithium Ion battery High-speed rotary engine-10,000 RPM Cord/cordless Offset double-foil system 3-hour runtime Ergonomic design 4 stage LED battery indicator Hanging hook and strap included 100-240V WORLDWIDE USE</div>
+</div>
+<div class="mb3">
+<div class="dangerous-html mb3">BaByliss PRO FXX3S FX3 Collection Red High-Speed Off-Set Double Foil Shaver NEW</div>
+</div>
+<p> <br></p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Combo</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7089234084027</id>
+      <title>Default Title</title>
+      <s:price currency="USD">389.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6819612229819</id>
+    <published>2024-10-09T23:15:21-05:00</published>
+    <updated>2024-10-09T23:15:21-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/black-and-gold-babyliss-combo-pack-free-blades"/>
+    <title>BaByliss Clipper with Skeleton Trimmer, Double Foil Shaver, &amp; Babyliss Massager Combo Pack</title>
+    <s:type>Babyliss Combo</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/3_06db09a9-40a5-4d52-a0ad-6d86f01d6a83.png?v=1744149541"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>Babyliss Combo<br>
+        <strong>Price: </strong>
+            459.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>This combo's trimmer color (black or gold) will be randomly selected at the time of fulfillment.</p>
+<p><meta charset="utf-8"><span data-mce-fragment="1">Includes free accessory or cleaning product. Free items are randomly selected at fulfillment (no color, style, or brand is guaranteed). </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Combo</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6819612229819</id>
+      <title>Default Title</title>
+      <s:price currency="USD">459.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6249054666939</id>
+    <published>2024-10-09T23:15:03-05:00</published>
+    <updated>2024-10-09T23:15:03-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/rose-gold-babyliss-combo-with-combs"/>
+    <title>BaByliss Clipper, Skeleton Trimmer and Double Foil Shaver with Combs Combo</title>
+    <s:type>Babyliss Combo</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_45b031c9-15a1-4d70-bda5-7081d610a97d.jpg?v=1635010361"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>Babyliss Combo<br>
+        <strong>Price: </strong>
+            399.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="mb3" data-mce-fragment="1">
+<div class="dangerous-html mb3" data-mce-fragment="1">
+<p data-mce-fragment="1">The BaBylissPRO GoldFX Clipper brings muscle car-level engineering and decision to give you a picture-perfect cut every time. The titanium-coated blade offers close and precise cutting to keep your look sharp and ready for every occasion. <span data-mce-fragment="1">There is never a dull moment nor a dull shave with the premium </span><span data-mce-fragment="1">BaByliss clipper combo</span><span data-mce-fragment="1">, which is available in both corded and cordless models.</span><span data-mce-fragment="1"> </span></p>
+</div>
+</div>
+<div class="mb3" data-mce-fragment="1">
+<div class="dangerous-html mb3" data-mce-fragment="1">
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">This clipper features a lithium ion battery with up to two hours of run time for a complete haircut.</li>
+<li data-mce-fragment="1">A high-torque brushless Ferrari-designed engine combines with a titanium-coated blade for precision cuts with any hair texture or type.</li>
+<li data-mce-fragment="1">It includes eight comb attachments to help you achieve the perfect look.</li>
+<li data-mce-fragment="1">This clipper is available both corded and cordless with dual voltage operation.</li>
+<li data-mce-fragment="1">You will love the feel of the all-metal housing/knurled barbell grip.</li>
+</ul>
+</div>
+</div>
+<p data-mce-fragment="1">Babyliss Skeleton Trimmer: <br data-mce-fragment="1"></p>
+<div class="mb3" data-mce-fragment="1">
+<div class="dangerous-html mb3" data-mce-fragment="1">
+<p data-mce-fragment="1">GoldFX is a professional, all-metal, cord/cordless lithium outlining trimmer. Featuring an exposed T-blade with 360 degree views, making this the first of a kind! The perfect tool for crispy edge-ups, hard lines, and all other detail work. Welcome to the new gold standard of outlining trimmers.</p>
+</div>
+</div>
+<div class="mb3" data-mce-fragment="1">
+<div class="dangerous-html mb3" data-mce-fragment="1">
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Zero-gap exposed T-blade with 360° view</li>
+<li data-mce-fragment="1">High-torque brushless, 7200 RPM engine</li>
+<li data-mce-fragment="1">All-metal housing</li>
+<li data-mce-fragment="1">Knurled barbell grip</li>
+<li data-mce-fragment="1">Lithium ion battery/ 2-hour runtime</li>
+<li data-mce-fragment="1">Cord/cordless–dual voltage</li>
+<li data-mce-fragment="1">Detent hanging hook</li>
+<li data-mce-fragment="1">Limited 2-year warranty</li>
+</ul>
+<p data-mce-fragment="1"> Babyliss Pro Foil Shaver:</p>
+<p data-mce-fragment="1">The BaBylissPRO FOILFX02 Cordless Metal Double Foil Shaver is full-size metal foil shaver equipped with a powerful rotary motor. A great tool for an extra-close shave on the neck, face, &amp; all around the hairline.</p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Combo</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6249054666939</id>
+      <title>Gold</title>
+      <s:price currency="USD">399.95</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6249054666939</id>
+      <title>Chrome</title>
+      <s:price currency="USD">399.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6251346100411</id>
+    <published>2024-10-09T23:14:53-05:00</published>
+    <updated>2024-10-09T23:14:53-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-pro-combo-pack-gold"/>
+    <title>BaByliss Skeleton Trimmer and Double Foil Shaver Combo</title>
+    <s:type>Babyliss Combo</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/7d1390a6-4cc2-4c04-bdf9-f382c23fb6ba.png?v=1634623999"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>Babyliss Combo<br>
+        <strong>Price: </strong>
+            229.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1"><span data-mce-fragment="1">Babyliss Skeleton Trimmer: </span></p>
+<div class="mb3" data-mce-fragment="1">
+<div class="dangerous-html mb3" data-mce-fragment="1">
+<p data-mce-fragment="1">A professional, all-metal, cord/cordless lithium outlining trimmer. Featuring an exposed T-blade with 360 degree views, making this the first of a kind! The perfect tool for crispy edge-ups, hard lines, and all other detail work. Welcome to the new gold standard of outlining trimmers.</p>
+</div>
+</div>
+<div class="mb3" data-mce-fragment="1">
+<div class="dangerous-html mb3" data-mce-fragment="1">
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Zero-gap exposed T-blade with 360° view</li>
+<li data-mce-fragment="1">High-torque brushless, 7200 RPM engine</li>
+<li data-mce-fragment="1">All-metal housing</li>
+<li data-mce-fragment="1">Knurled barbell grip</li>
+<li data-mce-fragment="1">Lithium ion battery/ 2-hour runtime</li>
+<li data-mce-fragment="1">Cord/cordless–dual voltage</li>
+<li data-mce-fragment="1">Detent hanging hook</li>
+<li data-mce-fragment="1">Limited 2-year warranty</li>
+</ul>
+<p data-mce-fragment="1"> </p>
+<p data-mce-fragment="1">Babyliss Pro Foil Shaver:</p>
+<p data-mce-fragment="1">The BaBylissPRO FOILFX02 Cordless Metal Double Foil Shaver is full-size metal foil shaver equipped with a powerful rotary motor. A great tool for an extra-close shave on the neck, face, &amp; all around the hairline.</p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Combo</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6251346100411</id>
+      <title>Rose Gold</title>
+      <s:price currency="USD">229.95</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6251346100411</id>
+      <title>Silver</title>
+      <s:price currency="USD">229.95</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6251346100411</id>
+      <title>Gold</title>
+      <s:price currency="USD">229.95</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7198594891963</id>
+    <published>2024-10-09T21:23:14-05:00</published>
+    <updated>2024-10-09T21:23:14-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/jrl-fresh-fade-2020-combo"/>
+    <title>Jrl Fresh Fade 2020 Combo</title>
+    <s:type>JRL Combo</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_a08761e8-b841-4191-8f53-bd0fd1a359ec.jpg?v=1666358770"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>JRL Combo<br>
+        <strong>Price: </strong>
+            250.00 - 285.99
+            <a href="https://thebarberplug.com/products/jrl-fresh-fade-2020-combo">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="product-block-list__item product-block-list__item--description" data-mce-fragment="1">
+<div class="card" data-mce-fragment="1">
+<div class="card__section" data-mce-fragment="1">
+<div class="rte text--pull" data-mce-fragment="1">
+<p class="product-meta__title heading h1" data-mce-fragment="1">Jrl FreshFade 2020C Clipper &amp; 2020T Trimmer Combo.</p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">JRL FreshFade 2020C Cordless Clipper</strong></p>
+<ul data-rte-list="default" data-mce-fragment="1">
+<li data-mce-fragment="1">Advanced Lever-locking Feature Maintains Lever Secure For Extended Use</li>
+<li data-mce-fragment="1">4 Hours Battery Life</li>
+<li data-mce-fragment="1">Revolutionary Cool Blade</li>
+<li data-mce-fragment="1">2-adjustable speeds for cutting versatility ( 6,000 &amp; 7,200 revolutions per minute)</li>
+<li data-mce-fragment="1">Quiet Motor</li>
+<li data-mce-fragment="1">Lithium Ion Battery</li>
+<li data-mce-fragment="1">Hanging Hook</li>
+<li data-mce-fragment="1">Patented Smart-Clip Technology</li>
+<li data-mce-fragment="1">Longer Cutting Range opens more, from 0.5-3.5mm</li>
+<li data-mce-fragment="1">
+<p class="" data-mce-fragment="1">Accessories: 1 Screwdriver, 1 Brush, 1 Lubricant Oil, 1 Blade Protector, 10 Comb Guards (½#, 1#, 1-1/2#, 2#, 3#, 4#, 5#, 6#, 7#, 8#), 1 US Plug</p>
+</li>
+</ul>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">JRL FreshFade 2020T Trimmer</strong></p>
+<ul data-rte-list="default" data-mce-fragment="1">
+<li data-mce-fragment="1">360° Exposed Ultra Sharp T shape blade</li>
+<li data-mce-fragment="1">Patented Smart-Clip Technology</li>
+<li data-mce-fragment="1">Cool Blade Technology: Blade stays cool and Sharp after extended use</li>
+<li data-mce-fragment="1">2 Hours battery life</li>
+<li data-mce-fragment="1">7,200 Revolutions Per Minute</li>
+<li data-mce-fragment="1">Superior Motor: 3 times more powerful on torsion than most trimmers on the market.</li>
+<li data-mce-fragment="1">Quiet Motor: Quiet motor, under 60dB, creates quiet working environment</li>
+<li data-mce-fragment="1">Global Universal Voltage</li>
+<li data-mce-fragment="1">Stainless Steel blade Ideal For lining designing and dry shaving</li>
+<li data-mce-fragment="1">Hanging Hook</li>
+<li data-mce-fragment="1">
+<p class="" data-mce-fragment="1">Accessories: 1 Screwdriver, 1 Brush, 1 Lubricant Oil, 1 Blade Protector, 1 US Plug</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="product-block-list__item product-block-list__item--trust" data-mce-fragment="1">
+<div class="card" data-mce-fragment="1">
+<div class="card__header card__header--flex" data-mce-fragment="1">
+<h2 class="card__title heading h3" data-mce-fragment="1"></h2>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_JRL</s:tag>
+    <s:tag>Combo</s:tag>
+    <s:tag>JRL</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7198594891963</id>
+      <title>Gold</title>
+      <s:price currency="USD">250.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7198594891963</id>
+      <title>Chrome</title>
+      <s:price currency="USD">285.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+</feed>

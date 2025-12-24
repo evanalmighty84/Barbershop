@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/wahl-trimmer.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2025-09-10T18:00:00-05:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/9012005667052</id>
+    <published>2025-09-10T18:00:00-05:00</published>
+    <updated>2025-09-10T18:00:00-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/wahl-professional-limited-edition-matte-black-nightshade-hi-viz-trimmer-3026806-preorder"/>
+    <title>Wahl Professional Limited Edition Matte Black Nightshade Hi-Viz Trimmer (3026806) (Preorder)</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-2369.webp?v=1757545151"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            199.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<p><span><strong>Wahl Professional Hi-Viz Cordless Trimmer<br><br>Features &amp; Benefits</strong></span>:</p>
+<ul type="disc">
+<li class="m_-4836003905729451594MsoListParagraph">
+<strong>Ultra-High 360-degree exposed T-Blade</strong><u></u><u></u>
+</li>
+<ul type="circle">
+<li class="m_-4836003905729451594MsoListParagraph">Perfect for lineups, outlining, detailing, and any other intricate work<u></u><u></u>
+</li>
+<li class="m_-4836003905729451594MsoListParagraph">Zero-gap capabilities with super close cutting abilities<u></u><u></u>
+</li>
+<li class="m_-4836003905729451594MsoListParagraph">DLC blades remain 8x Cooler &amp; Sharper than traditional steel blades<u></u>
+</li>
+</ul>
+<li class="m_-4836003905729451594MsoListParagraph">
+<strong>Full-Sized Clipper Motor</strong><u></u><u></u>
+</li>
+<ul type="circle">
+<li class="m_-4836003905729451594MsoListParagraph">Adaptive Speed Control AKA Constant Speed Control (Increases speed when bogged down)<u></u>
+</li>
+<li class="m_-4836003905729451594MsoListParagraph">Ability to debulk even the thickest of hair types<u></u><u></u>
+</li>
+<li class="m_-4836003905729451594MsoListParagraph">2 hour+ battery life with LED charge indicators<u></u><u></u>
+</li>
+<ul type="square">
+<li class="m_-4836003905729451594MsoListParagraph">Super-fast recharge capability<u></u><u></u>
+</li>
+</ul>
+<li class="m_-4836003905729451594MsoListParagraph">USB-C Charging port for charging on the go</li>
+</ul>
+<li class="m_-4836003905729451594MsoListParagraph">
+<strong>Brilliant ergonomic design with Comfort Curves</strong><u></u><u></u>
+</li>
+<ul type="circle">
+<li class="m_-4836003905729451594MsoListParagraph">Designed for maximum performance and comfort with minimal wrist strain<u></u>
+</li>
+<li class="m_-4836003905729451594MsoListParagraph">Industry-specific finger placements to be user friendly<u></u><u></u>
+</li>
+<li class="m_-4836003905729451594MsoListParagraph">maximum durability with all-metal housing to stand up to those “Uh-oh” moments<u></u><u></u>
+</li>
+</ul>
+<li class="m_-4836003905729451594MsoListParagraph">
+<strong>Brand-New Interchangeable Charge stand included</strong><u></u><u></u>
+</li>
+<ul type="circle">
+<li class="m_-4836003905729451594MsoListParagraph">Power station owners can interchange their inserts to charge any 5V Wahl clippers/Trimmer/Shaver</li>
+</ul>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Wahl</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9012005667052</id>
+      <title>Black</title>
+      <s:price currency="USD">199.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9012005667052</id>
+      <title>Silver</title>
+      <s:price currency="USD">199.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8035379282156</id>
+    <published>2023-10-18T08:35:36-05:00</published>
+    <updated>2023-10-18T08:35:36-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/wahl-professional-hi-viz-cord-cordless-trimmer"/>
+    <title>Wahl Professional Hi-Viz Cord/Cordless Trimmer (3023699)</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/D5A4F476-C6E5-4D07-A3DD-9B0389CE8CB4.jpg?v=1697636259"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            189.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<p><span><strong>Wahl Professional Hi-Viz Cordless Trimmer<br><br>Features &amp; Benefits</strong></span>:</p>
+<ul type="disc">
+<li class="m_-4836003905729451594MsoListParagraph">
+<strong>Ultra-High 360-degree exposed T-Blade</strong><u></u><u></u>
+</li>
+<ul type="circle">
+<li class="m_-4836003905729451594MsoListParagraph">Perfect for lineups, outlining, detailing, and any other intricate work<u></u><u></u>
+</li>
+<li class="m_-4836003905729451594MsoListParagraph">Zero-gap capabilities with super close cutting abilities<u></u><u></u>
+</li>
+<li class="m_-4836003905729451594MsoListParagraph">DLC blades remain 8x Cooler &amp; Sharper than traditional steel blades<u></u>
+</li>
+</ul>
+<li class="m_-4836003905729451594MsoListParagraph">
+<strong>Full-Sized Clipper Motor</strong><u></u><u></u>
+</li>
+<ul type="circle">
+<li class="m_-4836003905729451594MsoListParagraph">Adaptive Speed Control AKA Constant Speed Control (Increases speed when bogged down)<u></u>
+</li>
+<li class="m_-4836003905729451594MsoListParagraph">Ability to debulk even the thickest of hair types<u></u><u></u>
+</li>
+<li class="m_-4836003905729451594MsoListParagraph">2 hour+ battery life with LED charge indicators<u></u><u></u>
+</li>
+<ul type="square">
+<li class="m_-4836003905729451594MsoListParagraph">Super-fast recharge capability<u></u><u></u>
+</li>
+</ul>
+<li class="m_-4836003905729451594MsoListParagraph">USB-C Charging port for charging on the go</li>
+</ul>
+<li class="m_-4836003905729451594MsoListParagraph">
+<strong>Brilliant ergonomic design with Comfort Curves</strong><u></u><u></u>
+</li>
+<ul type="circle">
+<li class="m_-4836003905729451594MsoListParagraph">Designed for maximum performance and comfort with minimal wrist strain<u></u>
+</li>
+<li class="m_-4836003905729451594MsoListParagraph">Industry-specific finger placements to be user friendly<u></u><u></u>
+</li>
+<li class="m_-4836003905729451594MsoListParagraph">maximum durability with all-metal housing to stand up to those “Uh-oh” moments<u></u><u></u>
+</li>
+</ul>
+<li class="m_-4836003905729451594MsoListParagraph">
+<strong>Brand-New Interchangeable Charge stand included</strong><u></u><u></u>
+</li>
+<ul type="circle">
+<li class="m_-4836003905729451594MsoListParagraph">Power station owners can interchange their inserts to charge any 5V Wahl clippers/Trimmer/Shaver</li>
+</ul>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Wahl</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8035379282156</id>
+      <title>Silver</title>
+      <s:price currency="USD">189.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7796026376428</id>
+    <published>2022-10-17T11:32:44-05:00</published>
+    <updated>2022-10-17T11:32:44-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/wahl-detailer-cordless-gold"/>
+    <title>Wahl Detailer Cordless Gold 08171-700</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_1de3736c-2cdf-4d6e-9604-f08065722757.jpg?v=1666024372"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            149.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<h1>WAHL Professional Cordless Gold Detailer Li Trimmer</h1>
+<h3><strong>Item # 8171-700</strong></h3>
+<h3> </h3>
+<h3><span><strong>Description:</strong></span></h3>
+<ul>
+<li>DESIGNED FOR: extremely close trimming creates a crisp, clean line, extended blade cutting area produces faster cutting results facial hair detailing and design</li>
+<li>High carbon steel blades with titanium &amp;  diamond Coatings stay cool, longer lasting lasting, no sharpening needed resists corrosion and extremely strong</li>
+<li>Smart Led: Solid = full charge, Flashing = Low charge &amp; Pulse = Charging </li>
+<li>BLADE: 2215-700 ADJUSTABLE T-WIDE BLADE</li>
+<li>MOTOR: ROTARY</li>
+<li>BATTERY: LITHIUM-ION</li>
+<li>RUN TIME: 100 MINUTES</li>
+<li>CHARGE STAND WEIGHT: .53 LBS</li>
+</ul>
+<h3><span><strong>Includes:</strong></span></h3>
+<ul>
+<li>Professional Trimmer </li>
+<li>3 trimmer guides (1/16"-3/16")</li>
+<li>Power Cord</li>
+<li>Charge Stand</li>
+<li>Pr0-set Tool</li>
+<li>Pre-shave brush</li>
+<li>Oil</li>
+<li>Cleaning brush Operating instructions</li>
+<li>Red blade guard</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7796026376428</id>
+      <title>Default Title</title>
+      <s:price currency="USD">149.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6005610971323</id>
+    <published>2021-04-14T22:31:08-05:00</published>
+    <updated>2021-04-14T22:31:08-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/wahl-detailer"/>
+    <title>Wahl Detailer Corded 08171</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_9dd55e1a-a8cc-4f0c-b34c-38a3140a5319.jpg?v=1653435097"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            89.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Wahl Detailer </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Wahl</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:tag>Wahl</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6005610971323</id>
+      <title>Default Title</title>
+      <s:price currency="USD">89.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/5965517160635</id>
+    <published>2021-02-27T04:17:22-06:00</published>
+    <updated>2021-02-27T04:17:22-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/wahl-detailer-cordless"/>
+    <title>Wahl Detailer Cordless 08171</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_de0be5b9-60f3-48d2-9e26-83138ac37d07.jpg?v=1653435100"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            139.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="">
+<div class="dangerous-html mb3"><span>The Wahl 8171 5 Star Series Cord/Cordless Clipper/Trimmer Detailer Li provides professional-level precision and accuracy. Its cordless design makes it easy to maneuver and use. </span></div>
+</div>
+<div class="">
+<div class="dangerous-html mb3">
+<ul>
+<li>PROFESSIONAL PRECISION: From Wahl Professional's commercial grade line of products, the Wahl Professional 5-Star Series Lithium-Ion Cord/Cordless Detailer Li is intended for professional use only and is designed to deliver the sharp performance that experts demand.</li>
+<li>EXCELLENT EFFICIENCE: The barber's favorite trimmer has gone cordless! This professional quality USA-made unit is for everyday use in the busy barbershop or salon. The Cordless Detailer Li comes equipped with an extremely close cutting t-wide blade designed for detailing and fine line trimming, a lithium ion battery, and a recharging stand with a unique swivel cord rotation feature. Runs corded or cordless!</li>
+<li>ACCESSORIES INCLUDED: Wahl Professional Wahl Professional 5-Star Series Lithium-Ion Cord/Cordless Detailer Li includes trimmer, 3 trimming guides (1/16" - 3/16"), recharging transformer, recharging stand, pre-shave brush, oil, cleaning brush, operating instructions &amp; red blade guard.</li>
+<li>PRODUCT SPECIFICATIONS: Wahl Professional 5-Star Cordless Detailer Li (#8171) measures 5.75 inches in length and weighs 6.6 ounces. Features internal rotary motor, lithium-ion battery with a run time of 100 minutes, and a 2215 Adjustable T-Wide Blade. Made in U.S.A.</li>
+</ul>
+</div>
+</div>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Wahl</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:tag>Wahl</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5965517160635</id>
+      <title>Default Title</title>
+      <s:price currency="USD">139.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+</feed>

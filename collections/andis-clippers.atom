@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/andis-clippers.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2024-08-26T22:43:35-05:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/8635243200748</id>
+    <published>2024-08-26T22:43:35-05:00</published>
+    <updated>2024-08-26T22:43:35-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-masters-cordless-black"/>
+    <title>Andis Masters Cordless Black</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-4200.webp?v=1724730245"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            269.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2 data-sourcepos="3:1-3:73" data-mce-fragment="1"> </h2>
+<p>Andis Master Cordless Clipper Black Label Edition w/ Phaze Blade (561895)</p>
+<div class="card__header"></div>
+<div class="card__section">
+<div class="rte text--pull">
+<p>The Master Clipper – Black Label Edition meets the barber's demand for a unique twist on the famous Master. Add a reduced sound profile, the legendary OG 0 double magnetic comb, and the revolutionary Phaze Blade, and you have all you need to perform at the highest level.</p>
+<p><span><strong>Features &amp; Benefits</strong></span>:</p>
+<ul>
+<li>
+<strong>Black Label Colorway:</strong> You asked for it, you got it. Own something few others have, the exclusive Black Label Edition Master Cordless Clipper</li>
+<li>
+<strong>Revolutionary Phaze Blade</strong>: Expands your options for perfecting your blends, hits between Andis Fade and Taper blades<br><strong> Powerful Rotary Motor:</strong> 6,500 spm; provides improved sound profile and delivers powerful cut performance<br><strong>Lithium-Ion Battery: </strong>Offers flexibility for cord/cordless operation<br><strong>Ultra-durable Housing:</strong> Unbreakable aluminum in a premium finish</li>
+<li>
+<strong>Includes OG 0 double magnetic comb:</strong> Allows you to achieve the perfect cut all in one kit<br><strong> Premium Charging Stand: </strong>Proudly display while conveniently charging</li>
+</ul>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Clipper</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8635243200748</id>
+      <title>Default Title</title>
+      <s:price currency="USD">269.00</s:price>
+      <s:sku/>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/5963401101499</id>
+    <published>2022-01-28T16:27:32-06:00</published>
+    <updated>2022-01-28T16:27:32-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-masters-corded"/>
+    <title>Andis Masters Corded</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/AN1007_1000x1000_png.webp?v=1698080896"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            122.28
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="utf-8"><span data-mce-fragment="1">Clipper | Barber Supplies | Condition: Brand New </span></p>
+<p><span>Powerful, high speed, legendary—the Andis Master® Clipper belongs in the hands of those willing to break the mold. Driven forward by an inexhaustible magnetic motor, extra-sharp carbon-steel blades adjust for lengths 000 to 1 to deliver professional precision on every single cut. Breeze through the busiest afternoons in the shop with cool, quiet operation and a special rapid-feed blade design. Made for years of heavy use, the shiny, indestructible aluminum casing looks as sleek as it cuts and handles all your great ideas. Master your craft with the Master Clipper.</span></p>
+<p><span>Masters of the craft aren’t born. They’re created. Jump-start your creative legacy with the Master Clipper, the professional standard for those destined for greatness.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Clipper</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5963401101499</id>
+      <title>Default Title</title>
+      <s:price currency="USD">122.28</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/5963399725243</id>
+    <published>2022-01-28T16:27:18-06:00</published>
+    <updated>2022-01-28T16:27:18-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-masters-cordless"/>
+    <title>Andis Masters Cordless</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/12660-master-cordless-li-clipper-mlc-straight-stand-6_1000x1000_png.webp?v=1698080986"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            245.70
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h1>Andis Professional Master Cordless Lithium Ion Clipper</h1>
+<h3><strong>Model # MLC     Item # <span>12470</span></strong></h3>
+<h3><span><strong>Description:</strong></span></h3>
+<ul>
+<li>
+<p>Lithium-ion battery delivers over 90 minutes of nonstop run time; charges in just 1 hour</p>
+</li>
+<li>
+<p>Extremely powerful, high-speed rotary motor with blade speeds over 7,200 SPM, featuring constant speed technology; won't drag or stall</p>
+</li>
+<li>
+<p>Unbreakable, lightweight aluminum housing for years of dependable use</p>
+</li>
+<li>
+<p>Iconic, carbon-steel blade is adjustable from fine to coarse (#000 to #1)</p>
+</li>
+<li>
+<p>Cord/Cordless operation features an LED light to indicate battery power levels</p>
+</li>
+<li>
+<p>Includes premium charging stand</p>
+</li>
+</ul>
+<h3><span><strong>Includes:</strong></span></h3>
+<ul>
+<li>Andis Professional Master Cordless Lithium Ion Clipper</li>
+<li>Charger Stand</li>
+<li>Blade Guard</li>
+<li>Operating instructions</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Clipper</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5963399725243</id>
+      <title>Chrome</title>
+      <s:price currency="USD">245.70</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6008621367483</id>
+    <published>2022-01-28T16:18:13-06:00</published>
+    <updated>2022-01-28T16:18:13-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-supra-zr-ii"/>
+    <title>Andis Supra ZR II</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/3_a92df497-dceb-483e-b266-f364f7f540af.png?v=1698082999"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            336.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<div class="card__header" data-mce-fragment="1">
+<h2 class="card__title heading h3" data-mce-fragment="1">Andis Supra ZR II Cordless Detachable Blade Clipper (79005)</h2>
+</div>
+<div class="card__section" data-mce-fragment="1">
+<div class="rte text--pull" data-mce-fragment="1">
+<p data-mce-fragment="1"><span data-mce-fragment="1">• Now with removable battery for fast, easy replacement and no downtime</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Heavy-duty, detachable blade clipper in a cordless design delivers a 3-hour run time on a 2-hour charge.</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Lithium-ion power mated with powerful rotary motor to cut any hair type - wet or dry</span><br data-mce-fragment="1"><span data-mce-fragment="1">• 5 speeds: Adjustable from 1,800 to 3,800 strokes per minute.</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Ceramic blade runs cooler and stays sharper.</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Works with all UltraEdge® and CeramicEdge® blades.</span></p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Clipper</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6008621367483</id>
+      <title>Default Title</title>
+      <s:price currency="USD">336.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+</feed>

@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/andis-shaver.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2022-12-01T13:19:55-06:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/7837952114924</id>
+    <published>2022-12-01T13:19:55-06:00</published>
+    <updated>2022-12-01T13:19:55-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-resurge-shaver-replacement-cutters-and-foil"/>
+    <title>Andis reSURGE Shaver Replacement Cutters and Foil</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/AN3099-1_1000x1000_jpg.webp?v=1698081170"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            33.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<p data-mce-fragment="1"><span data-mce-fragment="1">For Andis reSurge Shaver, </span>Hypo allergenic titanium foils</p>
+<p data-mce-fragment="1">To remove foil assembly: Grasp the foil assembly firmly on both sides near the two dash marks and gently lift it off the shaver</p>
+<p data-mce-fragment="1">To replace cutters: NOTE: Always replace the foil assembly when replacing the cutters.</p>
+<ol data-mce-fragment="1">
+<li data-mce-fragment="1">To remove a cutter, grasp it on both sides and pull up.</li>
+<li data-mce-fragment="1">To replace a cutter, line up the small metal shaft with the notch on the shaver drive and push down firmly until it snaps into place.</li>
+</ol>
+<p data-mce-fragment="1">To reinstall foil assembly: Gently slide the new foil assembly down over the cutters until it snaps firmly into place. </p>
+<p data-mce-fragment="1"><br></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7837952114924</id>
+      <title>Default Title</title>
+      <s:price currency="USD">33.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>85</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6114592129211</id>
+    <published>2022-01-28T16:18:04-06:00</published>
+    <updated>2022-01-28T16:18:04-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-shaver-profoil-cutters-foil-replacement"/>
+    <title>ANDIS SHAVER PROFOIL CUTTERS &amp; FOIL REPLACEMENT</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/1_f741a7d1-e9e4-4276-9b83-8a6084faedfc.png?v=1698083235"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            20.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<div class="card__header">
+<h2 class="card__title heading h3">Andis Pro Foil Lithium Titanium Foil Assembly &amp; Inner Cutters (17280)</h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<p><span data-mce-fragment="1">You’re a part of something special, a timeless tradition of imaginative creators who touch lives. Celebrate your unique contribution with the ProFoil Shaver Foil and Cutters––extra-fresh blades for the most important moments in life. </span></p>
+<p><span data-mce-fragment="1">You don’t just cut hair. You craft wedding-day style, boost confidence for job interviews, and lay the foundations of everyday personal expression. Coated in rich, durable golden-titanium, these fine, glossy foils effortlessly finish fades and shave down to smooth skin for silky, polished looks. Ultra-strong inner cutters make quick work of stubble and hair of all types and textures. Expertly designed for the ProFoil® Shaver series, the set includes detailed instructions, making assembly replacement quick and easy.</span></p>
+<p><span data-mce-fragment="1"><strong>Features</strong>:<br></span></p>
+<ul>
+<li><span data-mce-fragment="1">Heavy-duty motor</span></li>
+<li><span data-mce-fragment="1">Inclusive design</span></li>
+<li><span data-mce-fragment="1">Perfectly sized</span></li>
+<li><span data-mce-fragment="1">Refined Design</span></li>
+</ul>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6114592129211</id>
+      <title>Default Title</title>
+      <s:price currency="USD">20.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7483801960684</id>
+    <published>2022-01-28T16:17:58-06:00</published>
+    <updated>2022-01-28T16:17:58-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-professional-resurge-shaver"/>
+    <title>Andis Professional reSURGE Shaver</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_ea4fa047-79b3-4d07-a5cd-cc502383beb1.png?v=1639621867"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            110.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div><strong>Key Features:</strong></div>
+<ul data-mce-fragment="1">
+<li class="bullet-item jost-regular-16-px" data-mce-fragment="1">Long hair trimmer has been added between the foils to cut hair that are to long to feed into the foils reducing the amount of trimming needed before shaving.</li>
+<li class="bullet-item jost-regular-16-px" data-mce-fragment="1">New pivoting head design allows head to move left/right independently of the handle keeping the foils in contact with the skin.</li>
+<li class="bullet-item jost-regular-16-px" data-mce-fragment="1">Wet/Dry shaver has IPX7 rating allowing the shaver to be used in the shower and to be cleaned under running water.</li>
+<li class="bullet-item jost-regular-16-px" data-mce-fragment="1">Magnetic cap can be used as a stand, 3 bar LED battery status indicator on handle</li>
+<li class="bullet-item jost-regular-16-px" data-mce-fragment="1">Dual, independent gold titanium, hypoallergenic foils with integrated long hair trimmer reduces the amount of pre-trimming before shaving.</li>
+<li class="bullet-item jost-regular-16-px" data-mce-fragment="1">Easy pivot head adjusts to hug the contour of the face or head.</li>
+<li class="bullet-item jost-regular-16-px" data-mce-fragment="1">Wet/dry capability for smooth gliding and easy cleaning.</li>
+<li class="bullet-item jost-regular-16-px" data-mce-fragment="1">Push button on/off switch with travel lock feature to prevent accidental battery discharge.</li>
+<li class="bullet-item jost-regular-16-px" data-mce-fragment="1">Extremely powerful, high speed rotary motor delivers 9,900 stroke per minute to power through wet or dry hair.</li>
+<li class="bullet-item jost-regular-16-px" data-mce-fragment="1">Smart LED with 3-bar battery status indicator, red low level warning, and travel lock indicator.</li>
+<li class="bullet-item jost-regular-16-px" data-mce-fragment="1">USB-C charging port accepts any USB-C type charging adapter.</li>
+<li class="bullet-item jost-regular-16-px" data-mce-fragment="1"><span></span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Shaver</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7483801960684</id>
+      <title>Default Title</title>
+      <s:price currency="USD">110.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6038379757755</id>
+    <published>2022-01-28T16:17:58-06:00</published>
+    <updated>2022-01-28T16:17:58-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-shaver-pro-foil"/>
+    <title>Andis Shaver Pro Plus Foil Shaver</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/042ce464-5075-46f0-ac57-9525c75169c2.png?v=1634094526"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            71.72
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<p data-mce-fragment="1"><span data-mce-fragment="1">Achieve the smoothest fades with rich, gold titanium foil heads that expertly pare hair down to the skin without irritation. Pushed forward by a powerful rotary motor, the ultra-lightweight case was made for agility and razor-close cuts. Clean up edges and eliminate stubble all afternoon. Extra long-lasting lithium-ion power means non-stop smooth finishing, while the premium, snap-in charge stand keeps your instrument always within reach. Push beyond ordinary with the Andis ProFoil® Lithium Plus Titanium Foil Shaver. </span></p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1"><span data-mce-fragment="1">FEATURES</span></strong><br data-mce-fragment="1"><span data-mce-fragment="1">• Lithium-ion battery provides maximum power. </span><br data-mce-fragment="1"><span data-mce-fragment="1">• Delivers up to 80 minutes of run time on a single charge </span><br data-mce-fragment="1"><span data-mce-fragment="1">• Includes premium stand-up charging stand </span><br data-mce-fragment="1"><span data-mce-fragment="1">• Lightweight - less than 5 ounces. </span><br data-mce-fragment="1"><span data-mce-fragment="1">• Powerful and quiet rotary motor. </span><br data-mce-fragment="1"><span data-mce-fragment="1">• Gold titanium hypo-allergenic foil for irritation-free shaving.</span></p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1"><span data-mce-fragment="1">PRODUCT SPECIFICATIONS</span></strong><br data-mce-fragment="1"><span data-mce-fragment="1">• Model : TS-2</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Item Number : 17255</span><br data-mce-fragment="1"><span data-mce-fragment="1">• UPC Code : 0 40102 172557</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Weight : 0.20 lbs.</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Length : 4.60 in.</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Body Material : Polymer</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Finish : Grey</span></p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1"><span data-mce-fragment="1">MOTOR</span></strong><br data-mce-fragment="1"><span data-mce-fragment="1">• Type : Rotary</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Strokes per Minute : 9000 spm</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Volts : 100/240 V</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Frequency : 50/60 Hz</span></p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1"><span data-mce-fragment="1">BLADE</span></strong><br data-mce-fragment="1"><span data-mce-fragment="1">• Item Number : 17155</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Name : ProFoil® Lithium Titanium Foil Assembly and Inner Cutters</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Material : Polymer</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Shaver</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6038379757755</id>
+      <title>Black</title>
+      <s:price currency="USD">71.72</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6038379757755</id>
+      <title>Copper</title>
+      <s:price currency="USD">71.72</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+</feed>

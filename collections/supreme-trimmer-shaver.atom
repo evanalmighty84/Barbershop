@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/supreme-trimmer-shaver.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2024-10-10T21:25:34-05:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245609708</id>
+    <published>2024-10-10T21:25:34-05:00</published>
+    <updated>2024-10-10T21:25:34-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/crunch-lite-foil-shaver-replacements"/>
+    <title>Crunch Lite Foil Shaver Replacements</title>
+    <s:type>Electric Razor Replacements</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/SB55_BLUE_2.png?v=1758232743"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Electric Razor Replacements<br>
+        <strong>Price: </strong>
+            17.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The SB55 Replacement Foil Head for the Crunch Lite model is designed for sensitive skin, delivering a gentle yet effective shave with every use. Perfect for stubble-length hair, it ensures a close, smooth shave with precision and comfort. Maintain your Crunch Lite shaver’s peak performance with this high-quality replacement foil head.</p>
+<p>Compatible with <a href="https://supremetrimmer.com/products/crunch-lite-foil-shaver-stf600">STF600 Crunch Lite Shaver</a></p>
+<p class="css-1vn1d7l"><a href="https://supremetrimmer.com/products/crunch-lite-foil-shaver-stf600?_pos=5&amp;_sid=85649c9c6&amp;_ss=r"><br></a><br></p>
+<h4 class="css-1vn1d7l">
+<strong><span></span></strong><br>
+</h4></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245609708</id>
+      <title>Black</title>
+      <s:price currency="USD">17.99</s:price>
+      <s:sku>SB55/BLK</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245609708</id>
+      <title>Blue</title>
+      <s:price currency="USD">17.99</s:price>
+      <s:sku>SB55/BLU</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245052652</id>
+    <published>2024-10-10T21:25:28-05:00</published>
+    <updated>2024-10-10T21:25:28-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/crunch%E2%84%A2-foil-shaver"/>
+    <title>Crunch™ Foil Shaver</title>
+    <s:type>Electric Razors</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/STF602BLACK_1_58af5fe2-b648-4960-a854-065e2505ca88.png?v=1761759335"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Electric Razors<br>
+        <strong>Price: </strong>
+            59.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Crunch Foil Shaver is designed for precision skin fades and shaving the head, face, and neck. Waterproof and equipped with a complete kit, it handles any grooming task effortlessly. A must-have for barbers and an excellent travel companion.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245052652</id>
+      <title>Black</title>
+      <s:price currency="USD">59.99</s:price>
+      <s:sku>STF602/BG</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245052652</id>
+      <title>Gold</title>
+      <s:price currency="USD">59.99</s:price>
+      <s:sku>STF602/GOLD</s:sku>
+      <s:grams>544</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245052652</id>
+      <title>Red</title>
+      <s:price currency="USD">59.99</s:price>
+      <s:sku>STF602/RED</s:sku>
+      <s:grams>544</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245052652</id>
+      <title>Gray</title>
+      <s:price currency="USD">59.99</s:price>
+      <s:sku>sku-50905351520469</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245052652</id>
+      <title>Pink</title>
+      <s:price currency="USD">59.99</s:price>
+      <s:sku>STF602/PINK</s:sku>
+      <s:grams>544</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245052652</id>
+      <title>Green</title>
+      <s:price currency="USD">59.99</s:price>
+      <s:sku>sku-51824500146389</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245740780</id>
+    <published>2024-10-10T21:25:21-05:00</published>
+    <updated>2024-10-10T21:25:21-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/crunch%E2%84%A2-lite-foil-shaver"/>
+    <title>Crunch™ Lite Foil Shaver</title>
+    <s:type>Electric Razors</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/STF600_BLK_a111ecc6-f44b-47d9-8bfe-db4effc6ae80.png?v=1766423825"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Electric Razors<br>
+        <strong>Price: </strong>
+            44.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="2">The Crunch™ Lite is the focused, streamlined sibling of the Crunch™ series, designed to get the job done with efficiency. This lightweight foil shaver delivers precise shaves and clean cuts, making it a reliable choice for those who value straightforward, high-quality performance.</p>
+<ul data-path-to-node="3">
+<li>
+<p data-path-to-node="3,0,0"><b data-path-to-node="3,0,0" data-index-in-node="0">Lightweight Precision:</b> Engineered for serious business, providing a precise and comfortable shave in a maneuverable, lightweight design.</p>
+</li>
+<li>
+<p data-path-to-node="3,1,0"><b data-path-to-node="3,1,0" data-index-in-node="0">Sleek LCD Battery Indicator:</b> Features a hidden digital display that keeps you informed of your power levels at a glance.</p>
+</li>
+<li>
+<p data-path-to-node="3,2,0"><b data-path-to-node="3,2,0" data-index-in-node="0">Streamlined Efficiency:</b> Focused on core performance, offering a high-quality finishing tool without unnecessary extras.</p>
+</li>
+<li>
+<p data-path-to-node="3,3,0"><b data-path-to-node="3,3,0" data-index-in-node="0">Reliable Cutting Power:</b> Built to deliver smooth shaves and crisp results for professional-grade grooming.</p>
+</li>
+</ul>
+<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">Practical Excellence:</b> The Crunch™ Lite offers a balance of modern technology and essential functionality, ensuring you achieve a clean, polished look every time.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245740780</id>
+      <title>Black</title>
+      <s:price currency="USD">44.99</s:price>
+      <s:sku>STF600/BLK</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245740780</id>
+      <title>Blue</title>
+      <s:price currency="USD">44.99</s:price>
+      <s:sku>STF600/BLU</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245216492</id>
+    <published>2024-10-10T21:23:45-05:00</published>
+    <updated>2024-10-10T21:23:45-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/solo-foil-shaver-replacements-sb11"/>
+    <title>Solo Foil Shaver Replacement&apos;s - SB11</title>
+    <s:type>Electric Razor Replacements</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/SB11_BLK.png?v=1758232851"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Electric Razor Replacements<br>
+        <strong>Price: </strong>
+            19.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Replacement Foil &amp; Cutters for Solo Foil Shaver</strong></p>
+<p>Keep your <a href="https://supremetrimmer.com/products/stf101-solo-shaver?_pos=5&amp;_sid=cb1925c2c&amp;_ss=r">STF101 SOLO Foil Shaver</a> performing at its best with our <strong>precision-engineered replacement foil and cutters</strong>. Designed for a <strong>smooth, close shave</strong>, they are <strong>gentle on sensitive skin</strong> while maintaining sharp, consistent results. Crafted from <strong>high-quality materials</strong>, these replacements ensure <strong>long-lasting durability</strong> and <strong>optimal functionality</strong>, so your shaver stays in <strong>peak condition</strong> for every use.</p>
+<p class="css-1vn1d7l"> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245216492</id>
+      <title>Black</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>SB11/BLK</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245216492</id>
+      <title>Gold</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>SB11/GLD</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245216492</id>
+      <title>White</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>SB11/WHT</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245216492</id>
+      <title>Red</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>SB11/RD</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245216492</id>
+      <title>Blue</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>SB11/BLU</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245216492</id>
+      <title>Pink</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>SB11/PK</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245216492</id>
+      <title>Light Blue</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>SB11/LB</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686244954348</id>
+    <published>2024-10-10T21:23:36-05:00</published>
+    <updated>2024-10-10T21:23:36-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/t-fader%E2%84%A2-shaver"/>
+    <title>T-Fader™ Shaver</title>
+    <s:type>Electric Razors</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/shopify_main_pictures_1_7343df83-095f-42cd-90fd-bd44f9828b94.png?v=1753799076"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Electric Razors<br>
+        <strong>Price: </strong>
+            44.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The <strong>most underrated</strong> tool in the lineup, packed with options and cutting capabilities that are sure to impress. Featuring a <strong>unique waterproof shaver</strong> with <strong>moisturizing strips</strong> and a <strong>trimmer</strong> in the center of the foils, it provides a smooth and efficient shaving experience. Complete with a <strong>battery indicator</strong> and a <strong>charging stand</strong>, you’ll be ready for a top-notch shave every time.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686244954348</id>
+      <title>Default Title</title>
+      <s:price currency="USD">44.99</s:price>
+      <s:sku>STF501/BLK</s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8685355008236</id>
+    <published>2024-10-09T15:30:38-05:00</published>
+    <updated>2024-10-09T15:30:38-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/solo%E2%84%A2-single-foil-shaver"/>
+    <title>Solo™ Single Foil Shaver</title>
+    <s:type>Electric Razors</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/shopify_38.png?v=1766423734"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Electric Razors<br>
+        <strong>Price: </strong>
+            34.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="3">The Solo™ Shaver is a compact, single-foil finishing tool designed for detailed grooming. Its small size makes it highly portable for travel, while the single-foil head allows for precision when cleaning up hairlines, mustaches, and sideburns.</p>
+<ul data-path-to-node="4">
+<li>
+<p data-path-to-node="4,0,0"><b data-path-to-node="4,0,0" data-index-in-node="0">High-Speed Motor:</b> Driven by a powerful 7800 RPM motor to deliver a close, consistent shave for stubble and fine hair.</p>
+</li>
+<li>
+<p data-path-to-node="4,1,0"><b data-path-to-node="4,1,0" data-index-in-node="0">Compact &amp; Lightweight:</b> Measuring just 3 inches tall and weighing 3 ounces, it is designed for convenience and on-the-go use.</p>
+</li>
+<li>
+<p data-path-to-node="4,2,0"><b data-path-to-node="4,2,0" data-index-in-node="0">Single Gold Foil:</b> Features a hypoallergenic foil and metal cutter (SB11) engineered to provide an exceptionally close cut on sensitive skin.</p>
+</li>
+<li>
+<p data-path-to-node="4,3,0"><b data-path-to-node="4,3,0" data-index-in-node="0">Extended Runtime:</b> Equipped with a lithium-ion battery that provides up to 150 minutes of continuous cordless use.</p>
+</li>
+<li>
+<p data-path-to-node="4,4,0"><b data-path-to-node="4,4,0" data-index-in-node="0">USB-C Charging &amp; Safety Lock:</b> Includes a modern Type-C charging port and a travel lock button to prevent accidental activation.</p>
+</li>
+</ul>
+<p data-path-to-node="5"><b data-path-to-node="5" data-index-in-node="0">Precision Performance:</b> The Solo™ Shaver provides the professional-grade power and skin-level closeness needed for quick touch-ups and detailed finishing in a pocket-sized design.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685355008236</id>
+      <title>Black</title>
+      <s:price currency="USD">34.99</s:price>
+      <s:sku>STF101/BLK</s:sku>
+      <s:grams>14</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685355008236</id>
+      <title>Gold</title>
+      <s:price currency="USD">34.99</s:price>
+      <s:sku>STF101/GLD</s:sku>
+      <s:grams>14</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685355008236</id>
+      <title>White</title>
+      <s:price currency="USD">34.99</s:price>
+      <s:sku>STF101/WHT</s:sku>
+      <s:grams>227</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685355008236</id>
+      <title>Red</title>
+      <s:price currency="USD">34.99</s:price>
+      <s:sku>STF101/RD</s:sku>
+      <s:grams>227</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685355008236</id>
+      <title>Blue</title>
+      <s:price currency="USD">34.99</s:price>
+      <s:sku>STF101/BLU</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685355008236</id>
+      <title>Pink</title>
+      <s:price currency="USD">34.99</s:price>
+      <s:sku>STF101/PNK</s:sku>
+      <s:grams>14</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685355008236</id>
+      <title>Light Blue</title>
+      <s:price currency="USD">34.99</s:price>
+      <s:sku>STF101/LTBL</s:sku>
+      <s:grams>14</s:grams>
+    </s:variant>
+  </entry>
+</feed>

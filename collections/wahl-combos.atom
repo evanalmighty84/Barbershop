@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/wahl-combos.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2023-07-20T12:33:56-05:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/7952100458732</id>
+    <published>2023-07-20T12:33:56-05:00</published>
+    <updated>2023-07-20T12:33:56-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/wahl-cordless-barber-combo"/>
+    <title>Wahl Cordless Barber Combo</title>
+    <s:type>Wahl Combo</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/image_647116fd-0f4d-45e6-b7e5-3b97d39b5fee.png?v=1689874444"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>Wahl Combo<br>
+        <strong>Price: </strong>
+            249.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8"><meta charset="UTF-8">
+<h4>5 Star Cordless Magic Clip®</h4>
+<ul>
+<li>Titanium and DLC coated blades stay cool and remain sharp 4x longer*</li>
+<li>
+<p>The magic is in the blade! Patented Stagger-Tooth™ blade diffuses lines of demarcation and allows for seamless fading and blending</p>
+</li>
+<li>High performance motor for bulk cutting through thick and textured hair</li>
+<li>Hear the cut with Crunch Blade Technology™, ensuring no hair is left behind</li>
+<li>100-minute cutting time</li>
+</ul>
+<h4>Cordless Detailer® Li</h4>
+<ul>
+<li>Titanium and DLC coated blades stay cool and remain sharp 4x longer*</li>
+<li>The T-Wide blades can be easily adjusted all the way to zero-gap for close trimming, detailing, and laser-clean lines</li>
+<li>Powerful, full-sized clipper motor for cutting through all hair types</li>
+<li>100-minute cutting time</li>
+</ul>
+<p><strong>Whats in the box? </strong></p>
+<meta charset="UTF-8">
+<ul>
+<li>Professional Cord/Cordless Clipper with Adjustable Taper Lever</li>
+<li>Professional Cord/Cordless Trimmer</li>
+<li>3 Premium Clipper Cutting Guides (1/16” - 3/16” / 1.5mm - 4.5mm)</li>
+<li>3 Trimming Guides (1/16” - 3/16” /  1.5mm - 4.5mm)</li>
+<li>Power Cord (Use for both Clipper and Trimmer)</li>
+<li>Canvas Bag (Not Pictured)</li>
+<li>Styling Comb</li>
+<li>Pro-Set Tool</li>
+<li>Pre-Shave Brush </li>
+<li>Oil</li>
+<li>Cleaning Brush </li>
+<li>Operating Instructions</li>
+<li>Red Blade Guards</li>
+</ul>
+<h5></h5></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Wahl</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7952100458732</id>
+      <title>Default Title</title>
+      <s:price currency="USD">249.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

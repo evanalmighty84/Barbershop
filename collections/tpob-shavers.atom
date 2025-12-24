@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/tpob-shavers.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2024-11-24T15:33:25-06:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/8725727314156</id>
+    <published>2024-11-24T15:33:25-06:00</published>
+    <updated>2024-11-24T15:33:25-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/x-black-metal-foil-shaver-by-tpob"/>
+    <title>X Black Metal Foil Shaver by TPOB</title>
+    <s:type></s:type>
+    <s:vendor>TPOB USA</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/2_70d91a27-107d-4143-b2a1-d3b96ae62b22.jpg?v=1732482316"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>TPOB USA<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            54.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong><em>Fulfilled by our friends at TPOB USA</em></strong></p><p style="margin: 0px 0px 1em; line-height: 1.4; caret-color: #232736; color: #232736; font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 15px;"><strong><span style="color: #ff2a00;">TPOB</span> X Metal Foil Shaver </strong></p>
+<p class="p1"><strong>The X</strong> has a powerful newly designed 9200 rpm turbo charged motor to give a better all round performance, for powerful shaving with no drag. Get the closest shave ever!</p>
+<p class="p1">The signature TPOB Slime X has <strong>gold anti allergy foil blades</strong>, long lasting and sharp enough to get through any kind of hair or beard stubble.</p>
+<p><b>Charging time</b><br>90 mins via USB C</p>
+<p><b>Working time</b><br>5 hours<br><br></p>
+<p><b>In the Box</b></p>
+<ul>
+<li>Shaver</li>
+<li>USB C Charger</li>
+<li>Clear protection cap</li>
+</ul>
+<p class="p1"> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Carro Brands Product</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8725727314156</id>
+      <title>Default Title</title>
+      <s:price currency="USD">54.95</s:price>
+      <s:sku>carro-65921673</s:sku>
+      <s:grams>458</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8725724692716</id>
+    <published>2024-11-24T15:33:23-06:00</published>
+    <updated>2024-11-24T15:33:23-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/blackout-mini-skull-by-tpob-usa"/>
+    <title>BLACKOUT MINI SKULL Shaver by TPOB</title>
+    <s:type></s:type>
+    <s:vendor>TPOB USA</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Untitled-5_283071af-b798-420b-8658-74afd88ca73b.jpg?v=1732482200"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>TPOB USA<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            44.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong><em>Fulfilled by our friends at TPOB USA</em></strong></p><p style="margin: 0px 0px 1em; line-height: 1.4; caret-color: #232736; color: #232736; font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 15px;"><strong><span style="color: #ff2a00;">TPOB</span> Mini Skull Foil Shaver </strong></p>
+<p class="p1"><strong>The Mini Skull</strong> has a powerful newly designed turbo charged 9000 RPM motor to give a better all round performance, for powerful shaving with no drag. Get the closest shave ever!</p>
+<p class="p1">The signature TPOB BLACKOUT design has <strong>gold anti allergy foil blades</strong>, long lasting and sharp enough to get through any kind of hair or beard stubble.</p>
+<p><b>Charging time</b><br>30 mins rapid charge via USB</p>
+<p><b>Working time</b><br>3 hours continuous run time<br><br></p>
+<p><b>In the Box</b></p>
+<ul>
+<li>Shaver</li>
+<li>USB Charger</li>
+<li>Clear protection cap</li>
+<li>US Plug</li>
+</ul>
+<p> </p>
+<p><iframe title="TPOB mini skull demo" src="https://www.youtube.com/embed/eNXUrSQez5Q" height="743" width="418"></iframe></p>
+<p class="p1"> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Carro Brands Product</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8725724692716</id>
+      <title>Default Title</title>
+      <s:price currency="USD">44.95</s:price>
+      <s:sku>carro-65921672</s:sku>
+      <s:grams>225</s:grams>
+    </s:variant>
+  </entry>
+</feed>

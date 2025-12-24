@@ -1,0 +1,1873 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/merch.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2025-11-10T19:07:35-06:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/9074790203628</id>
+    <published>2025-11-10T19:07:35-06:00</published>
+    <updated>2025-11-10T19:07:35-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-leaf-signature-hat-white-black"/>
+    <title>Barber Leaf Signature Hat - White/Black</title>
+    <s:type>Hats</s:type>
+    <s:vendor>Anti Broke Barbers Club</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/cd96aeeb4afdb0ffebe6239dd258cd00_64cc95a5-d74a-4f88-a7e5-4db6eb2c5aa7.jpg?v=1762823256"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Anti Broke Barbers Club<br>
+        <strong>Type: </strong>Hats<br>
+        <strong>Price: </strong>
+            62.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-end="462" data-start="186">Rep the culture with the ABBC Toronto Leaf Signature Hat—crafted in premium suede for a bold and elevated look. This 5-panel snapback features a off-white and black colorway, detailed with a 3D embroidered Leaf logo on the front and ABBC signature detailing on the side.</p>
+<p data-end="602" data-start="464">Built for comfort and style, this classic snapback is finished with an adjustable closure to ensure a perfect fit for every cut creator.</p>
+<p data-end="925" data-start="604">✔ Premium Suede Construction – Durable, soft, and stylish<br data-end="664" data-start="661">✔ 5-Panel Cotton Design – Classic structure for everyday wear<br data-end="728" data-start="725">✔ Off-White &amp; Black – Clean, timeless colorway<br data-end="781" data-start="778">✔ 3D Embroidered Leaf Logo – Bold front design<br data-end="830" data-start="827">✔ Side Signature Detailing – Exclusive ABBC touch<br data-end="882" data-start="879">✔ Adjustable Snapback – One size fits all</p>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Anti Broke Barbers Club</s:tag>
+    <s:tag>new-in</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9074790203628</id>
+      <title>Default Title</title>
+      <s:price currency="USD">62.00</s:price>
+      <s:sku>A083-HAT-NVY-OS</s:sku>
+      <s:grams>198</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/9074790170860</id>
+    <published>2025-11-10T19:07:35-06:00</published>
+    <updated>2025-11-10T19:07:35-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barbher-signature-hat-black"/>
+    <title>BarbHER Signature Hat - Black</title>
+    <s:type>Hats</s:type>
+    <s:vendor>Anti Broke Barbers Club</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/d1c46c4392c7aaba5308e270f8c373a5.jpg?v=1762823256"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Anti Broke Barbers Club<br>
+        <strong>Type: </strong>Hats<br>
+        <strong>Price: </strong>
+            52.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-start="140" data-end="380">Make a bold statement with the BarbHER Hat—a black 5-panel snapback featuring varsity-style lettering and a pop of pink on <em data-start="263" data-end="268">HER</em>. Designed to celebrate and empower female barbers, this cap is clean, stylish, and unapologetically powerful.</p>
+<p data-start="382" data-end="631">Crafted with premium comfort and a structured fit, the BarbHER Hat is perfect for the shop, the salon, or rocking casually. With its striking black, white, and pink colorway, it’s more than just a hat—it’s a symbol of skill, style, and confidence.</p>
+<p data-start="633" data-end="833">✔ Black Suede Hat – Timeless base for any fit<br data-start="672" data-end="675">✔ BarbHER Logo – Bold design with pink highlight<br data-start="737" data-end="740">✔ 5-Panel Structure – Classic fit built to last<br data-start="787" data-end="790">✔ Adjustable Snapback – One size fits all</p>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Anti Broke Barbers Club</s:tag>
+    <s:tag>new-in</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9074790170860</id>
+      <title>Default Title</title>
+      <s:price currency="USD">52.00</s:price>
+      <s:sku>sku-44777574662344</s:sku>
+      <s:grams>227</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/9033752740076</id>
+    <published>2025-10-06T14:41:33-05:00</published>
+    <updated>2025-10-06T14:41:33-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-signature-hat-royal"/>
+    <title>Barber Signature Hat - Royal</title>
+    <s:type>Hats</s:type>
+    <s:vendor>Anti Broke Barbers Club</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-8955.jpg?v=1759779694"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Anti Broke Barbers Club<br>
+        <strong>Type: </strong>Hats<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p class="" data-end="279" data-start="65"><strong>Barber Signature Hat</strong><br><br>✔ <strong data-end="320" data-start="302">5-Panel Design</strong> – Classic structure for a perfect fit.<br data-end="362" data-start="359">✔ <strong data-end="390" data-start="364">Premium Suede Material</strong> – Soft, stylish, and built for comfort.<br data-end="433" data-start="430">✔ <strong data-end="458" data-start="435">3D Embroidered Logo</strong> – Bold and elevated with side signature detailing.<br data-end="512" data-start="509">✔ <strong data-end="540" data-start="514">Black &amp; Gold Colorway</strong> – A tribute to greatness.<br data-end="569" data-start="566">✔ <strong data-end="594" data-start="571">Adjustable Snapback</strong> – One size fits all.</p>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Anti Broke Barbers Club</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9033752740076</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku>sku-44765813473480</s:sku>
+      <s:grams>198</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982587113708</id>
+    <published>2025-08-07T14:15:41-05:00</published>
+    <updated>2025-08-07T14:15:41-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-signature-hat-red"/>
+    <title>Barber Signature Hat - Red</title>
+    <s:type>Hats</s:type>
+    <s:vendor>Anti Broke Barbers Club</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/BarberSignatureHat-Red-3.jpg?v=1754594139"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Anti Broke Barbers Club<br>
+        <strong>Type: </strong>Hats<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p class="" data-end="279" data-start="65"><strong>Barber Signature Hat</strong><br><br>✔ <strong data-end="320" data-start="302">5-Panel Design</strong> – Classic structure for a perfect fit.<br data-end="362" data-start="359">✔ <strong data-end="390" data-start="364">Premium Suede Material</strong> – Soft, stylish, and built for comfort.<br data-end="433" data-start="430">✔ <strong data-end="458" data-start="435">3D Embroidered Logo</strong> – Bold and elevated with side signature detailing.<br data-end="512" data-start="509">✔ <strong data-end="540" data-start="514">Black &amp; Gold Colorway</strong> – A tribute to greatness.<br data-end="569" data-start="566">✔ <strong data-end="594" data-start="571">Adjustable Snapback</strong> – One size fits all.</p>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Anti Broke Barbers Club</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982587113708</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku>sku-44680143798472</s:sku>
+      <s:grams>198</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8774106349804</id>
+    <published>2025-08-07T14:08:23-05:00</published>
+    <updated>2025-08-07T14:08:23-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/mens-nublend%C2%AE-hooded-sweatshirt-2"/>
+    <title>Men&apos;s NUBLEND® Hooded Sweatshirt</title>
+    <s:type>Hoodie</s:type>
+    <s:vendor>officialilovebeingabarber</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/9cc6eb6fd3704b62e231b75dc1457905.jpg?v=1737059609"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>officialilovebeingabarber<br>
+        <strong>Type: </strong>Hoodie<br>
+        <strong>Price: </strong>
+            65.99 - 75.99
+            <a href="https://thebarberplug.com/products/mens-nublend%C2%AE-hooded-sweatshirt-2">(8 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Enjoy the soft feeling of a JERZEES NuBlend® hooded sweatshirt 996MR. This Men's NUBLEND® Hooded Sweatshirt is pre-shrunk to maintain style without resulting in any unwanted surprises after washing. It’s made with a 50/50 blend of cotton and polyester. It sports a sizable front pouch pocket. Lastly, its high-stitch density makes for a smooth and vibrant printing surface.</p>
+<p>.: 50% soft cotton, 50% polyester<br>.: Medium-heavy fabric (8.0 oz/yd² (271 g/m²))<br>.: Loose fit<br>.: Sewn in label<br>.: Runs true to size</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>officialilovebeingabarber</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774106349804</id>
+      <title>Black / 3XL</title>
+      <s:price currency="USD">75.99</s:price>
+      <s:sku>20932947492664668292</s:sku>
+      <s:grams>630</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774106349804</id>
+      <title>Black / S</title>
+      <s:price currency="USD">65.99</s:price>
+      <s:sku>15090030653370204369</s:sku>
+      <s:grams>490</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774106349804</id>
+      <title>Black / M</title>
+      <s:price currency="USD">65.99</s:price>
+      <s:sku>72612647408276652033</s:sku>
+      <s:grams>520</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774106349804</id>
+      <title>Black / L</title>
+      <s:price currency="USD">65.99</s:price>
+      <s:sku>23439872656028147272</s:sku>
+      <s:grams>540</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774106349804</id>
+      <title>Black / XL</title>
+      <s:price currency="USD">65.99</s:price>
+      <s:sku>15958630374858281362</s:sku>
+      <s:grams>570</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774106349804</id>
+      <title>Black / 2XL</title>
+      <s:price currency="USD">65.99</s:price>
+      <s:sku>26836914539221536509</s:sku>
+      <s:grams>600</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774106349804</id>
+      <title>Black / 4XL</title>
+      <s:price currency="USD">75.99</s:price>
+      <s:sku>18612360823286172404</s:sku>
+      <s:grams>660</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774106349804</id>
+      <title>Black / 5XL</title>
+      <s:price currency="USD">75.99</s:price>
+      <s:sku>42273202380581247772</s:sku>
+      <s:grams>710</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8774105989356</id>
+    <published>2025-08-07T14:08:22-05:00</published>
+    <updated>2025-08-07T14:08:22-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/mens-nublend%C2%AE-hooded-sweatshirt-1"/>
+    <title>Men&apos;s NUBLEND® Hooded Sweatshirt</title>
+    <s:type>Hoodie</s:type>
+    <s:vendor>officialilovebeingabarber</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/8faba60fd0b77fd0cb715cfc2dde285c.jpg?v=1737059605"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>officialilovebeingabarber<br>
+        <strong>Type: </strong>Hoodie<br>
+        <strong>Price: </strong>
+            64.99 - 74.99
+            <a href="https://thebarberplug.com/products/mens-nublend%C2%AE-hooded-sweatshirt-1">(8 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Enjoy the soft feeling of a JERZEES NuBlend® hooded sweatshirt 996MR. This Men's NUBLEND® Hooded Sweatshirt is pre-shrunk to maintain style without resulting in any unwanted surprises after washing. It’s made with a 50/50 blend of cotton and polyester. It sports a sizable front pouch pocket. Lastly, its high-stitch density makes for a smooth and vibrant printing surface.</p>
+<p>.: 50% soft cotton, 50% polyester<br>.: Medium-heavy fabric (8.0 oz/yd² (271 g/m²))<br>.: Loose fit<br>.: Sewn in label<br>.: Runs true to size</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>officialilovebeingabarber</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105989356</id>
+      <title>Black / 3XL</title>
+      <s:price currency="USD">74.99</s:price>
+      <s:sku>22626762435847207394</s:sku>
+      <s:grams>630</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105989356</id>
+      <title>Black / S</title>
+      <s:price currency="USD">64.99</s:price>
+      <s:sku>27690675223450860668</s:sku>
+      <s:grams>490</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105989356</id>
+      <title>Black / M</title>
+      <s:price currency="USD">64.99</s:price>
+      <s:sku>14229369441092262602</s:sku>
+      <s:grams>520</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105989356</id>
+      <title>Black / L</title>
+      <s:price currency="USD">64.99</s:price>
+      <s:sku>65743237716709713504</s:sku>
+      <s:grams>540</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105989356</id>
+      <title>Black / XL</title>
+      <s:price currency="USD">69.99</s:price>
+      <s:sku>17585828899194968617</s:sku>
+      <s:grams>570</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105989356</id>
+      <title>Black / 2XL</title>
+      <s:price currency="USD">74.99</s:price>
+      <s:sku>14575927407837424338</s:sku>
+      <s:grams>600</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105989356</id>
+      <title>Black / 4XL</title>
+      <s:price currency="USD">74.99</s:price>
+      <s:sku>19089628470948777945</s:sku>
+      <s:grams>660</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105989356</id>
+      <title>Black / 5XL</title>
+      <s:price currency="USD">74.99</s:price>
+      <s:sku>18923237233253304734</s:sku>
+      <s:grams>710</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8774105891052</id>
+    <published>2025-08-07T14:08:22-05:00</published>
+    <updated>2025-08-07T14:08:22-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/mens-nublend%C2%AE-hooded-sweatshirt"/>
+    <title>Men&apos;s NUBLEND® Hooded Sweatshirt</title>
+    <s:type>Hoodie</s:type>
+    <s:vendor>officialilovebeingabarber</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/d363e082c5a8d838a37ecaa5809602f7.jpg?v=1737059604"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>officialilovebeingabarber<br>
+        <strong>Type: </strong>Hoodie<br>
+        <strong>Price: </strong>
+            64.99 - 79.99
+            <a href="https://thebarberplug.com/products/mens-nublend%C2%AE-hooded-sweatshirt">(6 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Enjoy the soft feeling of a JERZEES NuBlend® hooded sweatshirt 996MR. This Men's NUBLEND® Hooded Sweatshirt is pre-shrunk to maintain style without resulting in any unwanted surprises after washing. It’s made with a 50/50 blend of cotton and polyester. It sports a sizable front pouch pocket. Lastly, its high-stitch density makes for a smooth and vibrant printing surface.</p>
+<p>.: 50% soft cotton, 50% polyester<br>.: Medium-heavy fabric (8.0 oz/yd² (271 g/m²))<br>.: Loose fit<br>.: Sewn in label<br>.: Runs true to size</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>officialilovebeingabarber</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105891052</id>
+      <title>White / S</title>
+      <s:price currency="USD">64.99</s:price>
+      <s:sku>12285408632391228196</s:sku>
+      <s:grams>490</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105891052</id>
+      <title>White / M</title>
+      <s:price currency="USD">64.99</s:price>
+      <s:sku>32608363433903721648</s:sku>
+      <s:grams>520</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105891052</id>
+      <title>White / L</title>
+      <s:price currency="USD">64.99</s:price>
+      <s:sku>42208789393490617937</s:sku>
+      <s:grams>540</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105891052</id>
+      <title>White / XL</title>
+      <s:price currency="USD">74.99</s:price>
+      <s:sku>12554662953611822026</s:sku>
+      <s:grams>570</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105891052</id>
+      <title>White / 2XL</title>
+      <s:price currency="USD">74.99</s:price>
+      <s:sku>26236374529427422459</s:sku>
+      <s:grams>600</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105891052</id>
+      <title>White / 3XL</title>
+      <s:price currency="USD">79.99</s:price>
+      <s:sku>19907674340187909585</s:sku>
+      <s:grams>630</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8920946999532</id>
+    <published>2025-05-29T15:09:48-05:00</published>
+    <updated>2025-05-29T15:09:48-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/pinstop-x-barberologist"/>
+    <title>PinStop X Barberologist</title>
+    <s:type></s:type>
+    <s:vendor>PinStop</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/052C1190-0DDC-4E86-867B-310A2D77A9CD.jpg?v=1748549388"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>PinStop<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            12.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>PinStop</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8920946999532</id>
+      <title>Default Title</title>
+      <s:price currency="USD">12.99</s:price>
+      <s:sku>sku-47439608185115</s:sku>
+      <s:grams>14</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8893346218220</id>
+    <published>2025-05-02T17:25:34-05:00</published>
+    <updated>2025-05-02T17:25:34-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/that-buttersoft-logo-pro-cape"/>
+    <title>That Buttersoft Logo PRO Cape</title>
+    <s:type>Cutting Cape</s:type>
+    <s:vendor>Illuzien</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/that-buttersoft-logo-pro-cape-944719.jpg?v=1746224734"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Illuzien<br>
+        <strong>Type: </strong>Cutting Cape<br>
+        <strong>Price: </strong>
+            49.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>That Buttersoft Logo PRO Cape! A collaborative effort from @thatbuttersoft &amp; @illuzien to bring you a brand new premium cutting cape that represents the good feeling we get when we create that smooth, "butter-soft" blend during a cut!</p>
+<p>This cape features the That Buttersoft logo prominently on the chest. Laid on top a ghosted melted butter style pattern. Sleek AF but has tons of detail, as the cape is then designed edge to edge with a Buttersoft B Pattern from there.</p>
+<p>Bright Yellow hits accentuate an overall subtle blacked out theme. Grab yours today!</p>
+<p><span>Available in both hook/elastic as well as snap/button neck enclosures.</span></p>
+<p><span>Made to order. Ships in 5-10 business days. </span></p>
+<p><strong>Light weight &amp; Breathable</strong><span> </span>to help keep your clientele cool.</p>
+<p><strong>Sublimated Design</strong><span> </span>that won't crack or fade like screen printed capes.</p>
+<p><strong>Bold Trim</strong><span> </span>that enhances the design and adds just the right amount of weight to help keep the cutting cape from unwanted movement over your clients.</p>
+<p><strong></strong><span><strong>Moisture &amp; Hair Repellent</strong> to maintain their highest quality for a long time.</span></p>
+<p><span><img alt="" src="https://cdn.shopify.com/s/files/1/2167/2237/files/SIZE-CHART-PRO-CAPE_1024x1024.png?v=1703109806" style="display: block; margin-left: auto; margin-right: auto;"></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Illuzien</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8893346218220</id>
+      <title>ELASTIC</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-COLLAB-BTRSFT LOGO-ELASTIC</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8893346218220</id>
+      <title>SNAP</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-COLLAB-BTRSFT LOGO-SNAP</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8893343858924</id>
+    <published>2025-05-02T17:25:26-05:00</published>
+    <updated>2025-05-02T17:25:26-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/that-buttersoft-b-pattern-pro-cape"/>
+    <title>That Buttersoft B-Pattern PRO Cape</title>
+    <s:type>Cutting Cape</s:type>
+    <s:vendor>Illuzien</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/that-buttersoft-b-pattern-pro-cape-326402.jpg?v=1746224726"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Illuzien<br>
+        <strong>Type: </strong>Cutting Cape<br>
+        <strong>Price: </strong>
+            49.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>That Buttersoft Logo PRO Cape! A collaborative effort from @thatbuttersoft &amp; @illuzien to bring you a brand new premium cutting cape that represents the good feeling we get when we create that smooth, "butter-soft" blend during a cut!</p>
+<p>This cape showcases the Buttersoft "B" motif, repeatedly edge to edge. The all-black colorway adds intricate detailing without being overwhelming or clashing with the shop's aesthetic. Get yours now!</p>
+<p><span>Available in both hook/elastic as well as snap/button neck enclosures.</span></p>
+<p><span>Made to order. Ships in 5-10 business days. </span></p>
+<p><strong>Light weight &amp; Breathable</strong><span> </span>to help keep your clientele cool.</p>
+<p><strong>Sublimated Design</strong><span> </span>that won't crack or fade like screen printed capes.</p>
+<p><strong>Bold Trim</strong><span> </span>that enhances the design and adds just the right amount of weight to help keep the cutting cape from unwanted movement over your clients.</p>
+<p><strong></strong><span><strong>Moisture &amp; Hair Repellent</strong> to maintain their highest quality for a long time.</span></p>
+<p><span><img style="display: block; margin-left: auto; margin-right: auto;" src="https://cdn.shopify.com/s/files/1/2167/2237/files/SIZE-CHART-PRO-CAPE_1024x1024.png?v=1703109806" alt=""></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Illuzien</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8893343858924</id>
+      <title>ELASTIC</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-COLLAB-BTRSFT B PATTERN-ELASTIC</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8893343858924</id>
+      <title>SNAP</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-COLLAB-BTRSFT B PATTERN-SNAP</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8891355201772</id>
+    <published>2025-04-29T11:25:01-05:00</published>
+    <updated>2025-04-29T11:25:01-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-signature-hat-black"/>
+    <title>Barber Signature Hat - Black</title>
+    <s:type>Hats</s:type>
+    <s:vendor>Anti Broke Barbers Club</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/a25aef36b9b1ea822e6e21e9c446ad48.jpg?v=1745943901"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Anti Broke Barbers Club<br>
+        <strong>Type: </strong>Hats<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p class="" data-end="279" data-start="65"><strong>Barber Signature Hat</strong><br><br>✔ <strong data-end="320" data-start="302">5-Panel Design</strong> – Classic structure for a perfect fit.<br data-end="362" data-start="359">✔ <strong data-end="390" data-start="364">Premium Suede Material</strong> – Soft, stylish, and built for comfort.<br data-end="433" data-start="430">✔ <strong data-end="458" data-start="435">3D Embroidered Logo</strong> – Bold and elevated with side signature detailing.<br data-end="512" data-start="509">✔ <strong data-end="540" data-start="514">Black &amp; Gold Colorway</strong> – A tribute to greatness.<br data-end="569" data-start="566">✔ <strong data-end="594" data-start="571">Adjustable Snapback</strong> – One size fits all.</p>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Anti Broke Barbers Club</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8891355201772</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku>sku-44567321379016</s:sku>
+      <s:grams>198</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8783897329900</id>
+    <published>2025-01-27T09:44:42-06:00</published>
+    <updated>2025-01-27T09:44:42-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/girls-cut-better-sweatshirt-brown"/>
+    <title>Girls Cut Better Sweatshirt - Brown</title>
+    <s:type>Hoodies</s:type>
+    <s:vendor>Anti Broke Barbers Club</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/GirlsCutBetterHoodieBrown-Backcopy.jpg?v=1737992683"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Anti Broke Barbers Club<br>
+        <strong>Type: </strong>Hoodies<br>
+        <strong>Price: </strong>
+            68.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div>
+<span style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;">Introducing our Anti Broke Barbers Club <strong>G</strong></span><strong>irls Cut Better</strong><span style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"> Hoodie</span><br>
+</div>
+<ul>
+<li>
+<div>Heavyweight Premium crafted 100% cotton sweatshirt</div>
+</li>
+<li>
+<div>12 oz weight, offering ultimate comfort and durability.<br>
+</div>
+</li>
+<li>
+<div>Brown with a white design print.</div>
+</li>
+<li>
+<div>Preshrunk to minimise shrinkage</div>
+</li>
+</ul>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem; display: inline !important;">Elevate your style with this eye catching design, that will attract new clients and make a statement. Perfect for the salon, barbershop or a night out with friends. Limited quantities available, so grab yours now and join the Anti Broke Barbers Club movement!<br>
+</div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"><br></div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;">
+<meta charset="utf-8">Tips: Wash inside out in cold water and hang dry or dry clean</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Anti Broke Barbers Club</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8783897329900</id>
+      <title>SMALL</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>sku-44374791651528</s:sku>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8783897329900</id>
+      <title>MEDIUM</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>sku-44374791684296</s:sku>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8783897329900</id>
+      <title>LARGE</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>sku-44374791717064</s:sku>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8783897329900</id>
+      <title>XLarge</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>sku-44374791749832</s:sku>
+      <s:grams>340</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8719678275820</id>
+    <published>2024-11-19T16:20:33-06:00</published>
+    <updated>2024-11-19T16:20:33-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/pinstop-sidebag"/>
+    <title>PinStop SideBag</title>
+    <s:type></s:type>
+    <s:vendor>PinStop</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/1682F8BA-5EE9-4F00-AD2A-73199899BD0F.jpg?v=1732054792"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>PinStop<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            39.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>4 PVC patches Included </p>
+<p>Waterproof Zippers </p>
+<p>Adjustable Shoulder Strap </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>PinStop</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8719678275820</id>
+      <title>Default Title</title>
+      <s:price currency="USD">39.95</s:price>
+      <s:sku>sku-49624395415835</s:sku>
+      <s:grams>17</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8716353863916</id>
+    <published>2024-11-15T16:52:18-06:00</published>
+    <updated>2024-11-15T16:52:18-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/girls-cut-better-sweatshirt-mauve"/>
+    <title>Girls Cut Better Sweatshirt - Mauve</title>
+    <s:type>Hoodies</s:type>
+    <s:vendor>Anti Broke Barbers Club</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/GirlsCutBetterBckHoodie-Pink.jpg?v=1731711066"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Anti Broke Barbers Club<br>
+        <strong>Type: </strong>Hoodies<br>
+        <strong>Price: </strong>
+            68.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div>
+<span style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;">Introducing our Anti Broke Barbers Club <strong>G</strong></span><strong>irls Cut Better</strong><span style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"> - <strong>Mauve</strong> Hoodie</span><br>
+</div>
+<ul>
+<li>
+<div>Premium crafted 100% cotton sweatshirt</div>
+</li>
+<li>
+<div>9 oz weight, offering ultimate comfort and durability.<br>
+</div>
+</li>
+<li>
+<div>Pink with a white design print.</div>
+</li>
+<li>
+<div>Preshrunk to minimise shrinkage</div>
+</li>
+</ul>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem; display: inline !important;">Elevate your style with this eye catching design, that will attract new clients and make a statement. Perfect for the salon, barbershop or a night out with friends. Limited quantities available, so grab yours now and join the Anti Broke Barbers Club movement!<br>
+</div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"><br></div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;">
+<meta charset="utf-8">Tips: Wash inside out in cold water and hang dry or dry clean</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Anti Broke Barbers Club</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353863916</id>
+      <title>SMALL</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>sku-44194515779784</s:sku>
+      <s:grams>170</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353863916</id>
+      <title>MEDIUM</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>sku-44194515812552</s:sku>
+      <s:grams>170</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353863916</id>
+      <title>LARGE</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>sku-44194515845320</s:sku>
+      <s:grams>170</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353863916</id>
+      <title>XLarge</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>sku-44288095158472</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353863916</id>
+      <title>XXL</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>sku-44536081744072</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8716353831148</id>
+    <published>2024-11-15T16:52:18-06:00</published>
+    <updated>2024-11-15T16:52:18-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/girls-cut-better-sweatshirt-black"/>
+    <title>Girls Cut Better Sweatshirt - Black</title>
+    <s:type>Hoodies</s:type>
+    <s:vendor>Anti Broke Barbers Club</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Girls_Cut_Better_Hoodie_-_Black.jpg?v=1731711064"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Anti Broke Barbers Club<br>
+        <strong>Type: </strong>Hoodies<br>
+        <strong>Price: </strong>
+            68.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div>
+<span style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;">Introducing our Anti Broke Barbers Club <strong>G</strong></span><strong>irls Cut Better</strong><span style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"> Hoodie</span><br>
+</div>
+<ul>
+<li>
+<div>Premium crafted 100% cotton sweatshirt</div>
+</li>
+<li>
+<div>9 oz weight, offering ultimate comfort and durability.<br>
+</div>
+</li>
+<li>
+<div>Black with a white design print.</div>
+</li>
+<li>
+<div>Preshrunk to minimise shrinkage</div>
+</li>
+</ul>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem; display: inline !important;">Elevate your style with this eye catching design, that will attract new clients and make a statement. Perfect for the salon, barbershop or a night out with friends. Limited quantities available, so grab yours now and join the Anti Broke Barbers Club movement!<br>
+</div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"><br></div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;">
+<meta charset="utf-8">Tips: Wash inside out in cold water and hang dry or dry clean</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Anti Broke Barbers Club</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353831148</id>
+      <title>SMALL</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>66b258859726f</s:sku>
+      <s:grams>170</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353831148</id>
+      <title>MEDIUM</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>66b25884c30fb</s:sku>
+      <s:grams>170</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353831148</id>
+      <title>LARGE</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>66b25883dd669</s:sku>
+      <s:grams>170</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353831148</id>
+      <title>XLarge</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>sku-44288090276040</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353831148</id>
+      <title>2X</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>66b258859726f</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8716353732844</id>
+    <published>2024-11-15T16:52:18-06:00</published>
+    <updated>2024-11-15T16:52:18-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/girls-cut-better-sweatshirt-mint"/>
+    <title>Girls Cut Better Sweatshirt - Mint</title>
+    <s:type>Hoodies</s:type>
+    <s:vendor>Anti Broke Barbers Club</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/GirlsCutBetterBack-Mint.jpg?v=1731711064"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Anti Broke Barbers Club<br>
+        <strong>Type: </strong>Hoodies<br>
+        <strong>Price: </strong>
+            68.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div>
+<span style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;">Introducing our Anti Broke Barbers Club <strong>G</strong></span><strong>irls Cut Better</strong><span style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"> Hoodie</span><br>
+</div>
+<ul>
+<li>
+<div>Premium crafted 100% cotton sweatshirt</div>
+</li>
+<li>
+<div>9 oz weight, offering ultimate comfort and durability.<br>
+</div>
+</li>
+<li>
+<div>Mint with a white design print.</div>
+</li>
+<li>
+<div>Preshrunk to minimise shrinkage</div>
+</li>
+</ul>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem; display: inline !important;">Elevate your style with this eye catching design, that will attract new clients and make a statement. Perfect for the salon, barbershop or a night out with friends. Limited quantities available, so grab yours now and join the Anti Broke Barbers Club movement!<br>
+</div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"><br></div>
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;">
+<meta charset="utf-8">Tips: Wash inside out in cold water and hang dry or dry clean</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Anti Broke Barbers Club</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353732844</id>
+      <title>SMALL</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>sku-44194518892744</s:sku>
+      <s:grams>170</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353732844</id>
+      <title>MEDIUM</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>sku-44194518925512</s:sku>
+      <s:grams>170</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353732844</id>
+      <title>LARGE</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>sku-44194518958280</s:sku>
+      <s:grams>170</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353732844</id>
+      <title>XLarge</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>sku-44288092340424</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353732844</id>
+      <title>2x</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku>sku-44559657533640</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8716353634540</id>
+    <published>2024-11-15T16:52:18-06:00</published>
+    <updated>2024-11-15T16:52:18-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/hair-mechanic-shirt-black"/>
+    <title>Hair Mechanic Shirt - Black</title>
+    <s:type>Smock</s:type>
+    <s:vendor>Anti Broke Barbers Club</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/MechanicScriptShirt-Blackback.jpg?v=1755922253"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Anti Broke Barbers Club<br>
+        <strong>Type: </strong>Smock<br>
+        <strong>Price: </strong>
+            78.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul>
+<li>Anti Broke Barbers Club Hair Mechanic Smock<br>
+</li>
+<li>Script Logo</li>
+<li>100% Cotton</li>
+<li>9 oz<br>
+</li>
+<li>Box cut fit</li>
+<li>Extended drop shoulder</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Anti Broke Barbers Club</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353634540</id>
+      <title>S</title>
+      <s:price currency="USD">78.00</s:price>
+      <s:sku>sku-44219492696264</s:sku>
+      <s:grams>255</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353634540</id>
+      <title>M</title>
+      <s:price currency="USD">78.00</s:price>
+      <s:sku>sku-44219492729032</s:sku>
+      <s:grams>255</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353634540</id>
+      <title>L</title>
+      <s:price currency="USD">78.00</s:price>
+      <s:sku>sku-44219492761800</s:sku>
+      <s:grams>255</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353634540</id>
+      <title>XL</title>
+      <s:price currency="USD">78.00</s:price>
+      <s:sku>sku-44219492794568</s:sku>
+      <s:grams>281</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8716353634540</id>
+      <title>XXL</title>
+      <s:price currency="USD">78.00</s:price>
+      <s:sku>sku-44219492827336</s:sku>
+      <s:grams>281</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8669258055916</id>
+    <published>2024-09-19T13:10:12-05:00</published>
+    <updated>2024-09-19T13:10:12-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/bull-t-shirt-1"/>
+    <title>Bull T-shirt</title>
+    <s:type>Apparel &amp; Accessories</s:type>
+    <s:vendor>FADED CULTURE</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/backblkbull_4e82ea56-42d8-42ca-928b-6a045a5cf4f2.jpg?v=1751049121"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>FADED CULTURE<br>
+        <strong>Type: </strong>Apparel &amp; Accessories<br>
+        <strong>Price: </strong>
+            41.25 - 48.75
+            <a href="https://thebarberplug.com/products/bull-t-shirt-1">(21 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h1 style="text-align: center;" data-mce-style="text-align: center;">Bull T-shirt</h1>
+<h4 style="text-align: center;">
+<meta charset="utf-8"> <strong>Introducing the Faded Culture "Bull" Shirt, blending class with comfort in true Southern style. <meta charset="utf-8">Crafted from premium 7.5 max heavyweight garment dye material, this shirt ensures top-notch quality that stands the test of time. It features an incredible  <meta charset="utf-8">longhorn skull design on the back that caters to those seeking a unique and visually appealing wardrobe staple. With "Faded Culture, Southern Fabrics" proudly displayed on the front pocket, it embodies our roots and commitment to quality. Our shirts are designed to withstand multiple washes without shrinking, maintaining their oversized fit. Experience the essence of the South with Faded Culture – where tradition meets quality in every s</strong>titch.</h4>
+<ul>
+<li>
+<p><strong>High-Quality Garment Dyed Fabrics:</strong> Elevate your style with our t-shirts crafted from premium garment dyed fabrics, boasting a unique retro vintage look.</p>
+</li>
+<li>
+<p><strong>7.5 oz. Weight and 100% Pre-Shrunk Heavyweight Cotton:</strong> Experience unrivaled comfort and durability with our shirts, made from 100% pre-shrunk heavyweight cotton weighing in at a solid 7.5 oz.</p>
+</li>
+<li>
+<p><strong>Double-Needle Stitched Sleeves and Bottom Hem:</strong> Attention to detail is our hallmark; our shirts feature double-needle stitched sleeves and bottom hems for reinforced strength.</p>
+</li>
+<li>
+<p><strong>Oversized Fit for Comfort and Style:</strong> Embrace effortless style with our oversized fit shirts, designed for both comfort and aesthetics.</p>
+</li>
+<li>
+<p><strong>Wash and Iron Inside Out for Longevity of Print:</strong> Preserve the vibrancy of our prints for years to come by washing and ironing your shirt inside out.</p>
+</li>
+<li><span><strong>Specialty Vinyl Polymer Print:</strong> Our shirts feature a specialty vinyl polymer print for vibrant, long-lasting graphics that resist fading, setting you apart with every wear.</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>FADED CULTURE</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Black / S</title>
+      <s:price currency="USD">41.25</s:price>
+      <s:sku>66b4d55f2da1b</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Black / M</title>
+      <s:price currency="USD">41.25</s:price>
+      <s:sku>66b4d55e4bfb6</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Black / L</title>
+      <s:price currency="USD">41.25</s:price>
+      <s:sku>66b4d55d51c88</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Black / XL</title>
+      <s:price currency="USD">41.25</s:price>
+      <s:sku>66b4d5600d82c</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Black / 2X</title>
+      <s:price currency="USD">41.25</s:price>
+      <s:sku>66b4d55b52fe3</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Black / 3X</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku>66b4d55c3aacb</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Black / 5X</title>
+      <s:price currency="USD">48.75</s:price>
+      <s:sku>sku-45938456854776</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Cement / S</title>
+      <s:price currency="USD">41.25</s:price>
+      <s:sku>66b4d56a96104</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Cement / M</title>
+      <s:price currency="USD">41.25</s:price>
+      <s:sku>66b4d569a4f3a</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Cement / L</title>
+      <s:price currency="USD">41.25</s:price>
+      <s:sku>66b4d568b5095</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Cement / XL</title>
+      <s:price currency="USD">41.25</s:price>
+      <s:sku>66b4d56bb37d4</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Cement / 2X</title>
+      <s:price currency="USD">41.25</s:price>
+      <s:sku>66b4d56639268</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Cement / 3X</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku>66b4d567e577f</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Cement / 5X</title>
+      <s:price currency="USD">48.75</s:price>
+      <s:sku>sku-45938456887544</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Brown / S</title>
+      <s:price currency="USD">41.25</s:price>
+      <s:sku>66b4d5649e97b</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Brown / M</title>
+      <s:price currency="USD">41.25</s:price>
+      <s:sku>66b4d563c69cd</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Brown / L</title>
+      <s:price currency="USD">41.25</s:price>
+      <s:sku>66b4d562eea91</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Brown / XL</title>
+      <s:price currency="USD">41.25</s:price>
+      <s:sku>66b4d5656ddb1</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Brown / 2X</title>
+      <s:price currency="USD">41.25</s:price>
+      <s:sku>66b4d560eb435</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Brown / 3X</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku>66b4d561e5c73</s:sku>
+      <s:grams>142</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8669258055916</id>
+      <title>Brown / 5X</title>
+      <s:price currency="USD">48.75</s:price>
+      <s:sku>sku-45938456920312</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8372237566188</id>
+    <published>2024-04-19T12:38:10-05:00</published>
+    <updated>2024-04-19T12:38:10-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-spring-collection-heavy-weight-crewneck-t-shirt"/>
+    <title>Barber Plug Spring Collection Heavy Weight Crewneck T-Shirt</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/127.png?v=1751403185"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            28.99 - 34.00
+            <a href="https://thebarberplug.com/products/barber-plug-spring-collection-heavy-weight-crewneck-t-shirt">(20 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-start="109" data-end="358">The Barber Plug Heavy Weight Crewneck T-Shirt is made from 100% pre-shrunk cotton with an oversized fit for maximum comfort and durability. Designed with premium cotton for a soft yet strong feel, this tee delivers a contemporary look built to last.</p>
+<p data-start="360" data-end="633" data-is-last-node="" data-is-only-node=""><strong data-start="360" data-end="384">New for Spring 2025:</strong> The Muscle Tee—our sleeveless version of the Heavy Weight Crewneck—is now available. Perfect for lounging, the gym, or flexing, the Muscle Tee comes in White, Washed Denim Blue, and Brown. The classic Crewneck style is now available in Olive Green.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Brown / Small</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Brown / Medium</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Brown / Large</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Brown / XL</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Brown / 2XL</title>
+      <s:price currency="USD">34.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Olive / Small</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Olive / Medium</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Olive / Large</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Olive / XL</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Olive / 2XL</title>
+      <s:price currency="USD">34.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Washed Denim / Small</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Washed Denim / Medium</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Washed Denim / Large</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Washed Denim / XL</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Washed Denim / 2XL</title>
+      <s:price currency="USD">34.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>White / Small</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>White / Medium</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>White / Large</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>White / XL</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>White / 2XL</title>
+      <s:price currency="USD">34.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8035662659820</id>
+    <published>2023-10-18T10:36:36-05:00</published>
+    <updated>2023-10-18T10:36:36-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-snapback-hat"/>
+    <title>Barber Plug Snapback Hat</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/7_86437d6d-eae4-42a4-8f12-6d23a1dbef15.png?v=1697643398"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            20.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1">The Barber Plug Snapback Hat is a stylish accessory for any occasion. It is constructed with a lightweight polyester fabric and features an adjustable snapback closure for maximum comfort and a secure fit. Its bold embroidered barber plug design provides a unique and fashionable look.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8035662659820</id>
+      <title>Khaki/Green</title>
+      <s:price currency="USD">20.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8035662659820</id>
+      <title>Khaki/Pink</title>
+      <s:price currency="USD">20.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8035662659820</id>
+      <title>Khaki/Black</title>
+      <s:price currency="USD">20.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8035659055340</id>
+    <published>2023-10-18T10:32:12-05:00</published>
+    <updated>2023-10-18T10:32:12-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-dad-hat"/>
+    <title>Barber Plug Dad Hat</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/4_8a55a752-820c-47c9-bcaf-0f3b0c5da6b6.png?v=1697643134"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            16.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1">The Barber Plug Dad Hat is a stylish way to show your BP pride. It's a 100% cotton twill hat featuring a 3D embroidered logo that stands out. The hat is adjustable for comfort and comes in multiple color making it a easy accessory to show your style.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8035659055340</id>
+      <title>Black</title>
+      <s:price currency="USD">16.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8035659055340</id>
+      <title>Khaki</title>
+      <s:price currency="USD">16.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8035659055340</id>
+      <title>Pink</title>
+      <s:price currency="USD">16.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7968470925548</id>
+    <published>2023-08-28T08:20:09-05:00</published>
+    <updated>2023-08-28T08:20:09-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-x-pinstop-co-blimp"/>
+    <title>Barber Plug X PinStop Co Blip</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/23E0088C-249B-48C0-886D-654DF24DCF1B.jpg?v=1693228880"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            17.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Barber Plug X PinStop Co Blimp is the perfect addition for those who want to take their hat game to the next level. This collaboration between Barber Plug and PinStop Co offers a unique hat accessory with a universal fit. Rep the brand with the Barber Plug X PinStop Co blimp.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7968470925548</id>
+      <title>Default Title</title>
+      <s:price currency="USD">17.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7968469385452</id>
+    <published>2023-08-28T08:18:07-05:00</published>
+    <updated>2023-08-28T08:18:07-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barberplugpin"/>
+    <title>Barber Plug X PinStop Co Pin</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/D43E53F6-60C9-49AB-B211-7FF3918E459B.jpg?v=1696547674"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            12.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Barber Plug X PinStop Co Pin is the perfect addition for those who want to take their hat game to the next level. This collaboration between Barber Plug and PinStop Co offers a unique hat accessory with a universal fit. Rep the brand with the Barber Plug X PinStop Co Pin.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7968469385452</id>
+      <title>Black</title>
+      <s:price currency="USD">12.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7968469385452</id>
+      <title>Silver</title>
+      <s:price currency="USD">12.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7968469385452</id>
+      <title>Rose Gold</title>
+      <s:price currency="USD">12.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7968469385452</id>
+      <title>Gold</title>
+      <s:price currency="USD">12.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7908748132588</id>
+    <published>2023-04-12T10:21:20-05:00</published>
+    <updated>2023-04-12T10:21:20-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-bucket-hat"/>
+    <title>Barber Plug Bucket Hat</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/1_ce793e15-b0f1-4367-b114-50c2017a77ac.png?v=1681312883"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            22.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1">Enhance your style with the Barber Plug Bucket Hat. Crafted with superior quality fabric, this hat is designed for comfort and fit. The adjustable drawstring ensures a snug fit, while the classic bucket hat silhouette keeps you looking stylish. With its timeless design, the Barber Plug Bucket Hat is sure to become a favorite in your wardrobe.</p>
+<table role="presentation" class="sticky-enabled sticky-table" sticky="">
+<thead class="tableHeader-processed">
+<tr>
+<th>Sizes</th>
+<th>Crown Height</th>
+<th>Brim Length</th>
+<th>Measurements</th>
+<th>Sizes (us)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>One Size</td>
+<td>3.5"</td>
+<td>2" (tolerance.5")</td>
+<td>Hat Size: 7.5 - 7.625</td>
+<td>One Size Fits Most</td>
+</tr>
+</tbody>
+</table></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908748132588</id>
+      <title>Black</title>
+      <s:price currency="USD">22.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>227</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908748132588</id>
+      <title>Stone</title>
+      <s:price currency="USD">22.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>227</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7908745117932</id>
+    <published>2023-04-12T10:16:11-05:00</published>
+    <updated>2023-04-12T10:16:11-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-heavy-weight-crewneck-t-shirt"/>
+    <title>Barber Plug Heavy Weight Crewneck T-Shirt</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/5_08ba83b9-de49-42f7-8d45-991f3d36274a.png?v=1681312574"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            28.99 - 34.00
+            <a href="https://thebarberplug.com/products/barber-plug-heavy-weight-crewneck-t-shirt">(20 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Barber Plug Heavy Weight Crewneck T-Shirt is 100% Cotton. Has an oversized Fit This T-Shirt provides a contemporary fit with maximum comfort and durability, designed with premium cotton for a soft yet strong feel. Pre-Shrunk. </p>
+<p>Colors:</p>
+<ul>
+<li>Grey</li>
+<li>Black</li>
+<li>Khaki</li>
+<li>White</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>Black / Small</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>Black / Medium</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>Black / Large</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>Black / XL</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>Black / 2XL</title>
+      <s:price currency="USD">34.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>Grey / Small</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>Grey / Medium</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>Grey / Large</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>Grey / XL</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>Grey / 2XL</title>
+      <s:price currency="USD">34.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>Khaki / Small</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>Khaki / Medium</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>Khaki / Large</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>Khaki / XL</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>Khaki / 2XL</title>
+      <s:price currency="USD">34.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>White / Small</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>White / Medium</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>White / Large</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>White / XL</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7908745117932</id>
+      <title>White / 2XL</title>
+      <s:price currency="USD">34.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

@@ -1,0 +1,823 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/cleaning-products.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2025-08-26T09:32:15-05:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/8774106448108</id>
+    <published>2025-08-26T09:32:15-05:00</published>
+    <updated>2025-08-26T09:32:15-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cordless-airbrush-replacement-parts-and-airbrush-cleaner-package-deal"/>
+    <title>Cordless Airbrush Replacement Parts and Airbrush Cleaner Package Deal</title>
+    <s:type></s:type>
+    <s:vendor>officialilovebeingabarber</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/ReplacementPartsandAirbrushCleaner.jpg?v=1737059609"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>officialilovebeingabarber<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            24.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div data-mce-fragment="1">
+<strong>This Package Deal includes 2 sets of the Cordless Airbrush Replacement Parts and 1 Bottle of the Airbrush Cleaner</strong><br>
+</div>
+<div data-mce-fragment="1"><strong></strong></div>
+<div data-mce-fragment="1"><strong></strong></div>
+<div data-mce-fragment="1">
+<strong>Cordless Airbrush Replacement Parts Instructions:</strong> <span data-mce-fragment="1">Dispose of the used Liquid Cup by unscrewing it. Utilize a Q-Tip soaked in Airbrush Cleaner to clean the area where the Liquid Cup was attached. Proceed by unscrewing the Nozzle Cap, followed by the nozzle and internal nozzle sleeve, using needle nose pliers or a small wrench. Delicately cleanse around the nozzle needle using a Q-Tip soaked in Airbrush Cleaner. Upon completion of cleaning, ensure proper assembly of all airbrush components with the new replacement parts. <strong>*The needle and nozzle are delicate components, so exercise gentleness and caution during cleaning.</strong></span>
+</div>
+<div data-mce-fragment="1"><br aria-hidden="true" data-mce-fragment="1"></div>
+<div data-mce-fragment="1"><strong>Airbrush Cleaner Directions:</strong></div>
+<div data-mce-fragment="1">Pour a small amount of cleaning solution into the airbrush reservoir. Spray onto a towel until all of the product is clear. <strong>*DO NOT spray it near anyone or in a confined area.</strong> Take your airbrush apart and soak the individual parts in the cleaner. Wipe down with a towel and then it is ready to use. Recommended to use daily either in between clients or at the end of your day.</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>officialilovebeingabarber</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774106448108</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.99</s:price>
+      <s:sku>14140025</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8774106415340</id>
+    <published>2025-08-26T09:32:14-05:00</published>
+    <updated>2025-08-26T09:32:14-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/airbrush-cleaner"/>
+    <title>Airbrush Cleaner</title>
+    <s:type></s:type>
+    <s:vendor>officialilovebeingabarber</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/AirbrushCleaner.jpg?v=1737059609"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>officialilovebeingabarber<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            14.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div data-mce-fragment="1">
+<strong>The I Love Being A Barber Airbrush Cleaner</strong> allows you to safely clean and sanitize your airbrush machine. It is designed to thoroughly clean out color enhancement and residue. It is formulated to not dry out and ruin internal or external components. Can be used on all types of airbrushes (Cord or Cordless).</div>
+<div data-mce-fragment="1"><br aria-hidden="true" data-mce-fragment="1"></div>
+<div data-mce-fragment="1"><strong>Directions:</strong></div>
+<div data-mce-fragment="1">Pour a small amount of cleaning solution into the airbrush reservoir. Spray onto a towel until all of the product is clear. <strong>*DO NOT spray it near anyone or in a confined area.</strong> Take your airbrush apart and soak the individual parts in the cleaner. Wipe down with a towel and then it is ready to use. Recommended to use daily either in between clients or at the end of your day.</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>officialilovebeingabarber</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774106415340</id>
+      <title>Default Title</title>
+      <s:price currency="USD">14.99</s:price>
+      <s:sku>14140023</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8569553256684</id>
+    <published>2024-07-03T22:34:27-05:00</published>
+    <updated>2024-07-03T22:34:27-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/tomb-45-airbrush-cleaner"/>
+    <title>Tomb 45 Airbrush Cleaner</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-3318.png?v=1720064072"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            13.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<div class="aplus-module-wrapper apm-fixed-width">
+<div class="apm-spacing apm-wrap">
+<div class="apm-floatleft apm-wrap">
+<div class="apm-centerthirdcol apm-wrap">
+<h3 class="a-spacing-mini">Airbrush Cleaner for BeamTeam XL</h3>
+<p class="a-spacing-base">Tomb 45’s Airbrush Cleaner allows you to safely clean and santize your Airbrush machine.</p>
+<p class="a-spacing-base">It’s designed for BeamTeam XL Cordless airbrush and works with most airbrush machines.</p>
+<p class="a-spacing-base">The potent formula makes it easy and quick to clean your equipment effectively. Use it between clients or before or after your day!</p>
+<div class="amp-centerthirdcol-listbox">
+<div class="a-box a-spacing-small a-color-alternate-background apm-listbox amp-centerthirdcol-listbox">
+<div class="a-box-inner">
+<ul class="a-unordered-list a-vertical">
+<li><span class="a-list-item"><span class="a-size-base">16 oz bottle</span></span></li>
+<li><span class="a-list-item"><span class="a-size-base">Residue-free</span></span></li>
+<li><span class="a-list-item"><span class="a-size-base">Works with most airbrush guns</span></span></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>brand_Tomb45</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8569553256684</id>
+      <title>Default Title</title>
+      <s:price currency="USD">13.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8111052456172</id>
+    <published>2023-12-08T12:20:56-06:00</published>
+    <updated>2023-12-08T12:20:56-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/clipper-spray-any-brand"/>
+    <title>Clipper Spray (Any Brand)</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/clipperspray.png?v=1702059658"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            8.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Clipper spray will be selected at random during fulfillment.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8111052456172</id>
+      <title>Default Title</title>
+      <s:price currency="USD">8.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7912276459756</id>
+    <published>2023-04-19T14:22:03-05:00</published>
+    <updated>2023-04-19T14:22:03-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/wahl-clini-clip-cleaner-disinfectant"/>
+    <title>Wahl Clini Clip Cleaner &amp; Disinfectant</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/wahlclineclip-2.png?v=1681932125"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            12.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> 8-oz bottle</p>
+<section class="styles_infoGroupSection__ArCb9" id="KEY_BENEFITS-section">
+<ul>
+<li>Ready-to-use blade disinfectant.</li>
+<li>Inactivates HCV, HBV and HIV-1.</li>
+<li>Cleans and disinfects blades and clippers.</li>
+<li>Kills microorganisms in 3 minutes.</li>
+<li>Bactericidal, fungicidal, virucidal and tuberculocidal.</li>
+</ul>
+</section>
+<div class="kib-accordion-new" id="kib-accordion-new-4">
+<div class="styles_seeMore__NaasB">
+<div data-testid="see-more" class="kib-accordion-new-item kib-accordion-new-item--open">
+<div class="kib-accordion-new-item__header-content">
+<div aria-hidden="false" aria-labelledby="kib-accordion-new-item-3" class="kib-accordion-new-item__content enter-done" role="region" id="kib-accordion-new-item-3-content">
+<section class="styles_infoGroupSection__ArCb9">
+<p>Wahl Clini Clip Cleaner and Disinfectant keeps your clipper blades clean and free of bacteria, fungi and certain viruses. This fast-drying blade disinfectant effectively kills ringworm, Methicillin-resistant Staphylococcus aureus (MRSA), VRE, herpes simplex II virus (HSV), herpes virus 6 strain, HIV-1, hepatitis B and C and many more. It cleans and disinfects hard, nonporous surfaces such as clippers and kills microorganisms at room temperature within a three-minute contact time.</p>
+</section>
+<section class="styles_infoGroupSection__ArCb9">
+<div class="styles_infoGroupSectionTitle__cyv_p">Specifications</div>
+<div class="styles_markdownTable__Mtq7h">
+<table>
+<tbody>
+<tr>
+<th>Item Number</th>
+<td>104479</td>
+</tr>
+<tr>
+<th>Lifestage</th>
+<td>Adult</td>
+</tr>
+<tr>
+<th>Material</th>
+<td>Plastic</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section class="styles_infoGroupSection__ArCb9" id="CAUTIONS-section">
+<div class="styles_infoGroupSectionTitle__cyv_p">Precautions</div>
+<p>HAZARDS TO HUMANS AND ANIMALS: Keep out of reach of children. Harmful if inhaled or absorbed through skin. Causes moderate eye irritation. Avoid breathing vapors and contact with eyes, skin or clothing. Wash thoroughly with soap and water after handling. Remove contaminated clothing and wash clothing before reuse. Do not store near heat or open flame.</p>
+</section>
+</div>
+</div>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Wahl</s:tag>
+    <s:tag>Type_Accessories</s:tag>
+    <s:tag>Type_Cleaning Products</s:tag>
+    <s:tag>Wahl</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7912276459756</id>
+      <title>Default Title</title>
+      <s:price currency="USD">12.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>6</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7898697040108</id>
+    <published>2023-03-21T10:14:58-05:00</published>
+    <updated>2023-03-21T10:14:58-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/oster-blade-wash"/>
+    <title>Oster Blade Wash</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/Blade-Wash_media-1.jpg?v=1688060037"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            9.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><section class="styles_infoGroupSection__ArCb9" id="KEY_BENEFITS-section">
+<div>Highlights</div>
+<ul>
+<li>Highly effective cleaning solution keeps your electric clipper blades clean and cutting like new.</li>
+<li>Quickly and easily removes hair and product build-up from used blades, as well as the preservative coating from new blades.</li>
+<li>Lubricated formula helps keep blades operating smoothly and effectively to prolong their life and the life of your clippers.</li>
+<li>To use, simply pour a small amount of the solution into a shallow container and immerse the blades with the clipper running.</li>
+<li>Once clean, remove the blades and wipe them dry; this product is proudly made in the USA.</li>
+</ul>
+</section>
+<div class="kib-accordion-new" id="kib-accordion-new-4">
+<div class="styles_seeMore__NaasB">
+<div data-testid="see-more" class="kib-accordion-new-item kib-accordion-new-item--open">
+<div class="kib-accordion-new-item__header-content">
+<div aria-hidden="false" aria-labelledby="kib-accordion-new-item-3" class="kib-accordion-new-item__content enter-done" role="region" id="kib-accordion-new-item-3-content">
+<section class="styles_infoGroupSection__ArCb9">
+<p>Keep your electric clipper blades clean and cutting like new with Oster Blade Wash Cleaning Solution. This highly effective cleaner also contains a lubricant to help make sure your blades continue to operate smoothly and effectively, prolonging their life and the life of your clippers. To remove hair and product build-up from used blades, or remove the preservative coating from new blades, simply pour a small amount of the solution into a shallow container, immerse the blades with the clipper running, remove the blades and wipe them dry.</p>
+</section>
+</div>
+</div>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7898697040108</id>
+      <title>Default Title</title>
+      <s:price currency="USD">9.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>6</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7792378806508</id>
+    <published>2022-10-13T11:56:26-05:00</published>
+    <updated>2022-10-13T11:56:26-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/l3vel3-disinfecting-jar"/>
+    <title>L3VEL3 Disinfecting Jar</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/8_38d93e79-9429-42e4-9f45-42f8bdd97ac3.png?v=1665680187"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            15.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1">Key Features<br data-mce-fragment="1"></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Made of heavy-duty acrylic with a smart, polished finish</li>
+<li data-mce-fragment="1">Durable stainless steel cap and basket offer convenience and style</li>
+<li data-mce-fragment="1">Rubber-padded base ring provides non-slip grip on countertops</li>
+<li data-mce-fragment="1">Simply lift the cap to add barbicide and your chosen tools</li>
+<li data-mce-fragment="1">Ideal size for combs, brushes, shears, clipper heads, and more</li>
+</ul>
+<p><strong>Dimensions:</strong> 11 ½” Tall with a 4 ¼” diameter base. Capacity: Holds 37 fl. Oz. of liquid.<br><br><strong>How to Use</strong><br></p>
+<ul>
+<li>Remove the cap and pour in your disinfectant/water solution</li>
+<li>Carefully drop your tools into the liquid for sanitizing</li>
+<li>Replace the cap and let the jar do its thing</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>accessories</s:tag>
+    <s:tag>Accessory</s:tag>
+    <s:tag>Brand_LEVEL3</s:tag>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7792378806508</id>
+      <title>Default Title</title>
+      <s:price currency="USD">15.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>14</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7785267790060</id>
+    <published>2022-10-05T12:02:12-05:00</published>
+    <updated>2022-10-05T12:02:12-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cool-mist-astringent"/>
+    <title>Cool Mist Astringent</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/coolmist.png?v=1664989333"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            9.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">This Marianna Cool Mist Astringent for barbers comes in a 16 oz bottle ready to go.</td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7785267790060</id>
+      <title>Default Title</title>
+      <s:price currency="USD">9.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7782257295596</id>
+    <published>2022-10-03T13:46:27-05:00</published>
+    <updated>2022-10-03T13:46:27-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-clipper-spray"/>
+    <title>Babyliss Clipper Spray</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/babylissclipperspray.png?v=1664822788"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            9.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<div class="b-pdp__dscr" data-mce-fragment="1">
+<div id="collapsible-description-1" class="value content" data-mce-fragment="1">BaBylissPRO® All in One Clipper Spray gives you the benefit of 5 different products in a large, 15.5 oz. aerosol can. Apply to clippers, trimmers, and shears before, during, or after use.</div>
+</div>
+<div class="b-pdp__features" data-mce-fragment="1">
+<h5 class="b-pdp__features-title h-text--h3" data-mce-fragment="1">Features &amp; Benefits</h5>
+</div>
+<ul id="collapsible-details-1" class="b-features" data-mce-fragment="1">
+<li class="b-features__item" data-mce-fragment="1">Disinfects</li>
+<li class="b-features__item" data-mce-fragment="1">Cools</li>
+<li class="b-features__item" data-mce-fragment="1">Lubricates</li>
+<li class="b-features__item" data-mce-fragment="1">Cleans</li>
+<li class="b-features__item" data-mce-fragment="1">Prevents rust</li>
+<li class="b-features__item" data-mce-fragment="1">Can be used on clippers, trimmers, and shears before, after and during use</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7782257295596</id>
+      <title>Default Title</title>
+      <s:price currency="USD">9.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>14</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7782137397484</id>
+    <published>2022-10-03T12:01:38-05:00</published>
+    <updated>2022-10-03T12:01:38-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-clipper-oil"/>
+    <title>Andis Clipper Oil</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/AN6000AndisClipperOil_1000x1000_png.webp?v=1698074853"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            5.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Recommended for use before, during and after use: Andis Clipper Oil is engineered to maintain blade cleanliness and lubrication. <span data-mce-fragment="1">Applying this</span><span data-mce-fragment="1"> barber oil for clippers </span><span data-mce-fragment="1">regularly to blade teeth and bearing surfaces enables the clipper to perform optimally and boosts blade longevity.</span> Additionally, it can be employed when the blade becomes noisy, marks are left behind, or fine hairs are cut off. <span data-mce-fragment="1"> </span><span data-mce-fragment="1">Andis hair clipper lubricant</span><span data-mce-fragment="1"> can even be used on shears.</span><br></p>
+<ul class="a-unordered-list a-vertical a-spacing-mini">
+<li><span class="a-list-item">4 oz. bottle is resealable to prevent unwanted spills</span></li>
+<li><span class="a-list-item">Prevents rust and corrosion on clipper and blades</span></li>
+<li><span class="a-list-item">Works great on all clipper blades</span></li>
+<li><span class="a-list-item">Colorless and odorless. Recommended for use before, during and after use</span></li>
+<li><span class="a-list-item">Great for shears</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7782137397484</id>
+      <title>Default Title</title>
+      <s:price currency="USD">5.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>14</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7782133629164</id>
+    <published>2022-10-03T11:57:50-05:00</published>
+    <updated>2022-10-03T11:57:50-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/wahl-clipper-oil"/>
+    <title>Wahl Clipper Oil</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/3_8d290522-0ac0-47f0-a17e-fa5d9b2ced17.png?v=1664816272"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            7.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span data-mce-fragment="1">Specially prepared for Wahl Electric Clippers.</span><br><span style="font-size: 1.4em;"><span data-mce-fragment="1">Directions: Place 2 or 3 drops of the </span><span data-mce-fragment="1">Wahl Clipper Oil</span><span data-mce-fragment="1"> between blades after every few haircuts.</span></span><br><span style="font-size: 1.4em;"><span data-mce-fragment="1">Danger: </span><span data-mce-fragment="1">Harmful or fatal if </span><span data-mce-fragment="1">barber clipper oil </span><span data-mce-fragment="1">is swallowed.</span> Contains petroleum distillates. If swallowed do not induce vomiting - call physician immediately. Keep out of reach of children.</span><br></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7782133629164</id>
+      <title>Default Title</title>
+      <s:price currency="USD">7.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>14</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7757923844332</id>
+    <published>2022-09-08T14:37:07-05:00</published>
+    <updated>2022-09-08T14:37:07-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/and-is-blade-care-plus-jar"/>
+    <title>Andis Blade Care Plus Jar</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/ScreenShot2022-09-08at2.33.12PM.png?v=1688058449"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            9.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>This professional-grade, 7 in 1 Vitamin E enriched formula cools, deodorizes, lubricates, cleans, prevents rust, and provides natural protection. Factory-fresh blades are always at the ready, helping you create smoothly and precisely.<span data-mce-fragment="1"></span></p>
+<p><span><strong>Best For</strong>: </span></p>
+<p><span>Maintaining your clippers &amp; trimmers </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Type_Accessories</s:tag>
+    <s:tag>Type_Cleaning Products</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7757923844332</id>
+      <title>Default Title</title>
+      <s:price currency="USD">9.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7608336449772</id>
+    <published>2022-04-21T10:12:24-05:00</published>
+    <updated>2022-04-21T10:12:24-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/l3vel3-5-in-1-clipper-spray-10-14-oz"/>
+    <title>L3VEL3 5 IN 1 CLIPPER SPRAY</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_e95d0389-ab46-44c1-9086-d0bb75cf5399.jpg?v=1650553948"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            9.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">L3VEL3 5 IN 1 CLIPPER SPRAY 10.14 OZ</td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>accessories</s:tag>
+    <s:tag>Accessory</s:tag>
+    <s:tag>Brand_LEVEL3</s:tag>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7608336449772</id>
+      <title>Default Title</title>
+      <s:price currency="USD">9.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6109618634939</id>
+    <published>2022-01-28T16:20:41-06:00</published>
+    <updated>2022-01-28T16:20:41-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-cool-care"/>
+    <title>Andis Cool Care</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/AN6001CoolCarePlus1_3265f227-cf59-4dc6-a87f-1ed3e1566a38_1000x1000_png.webp?v=1698074947"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            9.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<div class="mb3">
+<div class="dangerous-html mb3">Artists know the power of precision: Andis Cool Care is the ultimate in maintenance for grooming tools. This complete formula––containing blade coolant, disinfectant, lubricant, cleaner, and rust pre-treatment––is offered in a convenient aerosol can. A few sprays between cuts help blades last longer and ensure cleanliness. The contoured nozzle even eliminates hair from blades, no disassembly required. Keep tools running smoothly with Andis Cool Care.</div>
+</div>
+<div class="mb3">
+<div class="dangerous-html mb3">
+<ul>
+<li>100 Percent good quality and good looking</li>
+<li>Natural made and non toxic</li>
+<li>Five-in-one coolant, disinfectant, lubricant, cleaner, and rust preventative with a country-fresh scent</li>
+<li>Easy to use spray-no need to remove the blade from the clipper</li>
+<li>The complete, five-in-one treatment for total blade maintenance.</li>
+</ul>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Type_Accessories</s:tag>
+    <s:tag>Type_Cleaning Products</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6109618634939</id>
+      <title>Default Title</title>
+      <s:price currency="USD">9.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>57</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7168022479035</id>
+    <published>2021-10-09T11:41:41-05:00</published>
+    <updated>2021-10-09T11:41:41-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barbicide-disinfectant-concentrate-16-fl-oz-accessories"/>
+    <title>Barbicide Disinfectant Concentrate, 16 fl oz</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_png1596530174.png?v=1635041736"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            9.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<p data-mce-fragment="1"><span data-mce-fragment="1">Barbicide is known worldwide as the ultimate product for EPA registered, hospital grade disinfection in salons, barber shops and spas. The iconic blue liquid is trusted and effective earning its reputation for creating a safe and clean salon.</span></p>
+<p data-mce-fragment="1"><span data-mce-fragment="1">Hospital-grade, EPA approved broad-spectrum disinfectant.</span></p>
+<p data-mce-fragment="1"><span data-mce-fragment="1">• Proven effective against HIV-1, Hepatitis B, Hepatitis C, Staphylococcus (including MRSA), Pseudomonas, Salmonella, Clostridium Difficile (C.Diff), Vancomycin Resistant Enterococcus (VRE), Herpes, Influenza (including H1N1), “Athletes Foot” (TineaPedis)</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Complies with OSHA’s blood borne pathogens standard</span><br data-mce-fragment="1"><span data-mce-fragment="1">• U.S. EPA-registered hospital-grade, broad-spectrum disinfectant</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Safe for non-porous surfaces including tanning beds, metals, stainless steel, plastics, combs, brushes, rollers and shears</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Concentrate—Simple to mix, without taking up precious shelf space!</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Anti-rust formulation protects your expensive shears</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Will not stain skin or surfaces</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Barbicide has led the industry in disinfection since 1947!</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>accessories</s:tag>
+    <s:tag>Accessory</s:tag>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7168022479035</id>
+      <title>Default Title</title>
+      <s:price currency="USD">9.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>227</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6925473317051</id>
+    <published>2021-06-23T18:42:32-05:00</published>
+    <updated>2021-06-23T18:42:32-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/clippercide-barber-essentials"/>
+    <title>Clippercide</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/67d39444-52aa-4f30-804a-93bf86b55baa.png?v=1634585703"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            8.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6925473317051</id>
+      <title>Default Title</title>
+      <s:price currency="USD">8.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6109622829243</id>
+    <published>2020-11-26T14:49:40-06:00</published>
+    <updated>2020-11-26T14:49:40-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barbicide-disinfecting-jar-large"/>
+    <title>Barbicide Disinfecting Jar Large #54211</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_png2118018515.png?v=1635041696"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            25.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8"><span data-mce-fragment="1">Barbicide Disinfectant Jar Base 4 1/4" diameter, Height 11 1/2" tall, capacity 37 Fl. Oz. (1.09 L) </span><br data-mce-fragment="1"><span data-mce-fragment="1">• Hairstyling tools including shears, combs and brushes</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Manicure implements</span><br data-mce-fragment="1"><span data-mce-fragment="1">• Tweezers and lancet extractors</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>accessories</s:tag>
+    <s:tag>Accessory</s:tag>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6109622829243</id>
+      <title>Default Title</title>
+      <s:price currency="USD">25.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>227</s:grams>
+    </s:variant>
+  </entry>
+</feed>

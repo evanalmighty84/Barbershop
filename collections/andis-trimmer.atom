@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/andis-trimmer.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2025-08-28T00:10:31-05:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/8996177805548</id>
+    <published>2025-08-28T00:10:31-05:00</published>
+    <updated>2025-08-28T00:10:31-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-pro-gtx-2-trimmer"/>
+    <title>Andis Pro GTX 2 Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-2129.webp?v=1756357844"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            229.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<div class="card__header">
+<h2 class="card__title heading h3">Andis GTX-EXO II Cordless Trimmer ORLS-2 (561752)</h2>
+</div>
+<div class="card__section ">
+<div class="rte text--pull">
+<p><strong>Precision Meets Innovation for the Ultimate Trimming Experience. </strong></p>
+<p>Elevate your craft with the redesigned GTX-EXO II Professional Trimmer, a tool that combines industry-leading performance with cutting-edge innovation. Featuring the revolutionary, M-Force Tension system and the advanced GTX-Z Blade and a high-powered brushless motor, this trimmer delivers sharper lines, finer details, and faster results right out of the box. With improved ergonomics, two colorways, and a premium charging stand, the GTX-EXO II sets a new standard in professional trimming.</p>
+<p><span><strong>Features &amp; Benefits</strong></span>:</p>
+<ul>
+<li>Model # ORLS-2</li>
+<li>Revolutionary GTX-Z Blade with M-Force Tension System</li>
+<li>Redesigned EXO Line of Sight Housing</li>
+<li>7,200 SPM Powerful Brushless Rotary Motor</li>
+<li>Long-Life Lithium-Ion Battery</li>
+<li>Sharper Lines &amp; Faster Results: The M-Force tension system delivers unmatched cutting power and precision</li>
+<li>6% Lighter: Reduces overall weight and is more comfortable for enhanced dexterity, control and precision</li>
+<li>Power &amp; Speed: High-speed brushless rotary motor ensures professional-grade performance, even for demanding jobs</li>
+<li>Clear Line of Sight: Gives you the confidence to execute every detail with precision</li>
+<li>20% More Run-Time: Cord/Cordless Operation ensures reliable performance wherever you work</li>
+<li>Accessory Kit Included: All you need to complete all your jobs</li>
+</ul>
+<p><span><strong>Includes</strong></span>:</p>
+<ul>
+<li>Trimmer</li>
+<li>Blade Oil</li>
+<li>Blade Guard</li>
+<li>Blade Brush</li>
+<li>4 Attachment Combs</li>
+<li>Charging Stand</li>
+<li>Charging Adaptor</li>
+</ul>
+</div>
+</div>
+<div id="shopify-section-template--19135188304188__product-details-tabs" class="shopify-section">
+<section class="sf-product__section sf-product__section-tabs acc-initialized" data-section-type="tabs" data-section-id="template--19135188304188__product-details-tabs">
+<div class="container">
+<div class="sf-tabs sf-tabs--responsive sf-pdt__accordion">
+<div class="md:py-10">
+<div class="sf__accordion-item sf-tab-content md:opacity-0 active open" data-block-type="description">
+<div class="sf__accordion-content max-height-set">
+<div class="pb-8 prose">
+<p> </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Blade</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8996177805548</id>
+      <title>Default Title</title>
+      <s:price currency="USD">229.00</s:price>
+      <s:sku/>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8878250098924</id>
+    <published>2025-04-16T09:36:53-05:00</published>
+    <updated>2025-04-16T09:36:53-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-black-label-gtx-exo-m-force-trimmer-561862"/>
+    <title>Andis Black Label GTX-EXO M-Force Trimmer #561862</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/8ABB807B-309F-4FB5-B6FD-08CC1D63EB20.webp?v=1744814230"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            189.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<div id="shopify-section-template--19135188304188__product-details-tabs" class="shopify-section">
+<section class="sf-product__section sf-product__section-tabs acc-initialized" data-section-type="tabs" data-section-id="template--19135188304188__product-details-tabs">
+<div class="container">
+<div class="sf-tabs sf-tabs--responsive sf-pdt__accordion">
+<div class="md:py-10">
+<div class="sf__accordion-item sf-tab-content md:opacity-0 active open" data-block-type="description">
+<div class="sf__accordion-content max-height-set">
+<div class="pb-8 prose">
+<p>Perfect for barbers and stylists looking for power, precision, and reliability The Andis GTX-EXO Black Label M-Force Trimmer is your ultimate tool for detailed trims and designs.</p>
+<p><span><strong>FEATURES:</strong><br></span></p>
+<ul>
+<li>M-Force Magnetic Tension System – Provides more power and cutting precision with consistent, magnetic tension across the blades, ensuring smoother, quieter operation.</li>
+<li>Patented M-FORCE Technology – Delivers cooler cutting, longer tool life, and reduced motor wear for ultimate durability.</li>
+<li>Comfort Edge T-Blade – Features a zero-gapped design for extremely close cuts and precise outlining.</li>
+<li>Sleek Black Label Design – Special-edition all-black colorway for a premium, professional look.</li>
+<li>Improved Blade Maintenance – Springless design for easier removal and reassembly of the blades, making maintenance hassle-free.</li>
+<li>Advanced Line-of-Sight Design – Offers improved visibility for precise outlining, designing, and dry shaving.</li>
+<li>Quiet &amp; Smooth Operation – The M-Force system delivers consistent, powerful cutting without added noise or vibration.</li>
+<li>Longer Tool Life – The magnetic tension system reduces wear and tear on motor and drive components.</li>
+</ul>
+<p><span><strong>What’s Included?</strong><br></span></p>
+<ul>
+<li>Charger Stand</li>
+<li>Charging Adapter</li>
+<li>Attachment Combs</li>
+<li>Blade Brush</li>
+<li>Blade Guard</li>
+<li>Blade Oil</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<h3><span><strong></strong></span></h3></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Blade</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8878250098924</id>
+      <title>Default Title</title>
+      <s:price currency="USD">189.99</s:price>
+      <s:sku/>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7848773026028</id>
+    <published>2022-12-19T10:15:47-06:00</published>
+    <updated>2022-12-19T10:15:47-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-bespoke-trimmer"/>
+    <title>Andis beSPOKE Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/hevie.png?v=1680025648"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            250.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<p class="aos-init aos-animate" data-aos-easing="ease-out" data-aos="fade-up" data-aos-delay="60">Experience 100 years of precision expertise with Andis' beSPOKE Trimmer. Its premium metal-resin blend produces a sleek, bold frame that fits snug in your hand. Champagne accents add an air of sophistication. Outfitted with the Outliner Deep-Tooth GTX-Z Blade and whisper-quiet motor, your fades, lines, and designs will look sharp and defined. Plus, its wireless charging pad keeps you running strong. Perfect for those who never settle, the beSPOKE Trimmer is the barometer for greatness.<br></p>
+<p class="aos-init aos-animate">Wireless charging innovation and a sleek package to sculpt, polish, and refine your cuts. This trimmer's GTX-Z Blade allows you to finish your haircuts with style and precision.</p>
+<p class="aos-init aos-animate">*Wireless charging stand can also charge Apple &amp; Android cellphones </p>
+<p class="aos-init aos-animate"><span><strong>Features</strong></span>:</p>
+<ul>
+<li>Premium GTX-Z Blade in champagne</li>
+<li>Open view design</li>
+<li>Induction charging</li>
+<li>Metal alloy body</li>
+<li>Soft-touch grip</li>
+<li>Battery status indicator</li>
+</ul>
+<p class="aos-init aos-animate"><span><strong>Included</strong></span>:</p>
+<ul class="list-dash aos-init aos-animate">
+<li>Attachment Combs</li>
+<li>Blade Brush</li>
+<li>Blade Oil</li>
+<li>Cord Pack Adapter</li>
+<li>Wireless Induction Charger Stand</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7848773026028</id>
+      <title>Default Title</title>
+      <s:price currency="USD">250.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7045418352827</id>
+    <published>2022-01-28T16:50:03-06:00</published>
+    <updated>2022-01-28T16:50:03-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-gtx-exo-cordless-trimmer"/>
+    <title>Andis GTX-EXO Cordless Li Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/74150-gtx-exo-trimmer-orl-s-straight-1_1000x1000_png.webp?v=1698079265"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            165.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<h3><span><strong>Andis GTX-EXO Cordless Li Trimmer</strong></span></h3>
+<ul>
+<li><span>With classic performance you love from the original cordless T-Outliner® in an intuitive shape, enhancing visibility for precision detailing</span></li>
+<li><span>GTX-Z blade is pre-set with a tighter gap for fine detailing in a custom gold corrosion-resistant coating</span></li>
+<li><span>Powerful lithium-Ion battery delivers over 100 minutes of runtime on a single charge</span></li>
+<li><span>Extremely powerful, high-speed rotary motor delivers 7,200 strokes per minute with advanced Constant Speed Technology for ultimate blade performance through all hair types</span></li>
+<li>
+<span>Cord/cordless operation</span> </li>
+</ul>
+<h3><span><strong>Includes:</strong></span></h3>
+<ul>
+<li>Trimmer</li>
+<li>Charger Stand</li>
+<li>Tube of Blade Oil</li>
+<li>Four attachment combs (1/16, 1/8, 1/4, 3/8)</li>
+<li>Brush</li>
+</ul>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Blade</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7045418352827</id>
+      <title>Default Title</title>
+      <s:price currency="USD">165.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/5963398873275</id>
+    <published>2022-01-28T16:18:36-06:00</published>
+    <updated>2022-01-28T16:18:36-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-t-outliner-coordless"/>
+    <title>Andis T-Outliner Cordless</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/1_c8791ab9-2f6f-4632-af5d-aa2484090491.png?v=1698072036"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            140.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-mce-fragment="1">Enjoy the same reliable performance as the T-Outliner with the convenience of cordless freedom. The Lithium-ion battery runs for over 100 mins continuously and takes only 1 hour to charge. A powerful, high-speed rotary motor with blade speeds over 7,200 SPM ensures consistent performance. The carbon-steel T-blade allows for lining, designing and dry shaving, and can be zero gapped. It offers both corded and cordless operation, with an LED light to show battery power levels.</span></p>
+<p><em><strong>This product may come with a free accessory. </strong></em></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5963398873275</id>
+      <title>Default Title</title>
+      <s:price currency="USD">140.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6007091462331</id>
+    <published>2022-01-28T16:18:28-06:00</published>
+    <updated>2022-01-28T16:18:28-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-t-outliner-corded"/>
+    <title>Andis T Outliner Corded</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image.png?v=1653435082"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            66.05
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul data-mce-fragment="1">
+<li data-mce-fragment="1">Magnetic motor trimmer the professional standard for all -around outlining, dry shaving and fading</li>
+<li data-mce-fragment="1">Close-cutting, carbon-steel T-blade for detailing</li>
+<li data-mce-fragment="1">Powerful, high-speed motor runs cool and quiet</li>
+<li data-mce-fragment="1">Contoured housing fits comfortably in your hand</li>
+<li data-mce-fragment="1">7200 spm</li>
+<li data-mce-fragment="1">120V - 60Hz</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6007091462331</id>
+      <title>Default Title</title>
+      <s:price currency="USD">66.05</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6091727634619</id>
+    <published>2022-01-28T16:18:11-06:00</published>
+    <updated>2022-01-28T16:18:11-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/slime-pro-gtx"/>
+    <title>Andis Slimline Pro GTX</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/8_53510977-f44c-4f35-bb2f-84619cedeb22.png?v=1698083279"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            80.79
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<div class="card__header">
+<h2 class="card__title heading h3">Andis Slimline Pro GTX LI Cordless Trimmer w/ Wide Blade (32690)</h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<p><strong><span>Features</span>: </strong></p>
+<p><span>• Equipped with wider GTX stainless-steel blade feeds hair faster, stays sharper longer and can be zero gapped</span><br><span>• Powerful Lithium-Ion battery delivers up to 2 hours of run time on a single charge without any reduction in performance.</span><br><span>• Experience freedom of movement without the cord, and the reliability of corded power for zero downtime.</span><br><span>• Powerful and quiet professional grade rotary motor.</span><br><span>• Slim, contoured housing is lightweight for comfortable, all-day use.</span></p>
+<p><span><strong>Best For:</strong> </span></p>
+<p><span>Cordless trimming of necklines and hairlines including touchups, designing, outlining &amp; light fading</span></p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6091727634619</id>
+      <title>Default Title</title>
+      <s:price currency="USD">80.79</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/5963400478907</id>
+    <published>2022-01-28T16:18:07-06:00</published>
+    <updated>2022-01-28T16:18:07-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-slimline-pro"/>
+    <title>Andis Slimline Pro Li Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/AN1073_1000x1000_jpg.webp?v=1698081980"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            77.44
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<h2 class="card__title heading h3">Andis Slimline Pro Li T-Blade Trimmer - Chrome (32810)</h2>
+<p class="aos-init aos-animate" data-aos-easing="ease-out" data-aos="fade-up" data-aos-delay="30" data-mce-fragment="1">Details are the difference between good—and exceptional—art. Show the world what you’re made of with the Slimline Pro Li Trimmer in Chrome—freedom to carve your creative vision.</p>
+<p class="aos-init aos-animate" data-aos-easing="ease-out" data-aos="fade-up" data-aos-delay="30" data-mce-fragment="1"><span data-mce-fragment="1">When you focus on the small things, the big picture will take care of itself. Up your freestyle game with the Slimline® Pro Li Trimmer. A slim, lightweight profile and extra-sharp carbon-steel T-blades mean this finely-tuned instrument was built for ultra-close detailing. The sleek size is also ideal for styling on kids. The rechargeable lithium-ion battery packs an impressive two hours of run-time, or use with the cord so nothing interrupts your flow. Create the freshest designs with four easy-in attachment combs (1/16", 1/8", 1/4", 3/8"). A premium charging stand keeps this precision tool within reach. The Slimline Pro Li Trimmer, focus on the finer side of art.</span></p>
+<p class="aos-init aos-animate" data-aos-easing="ease-out" data-aos="fade-up" data-aos-delay="30" data-mce-fragment="1"> </p>
+<div class="card__header">
+<h2 class="card__title heading h3">Andis Slimline Pro Li T-Blade Trimmer - Black (33785)</h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<p><span data-mce-fragment="1">Details are the difference between good—and exceptional—art. Show the world what you’re made of with the Slimline Pro Li Trimmer in Black—freedom to carve your creative vision.</span></p>
+<p><span data-mce-fragment="1">When you focus on the small things, the big picture will take care of itself. Up your freestyle game with the Slimline® Pro Li Trimmer. A slim, lightweight profile and extra-sharp carbon-steel T-blades mean this finely-tuned instrument was built for ultra-close detailing. The sleek size is also ideal for styling on kids. The rechargeable lithium-ion battery packs an impressive two hours of run-time, or use with the cord so nothing interrupts your flow. Create the freshest designs with four easy-in attachment combs (1/16", 1/8", 1/4", 3/8"). A premium charging stand keeps this precision tool within reach. The Slimline Pro Li Trimmer, focus on the finer side of art.</span></p>
+<p><span data-mce-fragment="1"><strong>Both Boxes Include</strong>:</span></p>
+<ul class="list-dash aos-init aos-animate" data-aos-delay="90" data-aos="fade-up" data-aos-easing="ease-out">
+<li>Blade Brush</li>
+<li>Blade Oil</li>
+<li>Charger Stand</li>
+<li>Attachment Combs</li>
+</ul>
+</div>
+</div>
+<ul></ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5963400478907</id>
+      <title>Black</title>
+      <s:price currency="USD">77.44</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5963400478907</id>
+      <title>Chrome</title>
+      <s:price currency="USD">77.44</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+</feed>

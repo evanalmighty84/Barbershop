@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/babyliss-shaver.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2025-09-23T10:54:08-05:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/9022756815084</id>
+    <published>2025-09-23T10:54:08-05:00</published>
+    <updated>2025-09-23T10:54:08-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro%C2%AE-lo-profx-compact-series-single-foil-shaver"/>
+    <title>BaBylissPRO® LO-PROFX Compact Series Single-Foil Shaver</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/8E053ED0-D22C-4104-B5F6-66E9EB3BE5AF.jpg?v=1758642861"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            169.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="card__header">
+<h2 class="card__title heading h3">Description</h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<div class="mb-2 border-bottom" id="faq-heading1-01">
+<div id="faq-collapse1-01" class="collapse show" aria-labelledby="faq-heading1-01">
+<div class="card-body">
+<div id="collapsible-description-null" class="value content">Limited Edition Matte Black UV-Disinfecting Double Foil Shaver First to market</div>
+<div class="value content"></div>
+</div>
+</div>
+</div>
+<div class="mb-2 border-bottom" id="faq-heading2-01">
+<div id="faq-collapse2-01" class="collapse show" aria-labelledby="faq-heading2-01">
+<div class="card-body">
+<div class="b-pdp__features">
+<h5 class="b-pdp__features-title h-text--h3">FEATURES &amp; BENEFITS</h5>
+</div>
+<ul id="collapsible-details-null" class="b-features">
+<li class="b-features__item">UV-Disinfecting Lid (Patent Pending) Kills 99.9% of Bacteria</li>
+<li class="b-features__item">UV Light Indicator</li>
+<li class="b-features__item">Auto Shutoff</li>
+<li class="b-features__item">Offset Double-Foil System</li>
+<li class="b-features__item">Hypoallergenic Blue Titanium Foil</li>
+<li class="b-features__item">Dual Counter-Cutting Blades</li>
+<li class="b-features__item">10,000 RPM High-Speed Motor</li>
+<li class="b-features__item">High-Capacity Lithium-Ion Battery with Over 5.5-Hour Runtime</li>
+<li class="b-features__item">Standard and USB-C Charging Ports</li>
+<li class="b-features__item">Storage Pouch Included</li>
+<li class="b-features__item">Limited 2 Year Warranty</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9022756815084</id>
+      <title>Default Title</title>
+      <s:price currency="USD">169.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/9022748557548</id>
+    <published>2025-09-23T10:52:54-05:00</published>
+    <updated>2025-09-23T10:52:54-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro%C2%AE-uvfoil-matte-black-uv-double-foil-shaver"/>
+    <title>BABYLISSPRO® UVFOIL MATTE BLACK UV DOUBLE-FOIL SHAVER</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-2558.webp?v=1758642706"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            169.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="card__header">
+<h2 class="card__title heading h3">Description</h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<div class="mb-2 border-bottom" id="faq-heading1-01">
+<div id="faq-collapse1-01" class="collapse show" aria-labelledby="faq-heading1-01">
+<div class="card-body">
+<div id="collapsible-description-null" class="value content">Limited Edition Matte Black UV-Disinfecting Double Foil Shaver First to market</div>
+<div class="value content"></div>
+</div>
+</div>
+</div>
+<div class="mb-2 border-bottom" id="faq-heading2-01">
+<div id="faq-collapse2-01" class="collapse show" aria-labelledby="faq-heading2-01">
+<div class="card-body">
+<div class="b-pdp__features">
+<h5 class="b-pdp__features-title h-text--h3">FEATURES &amp; BENEFITS</h5>
+</div>
+<ul id="collapsible-details-null" class="b-features">
+<li class="b-features__item">UV-Disinfecting Lid (Patent Pending) Kills 99.9% of Bacteria</li>
+<li class="b-features__item">UV Light Indicator</li>
+<li class="b-features__item">Auto Shutoff</li>
+<li class="b-features__item">Offset Double-Foil System</li>
+<li class="b-features__item">Hypoallergenic Blue Titanium Foil</li>
+<li class="b-features__item">Dual Counter-Cutting Blades</li>
+<li class="b-features__item">10,000 RPM High-Speed Motor</li>
+<li class="b-features__item">High-Capacity Lithium-Ion Battery with Over 5.5-Hour Runtime</li>
+<li class="b-features__item">Standard and USB-C Charging Ports</li>
+<li class="b-features__item">Storage Pouch Included</li>
+<li class="b-features__item">Limited 2 Year Warranty</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9022748557548</id>
+      <title>Default Title</title>
+      <s:price currency="USD">169.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8820941947116</id>
+    <published>2025-03-06T09:22:23-06:00</published>
+    <updated>2025-03-06T09:22:23-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-lithium-fx-shaver"/>
+    <title>BaBylissPRO® LithiumFX+ Limited Edition Double Foil Shaver FXFS2GY</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-9796.webp?v=1741274512"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            99.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="b-pdp__features">
+<h5 class="b-pdp__features-title h-text--h3">Features &amp; Benefits</h5>
+<ul id="collapsible-details-null" class="b-features">
+<li class="b-features__item">Hypoallergenic Black Titanium Foils</li>
+<li class="b-features__item">Offset Foil System with Dual Counter-Cutting Blades</li>
+<li class="b-features__item">Ergonomic Housing Features Auto-Shutoff When Cap Is Placed on</li>
+<li class="b-features__item">10,000-RPM High-Speed Motor</li>
+<li class="b-features__item">Lithium-Ion Battery — 3 Hours of Cordless Runtime</li>
+<li class="b-features__item">FXCORD Compatible</li>
+<li class="b-features__item">Storage Pouch Included</li>
+</ul>
+</div>
+<ul id="collapsible-details-1" class="b-features">
+<li class="b-features__item"><meta charset="UTF-8"></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Shaver</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8820941947116</id>
+      <title>Grey</title>
+      <s:price currency="USD">99.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/6081683062971</id>
+    <published>2024-09-19T15:19:34-05:00</published>
+    <updated>2024-09-19T15:19:34-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-pro-chrome-shaver-01"/>
+    <title>BaByliss Chrome Shaver 01</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_145f6e28-673e-4196-a698-1a2076e0ddce.jpg?v=1635020718"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            59.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1"><span data-mce-fragment="1"> Hypoallergenic gold single-foil system</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">• All-metal housing</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">• Powerful rotary motor</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">• Cordless/Up to 5 hours of runtime (AA batteries included)</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">• Auto cover/shutoff</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">• Includes storage pouch</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Shaver</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6081683062971</id>
+      <title>Default Title</title>
+      <s:price currency="USD">59.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8075370594540</id>
+    <published>2023-11-08T12:10:47-06:00</published>
+    <updated>2023-11-08T12:10:47-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-fxone-shaver"/>
+    <title>BaByliss FXONE Shaver</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/2_bec883b0-d272-4182-ad74-bd8d960d774b.png?v=1706212058"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            174.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2 data-mce-fragment="1"><strong data-mce-fragment="1"><span data-mce-fragment="1">BaByliss PRO FXONE GOLDFX Shaver FX79FSG</span></strong></h2>
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">Features &amp; Benefits</strong></span></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1"><span data-mce-fragment="1">NEW N1 Brushless Motor</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Dual Bearing for More Efficiency</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">10,000 RPM / 20,000 SPM</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">NEW Interchangeable Lithium Battery Pack (FXBB24)</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Up to 3 Hours of Runtime</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Button for Quick Battery Release</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">4 - Stage LED Ring Battery Indicator</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">NEW Pivoting Foil Head with Locking Feature</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Offset Double Foil System</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Hypoallergenic Gold Titanium Foils</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Dual Counter-Cutting Blades</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">NEW Ergonomic All-Metal Housing with Magnetic Foil Cap</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Knurled Metal Barbell Grip</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Tapered End Cap with Hidden Hanging Hook</span></li>
+</ul>
+<div class="card__header">
+<h2 class="card__title heading h3">BaBylissPRO FXONE BLACKFX All-Metal Interchangeable-Battery Foil Shaver (FX79FSMB)</h2>
+</div>
+<div class="card__section">
+<div class="rte text--pull">
+<p data-mce-fragment="1"><strong data-mce-fragment="1"><span data-mce-fragment="1">Features:</span></strong><br></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1"><strong data-mce-fragment="1">New N1 Brushless Motor</strong></li>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Dual bearings for more efficiency</li>
+<li data-mce-fragment="1">10,000 RPM/ 20,000 SPM</li>
+<li data-mce-fragment="1">Long-life</li>
+</ul>
+<li data-mce-fragment="1"><strong data-mce-fragment="1">New Interchangeable Lithium Battery Pack</strong></li>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Up to 3 hours of runtime</li>
+<li data-mce-fragment="1">Button for Quick Battery Release</li>
+<li data-mce-fragment="1">4-Stage LED Ring Battery Indicator</li>
+</ul>
+<li data-mce-fragment="1"><strong data-mce-fragment="1">New Pivoting Foil Head with locking feature</strong></li>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Offset-Double foil system</li>
+<li data-mce-fragment="1">Hypoallergenic gold titanium foils</li>
+<li data-mce-fragment="1">Dual counter-cutting blades</li>
+</ul>
+<li data-mce-fragment="1"><strong data-mce-fragment="1">New Ergonomic All-Metal Housing with Magnetic Foil Cap</strong></li>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Knurled metal barbell grip</li>
+<li data-mce-fragment="1">Tapered End Cap with Hidden Hanging Hook</li>
+</ul>
+<li data-mce-fragment="1"><strong data-mce-fragment="1">2 Year Warranty</strong></li>
+</ul>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8075370594540</id>
+      <title>Black</title>
+      <s:price currency="USD">174.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8075370594540</id>
+      <title>Gold</title>
+      <s:price currency="USD">174.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8075370594540</id>
+      <title>Blue</title>
+      <s:price currency="USD">174.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7967868911852</id>
+    <published>2023-08-25T15:45:51-05:00</published>
+    <updated>2023-08-25T15:45:51-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylissiridescentuvsingle-foilshaver"/>
+    <title>Babyliss Limited Edition Iridescent UV Single-Foil Shaver</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-3286.webp?v=1692996354"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            149.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span><strong>BaBylissPRO Single Foil Shaver - Limited Edition Iridescent<br><br>Features &amp; Benefits:</strong></span></p>
+<ul class="b-features" id="collapsible-details-null">
+<li class="b-features__item">New UV-Disinfecting Lid (Patent Pending)</li>
+<li class="b-features__item">Kills 99.9% of Bacteria*</li>
+<li class="b-features__item">UV Light Indicator</li>
+<li class="b-features__item">Auto Shutoff</li>
+<li class="b-features__item">Hypoallergenic Black Titanium Foil</li>
+<li class="b-features__item">New 10,000 RPM High-Speed Motor</li>
+<li class="b-features__item">New High-Capacity Lithium-Ion Battery with Over</li>
+<li class="b-features__item">5.5-Hour Runtime</li>
+<li class="b-features__item">New Sleek Metal Housing with Ergonomic Grip</li>
+<li class="b-features__item">New Standard Jack and USB-C Charging Port</li>
+<li class="b-features__item">Storage Pouch Included</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7967868911852</id>
+      <title>Default Title</title>
+      <s:price currency="USD">149.95</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7902756667628</id>
+    <published>2023-03-30T11:26:35-05:00</published>
+    <updated>2023-03-30T11:26:35-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-pro-uv-double-foil-shaver"/>
+    <title>BaByliss UV-Foil Double Foil Shaver</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/8_26096aea-6d44-499e-b3c0-3b3d0e4cd054.png?v=1690081803"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            169.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<h5><u><strong>NEW UV-DISINFECTING METAL FOIL SHAVERS:</strong></u></h5>
+<ul>
+<li> <em>First to Market &amp; Patent Pending.</em>
+</li>
+<li>
+<span>UV light shaver </span><span>cycle kills 99% of bacteria* on the foils once the cap is placed on the unit</span>.</li>
+</ul>
+<p><span>*Based on third-party test report for efficacy on E. Coli, when used in accordance with directions for use enclosed with each UVFOIL tool</span></p>
+<h4>
+<span>BABYLISSPRO UV-FOIL DOUBLE FOIL SHAVER </span><span>FEATURES &amp; BENEFITS:</span>
+</h4>
+<ul id="collapsible-details-null" class="b-features">
+<li class="b-features__item">New UV-Disinfecting Lid (Patent Pending)</li>
+<li class="b-features__item">Kills 99.9% of Bacteria</li>
+<li class="b-features__item">UV Light Indicator</li>
+<li class="b-features__item">Auto Shutoff</li>
+<li class="b-features__item">Offset Double-Foil System</li>
+<li class="b-features__item">Hypoallergenic Black Titanium Foils</li>
+<li class="b-features__item">Dual Counter-Cutting Blades</li>
+<li class="b-features__item">NEW 10,000 RPM High-Speed Motor</li>
+<li class="b-features__item">NEW High-Capacity Lithium-Ion Battery with Over 5.5 Hour Runtime</li>
+<li class="b-features__item">NEW Sleek Metal Housing with Ergonomic Grip</li>
+<li class="b-features__item">NEW Standard and USB-C Charging Ports</li>
+<li class="b-features__item">Includes Storage Pouch</li>
+<li class="b-features__item">Limited 2-year warranty</li>
+</ul>
+<h3 class="product-title">BabylissPRO UVFOIL Rose Gold UV Double Foil Shaver FXLFS2RG</h3>
+<h3 class="customProductName">BaBylissPRO UVFOIL Double Foil Shaver <span class="product-id">FXLFS2</span>
+</h3>
+<h3 class="page-title">
+<span data-ui-id="page-title-wrapper" class="base">BABYLISSPRO UVFOIL </span>Gold UV Double Foil Shaver <span data-ui-id="page-title-wrapper" class="base">FXLFS2G</span>
+</h3></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7902756667628</id>
+      <title>Gunmetal</title>
+      <s:price currency="USD">169.95</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7902756667628</id>
+      <title>Rose Gold</title>
+      <s:price currency="USD">169.95</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7902756667628</id>
+      <title>Gold</title>
+      <s:price currency="USD">169.95</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7902756667628</id>
+      <title>Matte Black</title>
+      <s:price currency="USD">169.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7902746640620</id>
+    <published>2023-03-30T11:07:08-05:00</published>
+    <updated>2023-03-30T11:07:08-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-single-foil-uv-shaver"/>
+    <title>BaByliss Single Foil UV Shaver</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/9_1b347a90-e2c9-41d5-b570-2deade5f1820.png?v=1690081765"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            139.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<p class="p1"><span><u><strong>New UV-Disinfecting Metal Foil Shavers:</strong></u></span></p>
+<ul>
+<li><span> <em>First to Market &amp; Patent Pending.</em></span></li>
+<li><span>UV cycle kills 99% of bacteria* on the foils once the cap is placed on the unit.</span></li>
+</ul>
+<p><span>*Based on third-party test report for efficacy on E. Coli, when used in accordance with directions for use enclosed with each UVFOIL tool<br><br><strong>BaBylissPRO Single Foil UV Shaver</strong><br></span></p>
+<div class="b-pdp__features">
+<h5 class="b-pdp__features-title h-text--h3"><strong><span>FEATURES &amp; BENEFITS:</span></strong></h5>
+</div>
+<ul id="collapsible-details-null" class="b-features">
+<li class="b-features__item">New UV-Disinfecting Lid (Patent Pending)</li>
+<li class="b-features__item">Kills 99.9% of Bacteria</li>
+<li class="b-features__item">UV Light Indicator</li>
+<li class="b-features__item">Auto Shutoff</li>
+<li class="b-features__item">Hypoallergenic Black Titanium Foil</li>
+<li class="b-features__item">New 10,000 RPM High-Speed Motor</li>
+<li class="b-features__item">New High-Capacity Lithium-On Battery with Over 5.5 Hour Runtime</li>
+<li class="b-features__item">New Sleek Metal Housing with Ergonomic Grip</li>
+<li class="b-features__item">New Standard and USB-C Charging Ports</li>
+<li class="b-features__item">Includes Storage Pouch</li>
+<li class="b-features__item">Limited 2-year Warranty</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7902746640620</id>
+      <title>Default Title</title>
+      <s:price currency="USD">139.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7072165986491</id>
+    <published>2021-08-26T11:39:42-05:00</published>
+    <updated>2021-08-26T11:39:42-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-pro-fx-3-shaver"/>
+    <title>BaByliss FX3 Shaver (FXX3SB)</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_8c262210-2ad2-427b-ba96-46ba46552e3d.webp?v=1688059942"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            90.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<div class="b-pdp__dscr">
+<div id="collapsible-description-1" class="value content">The FX3 Collection, which includes the BaByliss Pro FX3 Shaver, is the 3rd generation of Ferrari-powered products from BaBylissPRO®. Every item features advanced high-torque brushless engines, ultra-sleek ergonomic European housings, and a unique embedded carbon texture grip surface.</div>
+</div>
+<div class="b-pdp__features">
+<h5 class="b-pdp__features-title h-text--h3">Features &amp; Benefits</h5>
+</div>
+<ul id="collapsible-details-1" class="b-features">
+<li class="b-features__item">Auto shutoff cover</li>
+<li class="b-features__item">Hypoallergenic gold-color titanium foils</li>
+<li class="b-features__item">Lithium Ion battery</li>
+<li class="b-features__item">High-speed rotary engine-10,000 RPM</li>
+<li class="b-features__item">Cord/cordless</li>
+<li class="b-features__item">Offset double-foil system</li>
+<li class="b-features__item">3-hour runtime</li>
+<li class="b-features__item">Ergonomic design</li>
+<li class="b-features__item">4 stage LED battery indicator</li>
+<li class="b-features__item">Hanging hook and strap included</li>
+<li class="b-features__item">Limited 2-year warranty</li>
+</ul>
+<div class="b-lithium-battery"></div>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Shaver</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7072165986491</id>
+      <title>Black</title>
+      <s:price currency="USD">90.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7072165986491</id>
+      <title>Grey</title>
+      <s:price currency="USD">90.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/5964377096379</id>
+    <published>2020-10-19T14:05:23-05:00</published>
+    <updated>2020-10-19T14:05:23-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-pro-foil-fx-02"/>
+    <title>BaByliss Foil Shaver FX 02 (FXFS2G)</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/47dfa0c3-df2f-44c5-976f-a0f4c0420d74.png?v=1747671931"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            129.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><span data-mce-fragment="1">The BaBylissPRO FOILFX02 Cordless Metal Double Foil Shaver is full-size metal foil shaver equipped with a powerful rotary motor. A great tool for an extra-close shave on the neck, face, &amp; all around the hairline.</span></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Shaver</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5964377096379</id>
+      <title>Gold</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku>673d4814d6878</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5964377096379</id>
+      <title>Rose Gold</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku>673d4815a96db</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5964377096379</id>
+      <title>Silver/ Chrome</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku>673d4816895ed</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5964377096379</id>
+      <title>Black</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku>673d4814238a2</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5964377096379</id>
+      <title>Purple</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku>673d4814d6878</s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5964377096379</id>
+      <title>Blue</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

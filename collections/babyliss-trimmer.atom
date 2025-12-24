@@ -1,0 +1,1242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/babyliss-trimmer.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2025-05-25T12:18:24-05:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/8912712335596</id>
+    <published>2025-05-25T12:18:24-05:00</published>
+    <updated>2025-05-25T12:18:24-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro%C2%AE-tomb45%C2%AE-trimmer-with-wireless-charging"/>
+    <title>BaBylissPRO® Tomb45® Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-0909.webp?v=1748193334"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            199.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h3><strong>Babyliss FX Tomb45 Trimmer</strong></h3>
+<h4><strong>Key Features:</strong></h4>
+<ul>
+<li>
+<strong>NEW Deep-Tooth Metal Injection Molded (MIM) T-Blade</strong>: Coated in sleek <strong>black titanium</strong> for unmatched durability and precision.</li>
+<li>
+<strong>NEW Reversed Blade Orientation</strong>: Specifically engineered for <strong>flawless lineups and intricate detailing</strong>.</li>
+<li>
+<strong>DS1 Dual-Speed Motor</strong>: Adjustable for maximum efficiency:
+<ul>
+<li>
+<strong>High Speed</strong>: 7,500 RPM</li>
+<li>
+<strong>Low Speed</strong>: 6,800 RPM</li>
+</ul>
+</li>
+<li>
+<strong>High-Capacity Lithium-Ion Battery</strong>: Offers up to <strong>3 hours of runtime</strong>, keeping you powered through busy schedules.</li>
+<li>
+<strong>NEW Battery-Level LED Indicator Screen</strong>: Easily monitor battery life at a glance<br><br>
+</li>
+</ul>
+<h4><strong>Additional Benefits:</strong></h4>
+<ul>
+<li>
+<strong>USB-C and FXCORD Compatible</strong>: Flexible options for corded or cordless use.</li>
+<li>
+<strong>Ergonomic and Lightweight Design</strong>: Built for <strong>precision and comfort</strong>, even during intricate detailing work.</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Clippers</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8912712335596</id>
+      <title>Default Title</title>
+      <s:price currency="USD">199.95</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7902817190124</id>
+    <published>2025-05-15T08:07:05-05:00</published>
+    <updated>2025-05-15T08:07:05-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-lo-pro-fx-trimmer"/>
+    <title>BaByliss Influencer Lo-PRO FX Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_4fefee6e-c722-4b8e-a02a-01ae33404c50.webp?v=1680198964"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            139.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span><strong>Features &amp; Benefits;</strong></span></p>
+<ul class="b-features" id="collapsible-details-null">
+<li class="b-features__item">Ultra-Low Profile Metal Shield Cover</li>
+<li class="b-features__item">High-Performance / High-Torque Brushless Motor</li>
+<li class="b-features__item">6,800 RPM</li>
+<li class="b-features__item">13,600 SPM</li>
+<li class="b-features__item">Lithium Ion Battery - Cord/Cordless</li>
+<li class="b-features__item">Up to 2.5 Hour Run Time</li>
+<li class="b-features__item">Zero-Gap Adjustable Black DLC Deep Tooth 2.0MM T-Blade (Replacement #FX707BD2)</li>
+<li class="b-features__item">Ergonomic Grip Housing</li>
+<li class="b-features__item">Dual Voltage</li>
+<li class="b-features__item">Limited 2-year warranty</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7902817190124</id>
+      <title>Blue</title>
+      <s:price currency="USD">139.00</s:price>
+      <s:sku>673ce5d81cf2a</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7902817190124</id>
+      <title>Yellow</title>
+      <s:price currency="USD">139.00</s:price>
+      <s:sku>673ce5d97b2d6</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7902817190124</id>
+      <title>Red</title>
+      <s:price currency="USD">139.00</s:price>
+      <s:sku>673ce5d8d27f7</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8820948762860</id>
+    <published>2025-03-06T09:25:18-06:00</published>
+    <updated>2025-03-06T09:25:18-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro-limited-edition-grey-lithiumfx-trimmer"/>
+    <title>BaBylissPRO® LithiumFX+ Limited Edition Grey Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/FX773NGY_s1.jpg?v=1742478857"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            139.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Features &amp; Benefits</strong></p>
+<ul id="collapsible-details-null" class="b-features">
+<li class="b-features__item">Black Graphite Deep-Tooth T-Blade (FX707B2)</li>
+<li class="b-features__item">Long-Life DC Motor – 6,800 RPM</li>
+<li class="b-features__item">Ergonomic-Grip Housing</li>
+<li class="b-features__item">Lithium-Ion Battery – Over 4 Hours of Cordless Runtime</li>
+<li class="b-features__item">LED Low-Battery Indicator</li>
+<li class="b-features__item">FXCORD Compatible</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8820948762860</id>
+      <title>Default Title</title>
+      <s:price currency="USD">139.99</s:price>
+      <s:sku>5</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8820944470252</id>
+    <published>2025-03-06T09:23:29-06:00</published>
+    <updated>2025-03-06T09:23:29-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro-limited-edition-grey-lithiumfx-clipper"/>
+    <title>BaBylissPRO® LithiumFX+ Limited Edition Grey Clipper</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-9797.webp?v=1741274655"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            139.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Features &amp; Benefits</strong></p>
+<ul id="collapsible-details-null" class="b-features">
+<li class="b-features__item">Black Graphite Tri-Blade (FX603B)</li>
+<li class="b-features__item">5-Position Taper Control − Extends up to 4.2mm</li>
+<li class="b-features__item">Long-Life Ball Bearing DC Motor – 6,800 RPM</li>
+<li class="b-features__item">Ergonomic-Grip Housing</li>
+<li class="b-features__item">Lithium-Ion Battery − 2 Hours of Cordless Runtime</li>
+<li class="b-features__item">LED Low-Battery Indicator</li>
+<li class="b-features__item">FXCORD Compatible</li>
+<li class="b-features__item">6 Comb Attachments</li>
+</ul>
+<ul class="b-features" id="collapsible-details-null">
+<li class="b-features__item"><meta charset="UTF-8"></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8820944470252</id>
+      <title>Default Title</title>
+      <s:price currency="USD">139.99</s:price>
+      <s:sku>5</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8786811125996</id>
+    <published>2025-01-31T19:20:37-06:00</published>
+    <updated>2025-01-31T19:20:37-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro%C2%AE-fxone-lo-profx-limited-edition-matte-blue-trimmer"/>
+    <title>BABYLISSPRO® FXONE LO-PROFX LIMITED EDITION MATTE BLUE TRIMMER FX729BL</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-9110.webp?v=1738372854"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            189.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>One Battery. Unlimited Tools. The new FXONE system is a one-battery system compatible with all FXONE tools. Includes Tool, Battery &amp; Charging Base.</span></p>
+<p> </p>
+<meta charset="UTF-8"><meta charset="UTF-8">
+<p><strong>What's in the Package:</strong></p>
+<ul>
+<li>BABYLISSPRO® FXONE LO-PROFX Trimmer</li>
+<li>Universal FXONE Battery</li>
+<li>Convenient Charging Base</li>
+</ul>
+<p><strong>Remarkable Features &amp; Benefits:</strong></p>
+<ul>
+<li>
+<strong>NEW Blue Titanium T-Blade (FX707BL):</strong>Delivers precise cuts with a high-strength, hypoallergenic titanium blade.</li>
+<li>
+<strong>Cooler Blade Operation:</strong> Designed for comfort with reduced heat generation.</li>
+<li>
+<strong>Zero-Gap Adjustable Feature:</strong> Tailor your cuts for ultra-precision.</li>
+<li>
+<strong>NEW N1 Brushless Motor:</strong> Ensures longevity and efficiency.</li>
+<li>
+<strong>Dual Bearings:</strong> Smooth operation with enhanced efficiency.</li>
+<li>
+<strong>High-Speed Performance:</strong> Boasting 7,200 RPM / 14,400 SPM for professional results.</li>
+<li>
+<strong>Interchangeable Lithium Battery Pack (FXBB24):</strong> Continuous power with the convenience of interchangeable batteries.</li>
+<li>
+<strong>Quick Battery Release Button:</strong> Facilitates swift battery changes.</li>
+<li>
+<strong>Ultra-Low-Profile Metal Shield:</strong> Adds durability and protection.</li>
+<li>
+<strong>Ergonomic Grip:</strong> Comfort and control to reduce hand fatigue.</li>
+<li>
+<strong>2-Year Limited Warranty:</strong> Your investment is protected.</li>
+</ul>
+<p><strong>Ideal For:</strong></p>
+<ul>
+<li>Professional barbers and hairstylists demanding top-tier precision and versatility.</li>
+<li>Grooming enthusiasts looking for professional-level styling at home.</li>
+</ul>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8786811125996</id>
+      <title>Default Title</title>
+      <s:price currency="USD">189.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7639569105132</id>
+    <published>2025-01-23T16:44:12-06:00</published>
+    <updated>2025-01-23T16:44:12-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-pro-snap-fx-trimmer-pre-order"/>
+    <title>BaByliss SnapFX Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_24d66d79-371c-4f97-b636-df0e773a84ed.png?v=1652976895"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            139.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">
+<div class="b-pdp__dscr" data-mce-fragment="1">
+<div id="collapsible-description-1" class="value content" data-mce-fragment="1">
+<p data-mce-fragment="1">Introducing the new <span data-mce-fragment="1">BaBylissPRO SNAPFX</span>. For the first time ever, the power of UNLIMITED cordless runtime is in your hands with our patent-pending, industry-first dual battery system. Effortlessly snap in/snap out the high-capacity battery cartridges while you work. Charge one cartridge while using the other, enabling you to cut for as long as you want, client after client. The new BaBylissPRO® SNAPFX: The revolutionary power system that keeps going as long as you do.</p>
+</div>
+</div>
+<div class="b-pdp__features" data-mce-fragment="1">
+<h5 class="b-pdp__features-title h-text--h3" data-mce-fragment="1">Features &amp; Benefits</h5>
+</div>
+<ul id="collapsible-details-1" class="b-features" data-mce-fragment="1">
+<li class="b-features__item" data-mce-fragment="1">NEW LED Ring Light Battery Indicator</li>
+<li class="b-features__item" data-mce-fragment="1">Snap In / Snap Out Dual Lithium Battery System (Patent Pending)</li>
+<li class="b-features__item" data-mce-fragment="1">All-Metal Housing with Knurled Barbell Grip</li>
+<li class="b-features__item" data-mce-fragment="1">Dual Battery Charging Stand (Patent Pending)</li>
+<li class="b-features__item" data-mce-fragment="1">Black DLC Deep-Tooth 350 Degree Exposes T-Blade / Zero Gap Adjustable (Replacement Blade: FX707BD2)</li>
+<li class="b-features__item" data-mce-fragment="1">Snap On / Snap Off, Self-Aligning Magnetic Hair Pocket Cover (Patent Pendng)</li>
+<li class="b-features__item" data-mce-fragment="1">NEW High-Torque 7200 RPM Brushless Motor</li>
+<li class="b-features__item" data-mce-fragment="1">Limited 2-year Manufacturer warranty </li>
+</ul>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7639569105132</id>
+      <title>Gold</title>
+      <s:price currency="USD">139.99</s:price>
+      <s:sku/>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8690166530284</id>
+    <published>2024-12-09T11:11:16-06:00</published>
+    <updated>2024-12-09T11:11:16-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-lo-pro-fx-one-black-trimmer"/>
+    <title>Babyliss Lo Pro FX One Black Trimmer (FX729MBLT)</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-5478.webp?v=1729001093"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            129.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<p>This product does <span>not</span> include a battery, which is needed in order to function. The  trimmer is used with the universal FXONE battery (FXBB24)  </p>
+<p><span><strong>Features &amp; Benefits:</strong></span></p>
+<ul>
+<li>
+<strong>Compatible with FXONE Lithium Battery (FXBB24) — SOLD SEPARATELY</strong>
+<ul>
+<li>
+<span>Up to 3 Hours of Runtime</span><strong></strong>
+</li>
+</ul>
+</li>
+<li>
+<strong>Black Graphite Deep-Tooth T-Blade (FX707B2)</strong>
+<ul>
+<li><span>Zero-Gap Adjustable</span></li>
+<li><span>High Durability</span></li>
+<li><span>Lower Blade Temperature</span></li>
+</ul>
+</li>
+<li>
+<strong>N1 Brushless Motor</strong>
+<ul>
+<li>Dual Ball Bearings for More Efficiency</li>
+<li>6,800 RPM / 13,600 SPM</li>
+<li>Long Life</li>
+</ul>
+</li>
+<li>
+<strong>Ultra-Low-Profile Metal Shield Cover</strong>
+<ul>
+<li>Ergonomic Grip</li>
+</ul>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8690166530284</id>
+      <title>Default Title</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8681114501356</id>
+    <published>2024-12-09T11:11:14-06:00</published>
+    <updated>2024-12-09T11:11:14-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/untitled-oct4_08-16"/>
+    <title>Babyliss Lo Pro FX One Neon Trimmer (FX729NYLT)</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-5481.webp?v=1729001500"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            129.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<p>This product does <span>not</span> include a battery, which is needed in order to function. The  trimmer is used with the universal FXONE battery (FXBB24)  </p>
+<p><span><strong>Features &amp; Benefits:</strong></span></p>
+<ul>
+<li>
+<strong>Compatible with FXONE Lithium Battery (FXBB24) — SOLD SEPARATELY</strong>
+<ul>
+<li>
+<span>Up to 3 Hours of Runtime</span><strong></strong>
+</li>
+</ul>
+</li>
+<li>
+<strong>Black Graphite Deep-Tooth T-Blade (FX707B2)</strong>
+<ul>
+<li><span>Zero-Gap Adjustable</span></li>
+<li><span>High Durability</span></li>
+<li><span>Lower Blade Temperature</span></li>
+</ul>
+</li>
+<li>
+<strong>N1 Brushless Motor</strong>
+<ul>
+<li>Dual Ball Bearings for More Efficiency</li>
+<li>6,800 RPM / 13,600 SPM</li>
+<li>Long Life</li>
+</ul>
+</li>
+<li>
+<strong>Ultra-Low-Profile Metal Shield Cover</strong>
+<ul>
+<li>Ergonomic Grip</li>
+</ul>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8681114501356</id>
+      <title>Default Title</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8690165219564</id>
+    <published>2024-11-28T10:16:26-06:00</published>
+    <updated>2024-11-28T10:16:26-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-lo-pro-fx-one-tan-trimmer"/>
+    <title>Babyliss Lo Pro FX One Tan Trimmer FX729SDLT</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-5477.webp?v=1729001029"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            129.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<p>This product does <span>not</span> include a battery, which is needed in order to function. The  trimmer is used with the universal FXONE battery (FXBB24)  </p>
+<p><span><strong>Features &amp; Benefits:</strong></span></p>
+<ul>
+<li>
+<strong>Compatible with FXONE Lithium Battery (FXBB24) — SOLD SEPARATELY</strong>
+<ul>
+<li>
+<span>Up to 3 Hours of Runtime</span><strong></strong>
+</li>
+</ul>
+</li>
+<li>
+<strong>Black Graphite Deep-Tooth T-Blade (FX707B2)</strong>
+<ul>
+<li><span>Zero-Gap Adjustable</span></li>
+<li><span>High Durability</span></li>
+<li><span>Lower Blade Temperature</span></li>
+</ul>
+</li>
+<li>
+<strong>N1 Brushless Motor</strong>
+<ul>
+<li>Dual Ball Bearings for More Efficiency</li>
+<li>6,800 RPM / 13,600 SPM</li>
+<li>Long Life</li>
+</ul>
+</li>
+<li>
+<strong>Ultra-Low-Profile Metal Shield Cover</strong>
+<ul>
+<li>Ergonomic Grip</li>
+</ul>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8690165219564</id>
+      <title>Default Title</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8425713402092</id>
+    <published>2024-05-02T16:06:02-05:00</published>
+    <updated>2024-05-02T16:06:02-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro-rose-gold-fxone-trimmer"/>
+    <title>BabylissPro Rose Gold FXONE Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/trimmer-1.webp?v=1714684094"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            209.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h1>BabylissPro FXOne Cordless Trimmer Rose Gold #FX799RG</h1>
+<p>Introducing The FXONE Collection!  One Battery. Multiple Tools. The new FXONE system is a one-battery system compatible with all FXONE tools.</p>
+<h4>
+<strong>Features &amp; Benefits</strong>:</h4>
+<ul>
+<li>
+<strong>New Interchangeable Lithium Battery Pack (FXBB24)</strong>
+<ul>
+<li>Up to 3 hours of runtime</li>
+<li>Quick release button to remove battery</li>
+<li>4-Stage LED ring battery charge indicator</li>
+</ul>
+</li>
+<li>
+<strong>Newly Improved All-Metal Housing</strong>
+<ul>
+<li>Ergonomic finger rest</li>
+<li>Removable hair pocket door</li>
+<li>Knurled metal barbell grip</li>
+</ul>
+</li>
+<li>
+<strong>New N1 Brushless Motor</strong>
+<ul>
+<li>Dual ball bearings for more efficiency and Long Life</li>
+<li>7,200RPM/ 14,400SPM</li>
+</ul>
+</li>
+<li class="b-features__item"><strong>Black Graphite Deep-Tooth T-Blade (FX707B2)</strong></li>
+<li><strong>2 year warranty</strong></li>
+</ul>
+<p><strong>Includes:</strong></p>
+<ul>
+<li>Trimmer</li>
+<li>Battery</li>
+<li>Charging Base</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8425713402092</id>
+      <title>Default Title</title>
+      <s:price currency="USD">209.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8213132181740</id>
+    <published>2024-02-28T12:47:31-06:00</published>
+    <updated>2024-02-28T12:47:31-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro-metalfx-and-fxone-professional-cord-cordless-outlining-trimmers"/>
+    <title>BABYLISSPRO® FXONE BLUEFX TRIMMER</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-3777.webp?v=1709145994"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            174.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The </span><span>BaBylissPRO FXONE BLUEFX Trimmer</span><span> has a new N1 brushless motor which uses dual ball bearings for more efficiency</span><span>. </span><span>It features an interchangeable lithium battery pack with a quick release button and up to 3 hours of runtime.</span></p>
+<p> </p>
+<meta charset="UTF-8">
+<ul>
+<li>
+<strong>Interchangeable Lithium Battery Pack (FXBB24):</strong> Experience flexibility and readiness with the interchangeable lithium battery pack, ensuring you're always prepared.</li>
+<li>
+<strong>Extended Runtime:</strong> Enjoy up to 3 hours of consistent performance, perfect for uninterrupted grooming sessions.</li>
+<li>
+<strong>Quick Battery Release Button:</strong> Battery changes are effortless and quick, thanks to the user-friendly release button.</li>
+<li>
+<strong>4-Stage LED Battery Indicator:</strong> Keep track of your power levels with a clear and convenient display.</li>
+<li>
+<strong>Robust All-Metal Housing:</strong> Enjoy both durability and style with the newly designed all-metal housing.</li>
+<li>
+<strong>Ergonomic Design:</strong> The trimmer features an ergonomic finger rest and a knurled metal barbell grip for enhanced comfort and precision.</li>
+<li>
+<strong>Easy Maintenance:</strong> A removable hair pocket door makes cleaning a breeze.</li>
+<li>
+<strong>Innovative Storage Solution:</strong> The trimmer's tapered end cap includes a hidden hanging hook for easy storage.</li>
+<li>
+<span>High-Efficiency N1 Brushless Motor: Experience a perfect blend of reliability and power with the N1 brushless motor</span><span>.</span>
+</li>
+<li>
+<strong>Dual Bearings &amp; High Speed:</strong> Achieve exceptional efficiency and a speed of 7,200 RPM / 14,400 SPM.</li>
+<li>
+<strong>Gold Ultra-Thin DLC/Titanium T-Blade (FX707Z):</strong> The gold ultra-thin DLC/Titanium standard-tooth T-blade ensures unparalleled precision.</li>
+</ul>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8213132181740</id>
+      <title>Default Title</title>
+      <s:price currency="USD">174.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8213131002092</id>
+    <published>2024-02-28T12:41:22-06:00</published>
+    <updated>2024-02-28T12:41:22-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro%C2%AE-fxone-lo-profx-limited-edition-matte-red-trimmer"/>
+    <title>BABYLISSPRO® FXONE LO-PROFX LIMITED EDITION MATTE RED TRIMMER FX726RI</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-3775_836e42ae-700e-48a4-993b-e2e578adee98.webp?v=1709145650"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            189.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>One Battery. Unlimited Tools. The new FXONE system is a one-battery system compatible with all FXONE tools. Includes Tool, Battery &amp; Charging Base.</span></p>
+<p> </p>
+<meta charset="UTF-8"><meta charset="UTF-8">
+<p><strong>What's in the Package:</strong></p>
+<ul>
+<li>BABYLISSPRO® FXONE LO-PROFX Trimmer</li>
+<li>Universal FXONE Battery</li>
+<li>Convenient Charging Base</li>
+</ul>
+<p><strong>Remarkable Features &amp; Benefits:</strong></p>
+<ul>
+<li>
+<strong>NEW Blue Titanium T-Blade (FX707BL):</strong>Delivers precise cuts with a high-strength, hypoallergenic titanium blade.</li>
+<li>
+<strong>Cooler Blade Operation:</strong> Designed for comfort with reduced heat generation.</li>
+<li>
+<strong>Zero-Gap Adjustable Feature:</strong> Tailor your cuts for ultra-precision.</li>
+<li>
+<strong>NEW N1 Brushless Motor:</strong> Ensures longevity and efficiency.</li>
+<li>
+<strong>Dual Bearings:</strong> Smooth operation with enhanced efficiency.</li>
+<li>
+<strong>High-Speed Performance:</strong> Boasting 7,200 RPM / 14,400 SPM for professional results.</li>
+<li>
+<strong>Interchangeable Lithium Battery Pack (FXBB24):</strong> Continuous power with the convenience of interchangeable batteries.</li>
+<li>
+<strong>Quick Battery Release Button:</strong> Facilitates swift battery changes.</li>
+<li>
+<strong>Ultra-Low-Profile Metal Shield:</strong> Adds durability and protection.</li>
+<li>
+<strong>Ergonomic Grip:</strong> Comfort and control to reduce hand fatigue.</li>
+<li>
+<strong>2-Year Limited Warranty:</strong> Your investment is protected.</li>
+</ul>
+<p><strong>Ideal For:</strong></p>
+<ul>
+<li>Professional barbers and hairstylists demanding top-tier precision and versatility.</li>
+<li>Grooming enthusiasts looking for professional-level styling at home.</li>
+</ul>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8213131002092</id>
+      <title>Default Title</title>
+      <s:price currency="USD">189.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8148221591788</id>
+    <published>2024-01-25T14:39:01-06:00</published>
+    <updated>2024-01-25T14:39:01-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro-limited-edition-matte-black-lithiumfx-trimmer"/>
+    <title>BabylissPRO Limited Edition Matte Black LithiumFX Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/1_ae0660fd-88b6-4953-b9fc-fbdf1346058e.png?v=1706214815"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            139.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-mce-fragment="1"><span data-mce-fragment="1"><span data-mce-fragment="1"><span data-mce-fragment="1">The Limited Edition Matte Black LithiumFX Cordless Lithium Ergonomic Trimmer is a sleek and comfortable professional styling tool. Provide your clients with precise close cuts and shaves using the titanium T-blade. The trimmer’s DC motor is powerful with a long-life ball bearing motor. </span></span></span></span><span data-mce-fragment="1"><span data-mce-fragment="1"><span data-mce-fragment="1"><span data-mce-fragment="1">                                                            ,                     </span></span></span></span></p>
+<h5 class="b-pdp__features-title h-text--h3">Features &amp; Benefits</h5>
+<ul id="collapsible-details-null" class="b-features">
+<li class="b-features__item">NEW Blue DLC/Titanium Standard-Tooth T-Blade (FX707BL) -- Zero-Gap Adjustable</li>
+<li class="b-features__item">Ergonomic-Grip Housing</li>
+<li class="b-features__item">Long-Life DC Motor — 6,800 RPM</li>
+<li class="b-features__item">Lithium-Ion Battery — Over 4 Hours of Cordless Runtime</li>
+<li class="b-features__item">LED Low-Battery Indicator</li>
+<li class="b-features__item">Universal Charging Port — FXCORD included</li>
+<li class="b-features__item">Limited 2 Year Warranty</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8148221591788</id>
+      <title>Default Title</title>
+      <s:price currency="USD">139.99</s:price>
+      <s:sku>5</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8104911110380</id>
+    <published>2023-12-05T09:22:19-06:00</published>
+    <updated>2023-12-05T09:22:19-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro-fxone-trimmer"/>
+    <title>Babyliss FXONE Trimmer (FX799MB)</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-9765.png?v=1701789749"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            189.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<h5><span>BaBylissPRO BlackFX FXONE Trimmer #FX799MB</span></h5>
+<p><span>Introducing <em>The <strong>BaBylissPRO FXONE Trimmer </strong>Collection</em>!  One Battery. Unlimited Tools. The new <strong>FXONE </strong>system is a one-battery system compatible with all <strong>FXONE </strong>tools.</span></p>
+<ul class="b-features" id="collapsible-details-null">
+<li class="b-features__item">NEW Interchangeable Lithium Battery Pack (FXBB24)</li>
+<li class="b-features__item">Up to 3 Hours of Runtime</li>
+<li class="b-features__item">Button for Quick Battery Release</li>
+<li class="b-features__item">4 - Stage LED Ring Battery Indicator</li>
+<li class="b-features__item">NEW Improved All-Metal Housing</li>
+<li class="b-features__item">Ergonomic Finger Rest</li>
+<li class="b-features__item">Removable Hair Pocket Door</li>
+<li class="b-features__item">Knurled Metal Barbell Grip</li>
+<li class="b-features__item">NEW Tapered End Cap with Hidden Hanging Hook</li>
+<li class="b-features__item">NEW N1 Brushless Motor</li>
+<li class="b-features__item">Dual Bearings for More Efficiency</li>
+<li class="b-features__item">7,200 RPM / 14,400 SPM</li>
+<li class="b-features__item">Black Graphite Deep-Tooth T-Blade (FX707B2)</li>
+<li class="b-features__item">Limited 2 Year Warranty</li>
+</ul>
+<p><strong>Includes:</strong></p>
+<ul>
+<li><span> Tool</span></li>
+<li><span>Battery </span></li>
+<li><span>Charging Base</span></li>
+</ul>
+<p>———————</p>
+<p> </p>
+<h5><span>BaBylissPRO GoldFX FXONE Trimmer #FX799G</span></h5>
+<p><span>Introducing <em>The <strong>FXONE </strong>Collection</em>!  One Battery. Unlimited Tools. The new <strong>FXONE </strong>system is a one-battery system compatible with all <strong>FXONE </strong>tools.</span></p>
+<ul class="b-features" id="collapsible-details-null">
+<li class="b-features__item">NEW Interchangeable Lithium Battery Pack (FXBB24)</li>
+<li class="b-features__item">Up to 3 Hours of Runtime</li>
+<li class="b-features__item">Button for Quick Battery Release</li>
+<li class="b-features__item">4 - Stage LED Ring Battery Indicator</li>
+<li class="b-features__item">NEW Improved All Metal Housing</li>
+<li class="b-features__item">Ergonomic Finger Rest</li>
+<li class="b-features__item">Removable Hair Pocket Door</li>
+<li class="b-features__item">Knurled Metal Barbell Grip</li>
+<li class="b-features__item">NEW Tapered End Cap with Hidden Hanging Hook</li>
+<li class="b-features__item">NEW N1 Brushless Motor</li>
+<li class="b-features__item">Dual Bearings for More Efficiency</li>
+<li class="b-features__item">7,200 RPM / 14,400 PM</li>
+<li class="b-features__item">Gold Ultra-Thin DLC/Titanium Standard-Tooth T-Blade (FX707Z)</li>
+<li class="b-features__item">Limited 2 Year Warranty</li>
+</ul>
+<p><strong> Includes: </strong></p>
+<ul>
+<li><span>Tool</span></li>
+<li><span>Battery </span></li>
+<li><span>Charging Base</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8104911110380</id>
+      <title>Black</title>
+      <s:price currency="USD">189.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8104911110380</id>
+      <title>Gold</title>
+      <s:price currency="USD">189.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8094315675884</id>
+    <published>2023-11-22T11:27:00-06:00</published>
+    <updated>2023-11-22T11:27:00-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babylisspro-fxone-lo-profx-matte-gray-high-performance-low-profile-trimmer-w-interchangeable-lithium-battery-pack-fx729"/>
+    <title>BaByliss FXONE Lo-ProFX Trimmer (FX729)</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-8998.png?v=1700678284"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            189.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="b-pdp__features">
+<h5 class="b-pdp__features-title h-text--h3">
+<span>BaBylissPRO FXONE Lo-ProFX Trimmer</span><br><br>Features &amp; Benefits</h5>
+</div>
+<ul id="collapsible-details-null" class="b-features">
+<li class="b-features__item">NEW Blue Titanium Standard-Tooth T-Blade (FX707BL)</li>
+<li class="b-features__item">Hypoallergenic</li>
+<li class="b-features__item">High Strength</li>
+<li class="b-features__item">Lower Blade Temperature</li>
+<li class="b-features__item">Zero-Gap Adjustable</li>
+<li class="b-features__item">NEW N1 Brushless Motor</li>
+<li class="b-features__item">Dual Bearings for More Efficiency</li>
+<li class="b-features__item">7,200 RPM / 14,400 SPM</li>
+<li class="b-features__item">NEW Interchangeable Lithium Battery Pack (FXBB24)</li>
+<li class="b-features__item">NEW Quick Battery Release Button</li>
+<li class="b-features__item">Ultra-Low-Profile Metal Shield Cover</li>
+<li class="b-features__item">Ergonomic Grip</li>
+<li class="b-features__item">Limited 2 Year Warranty</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8094315675884</id>
+      <title>Default Title</title>
+      <s:price currency="USD">189.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7967868453100</id>
+    <published>2023-08-25T15:42:13-05:00</published>
+    <updated>2023-08-25T15:42:13-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/iridescentlo-profxtrimmer"/>
+    <title>Babyliss Limited Edition Iridescent Lo-PRO FX Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-3784.png?v=1693335279"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            149.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<p><span>The BaByliss Iridescent Lo-Pro FX trimmers feature an ultra-low profile metal shield cover and ergonomic grip housing. It's powered by a high-performance brushless 6,800 RPM motor with a high-capacity 3,300 mAh lithium-ion battery. The design and power is completed by arming the Lo-Pro FX with a low-temperature blade. Lo-Pro FX, the perfect machine for overall feel, power, and cutting performance.</span></p>
+<p><span><strong>Features &amp; Benefits</strong>:</span></p>
+<ul class="b-features" id="collapsible-details-null">
+<li class="b-features__item">Chameleon FX Iridescent Titanium Deep-Tooth 360° Exposed 2.0 mm T-Blade (FX707C2) — Zero-Gap Adjustable</li>
+<li class="b-features__item">High-Speed/High-Torque Brushless Motor</li>
+<li class="b-features__item">6,800 RPM</li>
+<li class="b-features__item">Custom Metal Motor Bracket for Optimal Balance</li>
+<li class="b-features__item">Lithium-Ion Battery with 3,300 mAh Capacity — 4-Hour Runtime</li>
+<li class="b-features__item">Ultra-Low-Profile Metal Shield Cover</li>
+<li class="b-features__item">Ergonomic-Grip Housing</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7967868453100</id>
+      <title>Default Title</title>
+      <s:price currency="USD">149.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7590158794988</id>
+    <published>2022-04-08T03:37:28-05:00</published>
+    <updated>2022-04-08T03:37:28-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-boost-fx-trimmer"/>
+    <title>BaByliss Boost GoldFX Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/13.png?v=1674708461"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            179.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h3 class="page-product-heading" data-mce-fragment="1">Product Info</h3>
+<div class="rte" data-mce-fragment="1">
+<p data-mce-fragment="1">The BaBylissPRO GoldFX Boost+ Metal Lithium Outlining Trimmer comes equipped with a *new* DLC deep-tooth blade(FX707BD2) and a new diamond-textured rubber handle, making it more comfortable to use throughout your workday.</p>
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">Features:</strong></span></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">High-speed, high-torque brushless motor-7200 RPM</li>
+<li data-mce-fragment="1">New DLC Deep- Tooth T-Blade (replacement blade<span data-mce-fragment="1"> </span><a href="https://prostylingtools.com/tools/3717-babyliss-pro-dlc-20-deep-tooth-t-blade-fx707bd2.html?search_query=FX707BD2&amp;results=3" data-mce-fragment="1" data-mce-href="https://prostylingtools.com/tools/3717-babyliss-pro-dlc-20-deep-tooth-t-blade-fx707bd2.html?search_query=FX707BD2&amp;results=3">FX707BD2</a>)</li>
+<li data-mce-fragment="1">New Diamond- Textured Rubber Handle </li>
+<li data-mce-fragment="1">All-Metal Housing</li>
+<li data-mce-fragment="1">Cord/Cordless</li>
+<li data-mce-fragment="1">Dual Voltage</li>
+<li data-mce-fragment="1">Detent Hanging Hook </li>
+<li data-mce-fragment="1">3300 mAh Lithium-ion battery: over 4-hour runtime</li>
+</ul>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7590158794988</id>
+      <title>Default Title</title>
+      <s:price currency="USD">179.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7072161530043</id>
+    <published>2021-08-26T11:34:38-05:00</published>
+    <updated>2021-08-26T11:34:38-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-pro-fx-3-trimmer"/>
+    <title>BaByliss FX3 Trimmer (FXX3TB)</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_497b6b8d-1bea-42b4-b156-1d782b99c663.webp?v=1688059942"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            139.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<div class="b-pdp__dscr">
+<div id="collapsible-description-1" class="value content">The FX3 Collection is the 3rd generation of Ferrari-powered products from BaBylissPRO®. Every item features advanced high-torque brushless engines, ultra-sleek ergonomic European housings, and a unique embedded carbon texture grip surface.</div>
+</div>
+<div class="b-pdp__features">
+<h5 class="b-pdp__features-title h-text--h3"></h5>
+<p><span>BaBylissPRO FX3 Trimmer</span></p>
+<h5 class="b-pdp__features-title h-text--h3">Features &amp; Benefits</h5>
+</div>
+<ul id="collapsible-details-1" class="b-features">
+<li class="b-features__item">DLC/titanium zero-gap T-blade</li>
+<li class="b-features__item">Lithium polymer battery</li>
+<li class="b-features__item">7,200 RPM</li>
+<li class="b-features__item">New Ferrari-designed high efficiency/torque brushless engine</li>
+<li class="b-features__item">4-hour runtime</li>
+<li class="b-features__item">Ultra-thin ergonomic design</li>
+<li class="b-features__item">4 stage LED battery indicator</li>
+<li class="b-features__item">360 degree exposed blade</li>
+<li class="b-features__item">Hanging hook and hanging strap</li>
+<li class="b-features__item">Limited 2-year warranty</li>
+</ul>
+<div class="b-lithium-battery"><br></div>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7072161530043</id>
+      <title>Default Title</title>
+      <s:price currency="USD">139.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/5963437473979</id>
+    <published>2020-11-04T22:52:53-06:00</published>
+    <updated>2020-11-04T22:52:53-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/babyliss-pro-trimmer"/>
+    <title>Babyliss FX Skelton Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_8e3c2dcd-7dfe-436a-acc8-5ea95c928b58.jpg?v=1664387781"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            149.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1"><span>BaBylissPRO FX Skeleton Trimmer</span><span>: </span></p>
+<div class="mb3" data-mce-fragment="1">
+<div class="dangerous-html mb3" data-mce-fragment="1">
+<p data-mce-fragment="1">GoldFX is a professional, all-metal, cord/cordless lithium outlining trimmer. Featuring an exposed T-blade with 360 degree views, making this the first of a kind! The perfect tool for crispy edge-ups, hard lines, and all other detail work. Welcome to the new gold standard of outlining trimmers.</p>
+</div>
+</div>
+<div class="mb3" data-mce-fragment="1">
+<div class="dangerous-html mb3" data-mce-fragment="1">
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Zero-gap exposed T-blade with 360° view</li>
+<li data-mce-fragment="1">High-torque brushless, 7200 RPM engine</li>
+<li data-mce-fragment="1">All-metal housing</li>
+<li data-mce-fragment="1">Knurled barbell grip</li>
+<li data-mce-fragment="1">Lithium ion battery/ 2-hour runtime</li>
+<li data-mce-fragment="1">Cord/cordless–dual voltage</li>
+<li data-mce-fragment="1">Detent hanging hook</li>
+<li data-mce-fragment="1">Limited 2-year warranty</li>
+</ul>
+<p data-mce-fragment="1"> </p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Babyliss</s:tag>
+    <s:tag>Brand_Babyliss</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5963437473979</id>
+      <title>Gold</title>
+      <s:price currency="USD">149.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5963437473979</id>
+      <title>Rose Gold</title>
+      <s:price currency="USD">149.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5963437473979</id>
+      <title>Silver</title>
+      <s:price currency="USD">149.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+</feed>

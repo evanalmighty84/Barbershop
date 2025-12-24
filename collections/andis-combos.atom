@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/andis-combos.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2022-01-28T16:28:56-06:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/6132994900155</id>
+    <published>2022-01-28T16:28:56-06:00</published>
+    <updated>2022-01-28T16:28:56-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/andis-master-slimline-pro-bundle"/>
+    <title>Andis Master &amp; Slimline Pro Li Bundle</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_png1335724095.png?v=1653435082"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            306.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1">This Andis cordless combo includes a cordless Andis Master Clipper, and an Andis Slimline Pro Li Trimmer.</p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1"><span data-mce-fragment="1">Andis Cordless Master </span>Features:</strong></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">
+<span data-mce-fragment="1">Lithium-ion battery delivers over 90 minutes of nonstop run time; charges in just 1 hour</span><br data-mce-fragment="1">
+</li>
+<li data-mce-fragment="1">
+<span data-mce-fragment="1">Extremely powerful, high-speed rotary motor with blade speeds over 7,200 SPM, featuring constant speed technology; won't drag or stall</span><br data-mce-fragment="1">
+</li>
+<li data-mce-fragment="1">
+<span data-mce-fragment="1">Unbreakable, lightweight aluminum housing for years of dependable use</span><br data-mce-fragment="1">
+</li>
+<li data-mce-fragment="1">
+<span data-mce-fragment="1">Iconic, carbon-steel blade is adjustable from fine to coarse (#000 to #1)</span><br data-mce-fragment="1">
+</li>
+<li data-mce-fragment="1">
+<span data-mce-fragment="1">Cord/Cordless operation features an LED light to indicate battery power levels</span><br data-mce-fragment="1">
+</li>
+<li data-mce-fragment="1">
+<span data-mce-fragment="1">Includes premium charging stand</span><br data-mce-fragment="1">
+</li>
+</ul>
+<p><span data-mce-fragment="1"><strong data-mce-fragment="1">Slimline Pro Li Trimmer Features:</strong></span></p>
+<ul>
+<li>
+<span style="font-size: 0.875rem;">A slim, lightweight profile and extra-sharp carbon-steel T-blades mean this finely-tuned instrument was built for ultra-close detailing. The sleek size is also ideal for styling on kids. The rechargeable lithium-ion battery packs an impressive two hours of run-time, or use with the cord so nothing interrupts your flow. Create the freshest designs with four easy-in attachment combs (1/16", 1/8", 1/4", 3/8"). A premium charging stand keeps this precision tool within reach.</span><br>
+</li>
+</ul>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:tag>Brand_Andis</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/6132994900155</id>
+      <title>Default Title</title>
+      <s:price currency="USD">306.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+</feed>

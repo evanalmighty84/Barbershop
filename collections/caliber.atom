@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/caliber.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2025-09-11T12:18:48-05:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/9012491321580</id>
+    <published>2025-09-11T12:18:48-05:00</published>
+    <updated>2025-09-11T12:18:48-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/caliber-disruptor-clipper"/>
+    <title>Caliber Disruptor Clipper</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Screenshot2025-09-11at12.17.11PM.png?v=1757611185"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            178.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h1 class="section__title-text product-single__title-text js-sr-loaded" data-sr-id="12">Disruptor Vector Motor Digital Display Cordless Only Professional Clipper</h1>
+<ul>
+<li>The latest VECTOR technology delivers powerful performance by balancing power and speed.</li>
+<li>Stay in control with the LCD display presenting the percentage of battery remaining.</li>
+<li>Equipped with a fixed black diamond blender blade for excellent blending and cutting, the blade is fully adjustable.</li>
+<li>Powered by a robust 2500 mAh lithium battery giving 180 minutes of runtime.</li>
+<li>Compact, sturdy, and ergonomically designed for comfortable use.</li>
+<li>Crafted with a metal bottom casing with a high-quality poly amide fade proof top cover to reduce noise and vibration.</li>
+<li>Includes: 8 single magnetic guards: #0 (1/16”) #1 (1/8") #1.5 (3/16")#2 (1/4") #3 (3/8") #4 (1/2") #5(5/8") #6(3/4")</li>
+<li>Includes USB-C cord and one additional top lid(black).</li>
+<li>
+<strong>Caution</strong>: This clipper is intended for cordless operation only</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Caliber</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9012491321580</id>
+      <title>Default Title</title>
+      <s:price currency="USD">178.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7936826573036</id>
+    <published>2023-06-19T11:17:38-05:00</published>
+    <updated>2023-06-19T11:17:38-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/caliber-38-super-trimmer"/>
+    <title>Caliber .38 Super Trimmer</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/1_66225c53-ea90-4e93-8bfd-847af0ea869e.png?v=1687191460"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            94.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p class="section__title-text product-single__title-text js-sr-loaded" data-sr-id="12" data-mce-fragment="1">Caliber cordless .38 Super Trimmer with DLC blades</p>
+<p class="section__title-text product-single__title-text js-sr-loaded" data-sr-id="12" data-mce-fragment="1">-----</p>
+<ul>
+<li>Caliber Professional Cordless/Cord trimmer specific design for professional Barbers and Stylists;</li>
+<li>Powerful, constant high speed technology; </li>
+<li>Diamond-like carbon and 440C Japanese steel blades;</li>
+<li><span id="productTitle" class="a-size-large">Adjustable T-blade: easy to be zero gapped, designing for lining and dry shaving</span></li>
+<li>1600mA Lithium Battery run up to 4 hours.</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Caliber</s:tag>
+    <s:tag>Trimmer</s:tag>
+    <s:tag>Type_Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7936826573036</id>
+      <title>Default Title</title>
+      <s:price currency="USD">94.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7936382959852</id>
+    <published>2023-06-17T00:07:45-05:00</published>
+    <updated>2023-06-17T00:07:45-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/caliber-pro-22-stinger"/>
+    <title>Caliber Pro .22 Stinger</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/image_7f1d33e5-4e59-43c1-bd04-61cef9f43fea.jpg?v=1686978468"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            104.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<h3 class="a-spacing-mini">Caliber Pro .22 Stinger Trimmer</h3>
+<p class="a-spacing-base">Show off your hair cutting skills with Caliber .22 Stinger Trimmer! This hair trimmer/clipper from Caliber lets you achieve that cool, close-cut hair design with its first factory-modified Japanese steel DLC (Diamond-like carbon) coated blades! This enables easy zero-gap cutting and trimming for every barber and salon professional. This hair cutting and grooming tool produce a precise and smooth cut that is ideal for lineups and edging without causing irritation so it's great for sensitive skin. Our .22 Stinger Trimmer is perfect for face/body hair, beard, mustache, sideburns, and behind the ear. It has a Superior Japanese-Precision Linear Magnetic motor that provides you 10,000+ SPM of consistent power so it's perfect for your professional and home use! In addition to that, it also gives you over 120 minutes of power with its 1500 mAh ICR lithium-ion battery. This hair cutting and grooming tool boasts more than 5 years of a lifetime! Our Stinger Trimmer is integrated with over-charging and overusing protection technology so it's safe for everyone's use. It also has low noise and less vibration technology so you can cut hair without too much noise coming from your clipper or trimmer. The Caliber .22 Stinger Trimmer is made with the best and high-quality materials and is manufactured with high standards so it's safe, durable, and made to last for years! A great addition to your shaver, razor, scissors, shaving cream, beard oil, hair wax, and other professional hair care products, accessories, grooming kit, and hair cutting tools! Level up your haircutting experience with Caliber .22 Stinger Trimmer</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7936382959852</id>
+      <title>Default Title</title>
+      <s:price currency="USD">104.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7936382927084</id>
+    <published>2023-06-17T00:06:44-05:00</published>
+    <updated>2023-06-17T00:06:44-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/caliber-50-cal-bmg"/>
+    <title>Caliber .50 Cal BMG (with free stinger trimmer)</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/image_7caf46b3-176f-4d55-920f-15238b9117d9.jpg?v=1686978408"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            160.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<h3 class="a-spacing-mini">Caliber Pro .50 Cal BMG Clipper</h3>
+<p class="a-spacing-base">Introducing the Caliber .50 Cal BMG Clipper! Our professional hair clippers for hair cutting have a rechargeable 3350 mAh li-ion battery that can provide more than 3 hours of constant power. That means more than three hours of cordless hair trimming and cutting! The hair and beard trimmer has a low battery indicator light so you'll know when it's time to charge! Easily charge the clipper with its USB cord charger. Our hair trimmer for men has a Japanese 440c stainless steel blade and friction-free dual DLC black diamond coated blade that stays cooler longer, retains sharpness and stays rust-free. The professional hair trimmer has a sharp, rust-free blade that avoids pulling of hair while you clip or trim which is best especially when you use the clipper on your face to remove facial hair so it won't irritate the skin. The precision blade can also be adjusted and zero gapped to give you a cut that's close to the surface without irritation unlike ordinary shaver or razor tools. The BMG .50 Cal hair clippers for men and women are integrated with Ultra-Low Noise technology, reducing the noise it emits while cutting the hair to give you and your client a comfortable and quiet cutting. The Caliber .50 Cal Clipper is made of high-quality materials and is built with high standards so it's durable and can last for many years!</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7936382927084</id>
+      <title>Default Title</title>
+      <s:price currency="USD">160.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7554522415340</id>
+    <published>2022-02-25T19:45:42-06:00</published>
+    <updated>2022-02-25T19:45:42-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/caliber-50-cal-mag"/>
+    <title>Caliber .50 Cal Mag</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_f04bb9d3-fd4f-45aa-8e91-84124d69177b.png?v=1645839121"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            173.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="_-qC">
+<li class="_-qD"><span>6700mAh li-ion battery.</span></li>
+<li class="_-qD"><span>Extremely long lasting 8+ hours of constant power.</span></li>
+<li class="_-qD"><span>Ultra low noise technology.</span></li>
+<li class="_-qD"><span>USB cable, cordless / corded technology.</span></li>
+<li class="_-qD"><span>Japanese 440c stainless steel blade.</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7554522415340</id>
+      <title>Gold</title>
+      <s:price currency="USD">173.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7554522415340</id>
+      <title>Black</title>
+      <s:price currency="USD">173.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7554523103468</id>
+    <published>2022-02-25T19:45:34-06:00</published>
+    <updated>2022-02-25T19:45:34-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/caliber-50-cal-mag-andis-gtxo"/>
+    <title>Caliber .50 Cal Mag Andis GTXO</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_f0333c2e-2348-457e-8716-8cf2409a5067.png?v=1645839268"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            356.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7554523103468</id>
+      <title>Black Caliber .50 Cal Mag + GTXO</title>
+      <s:price currency="USD">356.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7554523103468</id>
+      <title>Gold Caliber .50 Cal Mag + GTXO</title>
+      <s:price currency="USD">356.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7554523988204</id>
+    <published>2022-02-25T19:44:31-06:00</published>
+    <updated>2022-02-25T19:44:31-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/caliber-50-cal-mag-andis-resurge-shaver"/>
+    <title>Caliber .50 Cal Mag Andis Resurge Shaver</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_1ea05f2b-e82a-42da-8867-7d5ccf93389a.png?v=1645839484"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            336.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Andis</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7554523988204</id>
+      <title>Gold</title>
+      <s:price currency="USD">336.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7554523988204</id>
+      <title>Black</title>
+      <s:price currency="USD">336.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/wahl-shaver.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2022-12-06T17:21:59-06:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/7841178517740</id>
+    <published>2022-12-06T17:21:59-06:00</published>
+    <updated>2022-12-06T17:21:59-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/wahl-vanish-shaver"/>
+    <title>Wahl Vanish Shaver 08173-700</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_21eeca8f-1d30-45fa-b60a-aad4464456ee.webp?v=1670368924"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            129.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7841178517740</id>
+      <title>Default Title</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/5979462959291</id>
+    <published>2021-03-05T11:04:56-06:00</published>
+    <updated>2021-03-05T11:04:56-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/wahl-shaver"/>
+    <title>Wahl Shaver</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_a4dce0e0-7d92-41a5-97ee-15061991fcdd.jpg?v=1635025926"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            84.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="product attribute overview">
+<div class="value" itemprop="description">Specifications<br>
+<div class="data item content" data-role="content" role="tabpanel" aria-hidden="false">
+<div class="additional-attributes-wrapper table-wrapper">
+<table class="data table additional-attributes" id="product-attribute-specs-table">
+<tbody>
+<tr>
+<td class="col data" data-th="Battery Type">NiCad Battery</td>
+</tr>
+<tr>
+<td class="col data" data-th="Blade Type">7031-100</td>
+</tr>
+<tr>
+<td class="col data" data-th="Cord Type">Cordless</td>
+</tr>
+<tr>
+<td class="col data" data-th="Power Type">Cordless</td>
+</tr>
+<tr>
+<td class="col data" data-th="Color">Burgundy</td>
+</tr>
+<tr>
+<td class="col data" data-th="Motor/Drive">Rechargeable cord/cordless</td>
+</tr>
+<tr>
+<td class="col data" data-th="Run Time">60+ minutes</td>
+</tr>
+<tr>
+<td class="col data" data-th="Voltage">120V- 60Hz</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<br>
+<ul>
+<li>Finishing/blending bald fades</li>
+<li>Cleaning up hair and neck lines for an ultra-smooth finish</li>
+<li>Eliminating stray hairs</li>
+<li>Bump free shaving</li>
+</ul>
+</div>
+</div>
+<div class="product-info-stock-sku">
+<div class="product attribute sku">
+<strong class="type">SKU</strong>
+<div class="value" itemprop="sku">08061-100<br><br>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Wahl</s:tag>
+    <s:tag>Shaver</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:tag>Wahl</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5979462959291</id>
+      <title>Default Title</title>
+      <s:price currency="USD">84.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/5979462992059</id>
+    <published>2021-03-01T10:30:38-06:00</published>
+    <updated>2021-03-01T10:30:38-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/wahl-shaver-finale"/>
+    <title>Wahl Shaver Finale</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/image_a4403306-fe76-49a4-a004-ce7e6706c1e3.jpg?v=1632258429"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            89.50
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Wahl Shaver Black</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_Wahl</s:tag>
+    <s:tag>Shaver</s:tag>
+    <s:tag>Type_Shaver</s:tag>
+    <s:tag>Wahl</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/5979462992059</id>
+      <title>Default Title</title>
+      <s:price currency="USD">89.50</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+</feed>

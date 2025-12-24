@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/supreme-trimmer-combo.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2024-10-10T21:26:31-05:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245675244</id>
+    <published>2024-10-10T21:26:31-05:00</published>
+    <updated>2024-10-10T21:26:31-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/3-in-1-elite-set"/>
+    <title>3-in 1 Elite set</title>
+    <s:type>Bundles</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/ELITE_BUNDLKE_BLACK_f23b25a0-0d41-47a8-a90b-923c0cf0104e.png?v=1753901040"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Bundles<br>
+        <strong>Price: </strong>
+            245.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="6,0"><b data-path-to-node="6,0" data-index-in-node="0">Maximum control for every texture.</b></p>
+<p data-path-to-node="6,1">The <b data-path-to-node="6,1" data-index-in-node="4">Elite 2Spee™ 3-in-1 Set</b> is the ultimate solution for barbers and home users who demand complete control over their cutting speed. Centered around our unique <b data-path-to-node="6,1" data-index-in-node="166">2-Speed motor technology</b>, this kit allows you to toggle between raw power for bulk removal and precision speed for delicate fading, all while utilizing a <b data-path-to-node="6,1" data-index-in-node="320">detachable blade system</b> for effortless cleaning and swaps.</p>
+<ul data-path-to-node="6,2">
+<li>
+<p data-path-to-node="6,2,0,0"><b data-path-to-node="6,2,0,0" data-index-in-node="0">2Spee™ Elite Duo:</b> High-performance Clipper and Trimmer set featuring digital displays and <b data-path-to-node="6,2,0,0" data-index-in-node="90">two adjustable speeds</b> to match any hair type or cutting style.</p>
+</li>
+<li>
+<p data-path-to-node="6,2,1,0"><b data-path-to-node="6,2,1,0" data-index-in-node="0">Crunch™ Foil Shaver:</b> Includes our heavy-duty finishing tool for ultra-close, buttery-smooth skin fades and beard cleanups.</p>
+</li>
+<li>
+<p data-path-to-node="6,2,2,0"><b data-path-to-node="6,2,2,0" data-index-in-node="0">Professional Detachable Blades:</b> Engineered for smooth, quiet operation with high-grade steel blades that can be easily removed for maintenance or customization.</p>
+</li>
+</ul>
+<p data-path-to-node="6,3"><b data-path-to-node="6,3" data-index-in-node="0">The Elite Choice:</b> Whether you're outfitting a shop or upgrading your home setup, this 3-piece collection offers professional-quality results with unmatched versatility.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245675244</id>
+      <title>Black</title>
+      <s:price currency="USD">245.00</s:price>
+      <s:sku>STB280+STF602/BLK</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245675244</id>
+      <title>Gold</title>
+      <s:price currency="USD">245.00</s:price>
+      <s:sku>STB280+STF602/GD</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245675244</id>
+      <title>White</title>
+      <s:price currency="USD">245.00</s:price>
+      <s:sku>sku-50852867440853</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245675244</id>
+      <title>Red</title>
+      <s:price currency="USD">245.00</s:price>
+      <s:sku>sku-50852867408085</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245347564</id>
+    <published>2024-10-10T21:26:25-05:00</published>
+    <updated>2024-10-10T21:26:25-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/3-in-1-professional-set"/>
+    <title>3-in-1 Professional Set</title>
+    <s:type>Bundles</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/PRO_BUNDLE_BLK_26890d47-5d34-4759-8cb5-968e4524ec73.png?v=1765989144"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Bundles<br>
+        <strong>Price: </strong>
+            239.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Surgical precision, professional power.</strong></p>
+<p>The <strong>Professional Vader™ 3-in-1 Set</strong> is a high-performance powerhouse designed for barbers who need tools that are ready for precision work the moment they hit the station. Built with Diamond-Like Carbon (DLC) blades, the Vader™ series stays cooler for longer and maintains a sharp, professional edge through the heaviest bulk removal and detailed line work.</p>
+<ul>
+<li>
+<strong>Vader™ Professional Duo:</strong> Includes the high-torque Clipper and the specialized Vader™ Trimmer, which comes preset to a near zero-gap for surgical lines and the sharpest details right out of the box.</li>
+<li>
+<strong>Crunch™ Finishing Shaver: </strong>A professional-grade foil shaver that delivers an ultra-smooth, irritation-free finish, making it the perfect final step for every skin fade.</li>
+<li>
+<strong>DLC Blade Technology:</strong> Both Vader™ tools are equipped with premium DLC blades, engineered for durability, heat resistance, and maximum cutting longevity.</li>
+</ul>
+<p><strong>The Pro Standard: </strong>This is your complete, versatile setup for clean fades, sharp edges, and professional-grade results—available now for a limited time at an exclusive value.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245347564</id>
+      <title>Black</title>
+      <s:price currency="USD">239.99</s:price>
+      <s:sku>STC5098+ST3778+STF602/BLK</s:sku>
+      <s:grams>2268</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245347564</id>
+      <title>Red</title>
+      <s:price currency="USD">239.99</s:price>
+      <s:sku>STC5098+ST3778+STF602/RD</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245347564</id>
+      <title>Acid</title>
+      <s:price currency="USD">239.99</s:price>
+      <s:sku>STC598+ST3778AG+STF602/BLK</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245150956</id>
+    <published>2024-10-10T21:26:16-05:00</published>
+    <updated>2024-10-10T21:26:16-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/3-in-1-starter-set"/>
+    <title>3-in-1 Starter Set</title>
+    <s:type>Bundles</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/STARTER_BUNDLE_RED_0238852d-f89d-410b-bed6-942d536f68bf.png?v=1766162459"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Bundles<br>
+        <strong>Price: </strong>
+            179.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="1"><b data-path-to-node="1" data-index-in-node="0">Complete control. Unbeatable value.</b></p>
+<p data-path-to-node="2">The <b data-path-to-node="2" data-index-in-node="4">Starter 3-in-1 Set</b> is engineered for the rising professional who is just starting out and needs a reliable foundation without the premium price tag. Featuring our essential high-performance tools, this trio provides a seamless transition from bulk removal to crisp detailing and smooth skin finishes—ensuring you have every tool needed to master the craft.</p>
+<ul data-path-to-node="3">
+<li>
+<p data-path-to-node="3,0,0"><b data-path-to-node="5,0,0" data-index-in-node="0">Pro-Performance Duo:</b> Includes the <b data-path-to-node="5,0,0" data-index-in-node="34">Pro Clipper</b> for effortless debulking and the famous <b data-path-to-node="5,0,0" data-index-in-node="86">T-Shaper "Soft Trimmer."</b>. Featuring <b data-path-to-node="5,0,0" data-index-in-node="122">DLC blades</b> that can be zero-gapped, the T-Shaper is specifically designed for sensitive skin, children, and elderly clients, allowing you to perform line work and bulk removal without the worry of nicks or cuts.</p>
+</li>
+<li>
+<p data-path-to-node="3,1,0"><b data-path-to-node="3,1,0" data-index-in-node="0">Crunch™ Waterproof Shaver:</b> A heavy-duty, <b data-path-to-node="3,1,0" data-index-in-node="41">fully waterproof</b> foil shaver designed for wet or dry balding and the cleanest skin-level finishes.</p>
+</li>
+<li>
+<p data-path-to-node="3,2,0"><b data-path-to-node="3,2,0" data-index-in-node="0">Ready-to-Work Ecosystem:</b> Includes dedicated charging solutions and a full suite of accessories to keep your setup organized and ready for every cut.</p>
+</li>
+</ul>
+<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">The Smart Start:</b> This is the definitive 3-piece "Starter" configuration for those who demand professional-grade results and versatile power—available now at an exclusive holiday value.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245150956</id>
+      <title>Black</title>
+      <s:price currency="USD">179.99</s:price>
+      <s:sku>STC5030+STF602+ST5206/BLK</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245150956</id>
+      <title>Black/Red</title>
+      <s:price currency="USD">179.99</s:price>
+      <s:sku>STC5030+STF602+ST5215/RD</s:sku>
+      <s:grams>2722</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245642476</id>
+    <published>2024-10-10T21:26:06-05:00</published>
+    <updated>2024-10-10T21:26:06-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/7-in-1-starter-deluxe-set"/>
+    <title>7-in-1  Starter Deluxe Set</title>
+    <s:type>Bundles</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/NEW_BUNDLE_MAIN_IMAGES_SHOPIFY_9_d0538e43-0665-4c35-8740-4cebe60c12af.png?v=1765993333"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Bundles<br>
+        <strong>Price: </strong>
+            199.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="4">The <b data-path-to-node="4" data-index-in-node="4">Starter 7-in-1 Deluxe Set</b> is the ultimate all-in-one barbering toolkit designed to kickstart your journey with professional-grade gear. This 7-piece bundle combines our essential high-performance hardware with critical maintenance and finishing tools, providing everything needed for smooth, precise cuts and a clean shop finish.</p>
+<ul data-path-to-node="5">
+<li>
+<p data-path-to-node="5,0,0"><b data-path-to-node="5,0,0" data-index-in-node="0">Pro-Performance Duo</b>: Includes our essential <b data-path-to-node="5,0,0" data-index-in-node="44">Pro Clipper</b> for effortless bulk removal and the famous <b data-path-to-node="5,0,0" data-index-in-node="99">T-Shaper "Soft Trimmer"</b> for safe, sharp detailing on sensitive skin.</p>
+</li>
+<li>
+<p data-path-to-node="5,1,0"><b data-path-to-node="5,1,0" data-index-in-node="0">Crunch™ Professional Shaver</b>: A heavy-duty foil shaver designed for wet or dry balding and achieving buttery-smooth skin-level finishes.</p>
+</li>
+<li>
+<p data-path-to-node="5,2,0"><b data-path-to-node="5,2,0" data-index-in-node="0">Total Care Ecosystem</b>: Equipped with <b data-path-to-node="5,2,0" data-index-in-node="36">Professional Blade Oil</b> and <b data-path-to-node="5,2,0" data-index-in-node="63">Barber Wipes</b> to keep your tools running efficiently and your clients' skin protected.</p>
+</li>
+<li>
+<p data-path-to-node="5,3,0"><b data-path-to-node="5,3,0" data-index-in-node="0">Improved Handling</b>: Features custom <b data-path-to-node="5,3,0" data-index-in-node="35">Clipper Grips</b> to provide enhanced control and ergonomic comfort during every cut.</p>
+</li>
+</ul>
+<p data-path-to-node="6"><b data-path-to-node="6" data-index-in-node="0">The Smart Start</b>: Whether you are a beginner building your first kit or a pro looking for a reliable backup setup, this is our most complete Starter configuration for those who demand value without sacrificing quality.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245642476</id>
+      <title>Black</title>
+      <s:price currency="USD">199.00</s:price>
+      <s:sku>BUNDLE3</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245642476</id>
+      <title>Gold</title>
+      <s:price currency="USD">199.00</s:price>
+      <s:sku>BUNDLE5</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245576940</id>
+    <published>2024-10-10T21:25:59-05:00</published>
+    <updated>2024-10-10T21:25:59-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/7-in-1-elite-deluxe-set"/>
+    <title>7-IN-1 Elite Deluxe Set</title>
+    <s:type>Bundles</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/NEW_BUNDLE_MAIN_IMAGES_SHOPIFY_8.png?v=1765992739"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Bundles<br>
+        <strong>Price: </strong>
+            289.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="4">The <b data-path-to-node="4" data-index-in-node="4">Elite 7-in-1 Deluxe Set</b> is the definitive barbering upgrade, engineered to provide a total station solution in a single premium collection. This 7-piece bundle features our high-performance <b data-path-to-node="4" data-index-in-node="199">2Spee™</b> hardware paired with essential maintenance and finishing tools, providing everything you need to deliver precision cuts and a flawless shop experience.</p>
+<ul data-path-to-node="5">
+<li>
+<p data-path-to-node="5,0,0"><b data-path-to-node="5,0,0" data-index-in-node="0">Elite 2Spee™ Duo:</b> Includes our specialized dual-speed clipper and trimmer set, featuring digital LED displays and dedicated charging stands for precise control over every cut.</p>
+</li>
+<li>
+<p data-path-to-node="5,1,0"><b data-path-to-node="5,1,0" data-index-in-node="0">Crunch™ Professional Shaver:</b> A heavy-duty foil shaver designed for wet or dry balding and achieving the cleanest skin-level finishes.</p>
+</li>
+<li>
+<p data-path-to-node="5,2,0"><b data-path-to-node="5,2,0" data-index-in-node="0">Total Care Ecosystem:</b> Equipped with <b data-path-to-node="5,2,0" data-index-in-node="36">Professional Blade Oil</b> and <b data-path-to-node="5,2,0" data-index-in-node="63">Barber Wipes</b> to keep your tools and clients' skin protected and sanitized.</p>
+</li>
+<li>
+<p data-path-to-node="5,3,0"><b data-path-to-node="5,3,0" data-index-in-node="0">Elite Handling:</b> Includes custom <b data-path-to-node="5,3,0" data-index-in-node="32">Clipper Grips</b> for enhanced control and ergonomic comfort during long shifts.</p>
+</li>
+</ul>
+<p data-path-to-node="6"><b data-path-to-node="6" data-index-in-node="0">The Professional Standard:</b> Whether you are a beginner building a foundation or a veteran enhancing your toolkit, this is our most complete configuration for those who demand excellence in every detail.</p>
+<p data-path-to-node="7"><i data-path-to-node="7" data-index-in-node="0">Note: The specific blade type included depends on the color selected. Please review the technical specifications for details on your chosen set.</i></p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245576940</id>
+      <title>Black</title>
+      <s:price currency="USD">289.99</s:price>
+      <s:sku>BUNDLE7</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245871852</id>
+    <published>2024-10-10T21:25:53-05:00</published>
+    <updated>2024-10-10T21:25:53-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/8-in-1-professional-deluxe-set"/>
+    <title>8-in-1 Professional Deluxe Set</title>
+    <s:type>Bundles</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/vader_bundle_2_a380e425-e3ab-4d01-80dd-434e114fb447.png?v=1761061077"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Bundles<br>
+        <strong>Price: </strong>
+            254.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The <strong>Professional Deluxe Set</strong> is the ultimate <strong>barbering toolkit</strong>, designed to take your craft to the next level. This <strong>8-piece package</strong> includes <strong>premium clippers, a trimmer, foil shaver, oil bottle, clipper grips, aftershave wipes, and a barber cape</strong>—everything you need for precision, comfort, and a flawless grooming experience. <strong>Perfect for beginners and pros looking to upgrade their gear.</strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245871852</id>
+      <title>Black</title>
+      <s:price currency="USD">254.99</s:price>
+      <s:sku>BUNDLE1</s:sku>
+      <s:grams>3629</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245871852</id>
+      <title>Red</title>
+      <s:price currency="USD">254.99</s:price>
+      <s:sku>BUNDLE2</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245871852</id>
+      <title>Acid</title>
+      <s:price currency="USD">254.99</s:price>
+      <s:sku>BUNDLE6</s:sku>
+      <s:grams>3629</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245413100</id>
+    <published>2024-10-10T21:23:11-05:00</published>
+    <updated>2024-10-10T21:23:11-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/vader%E2%84%A2-clipper-vader%E2%84%A2-trimmer-set"/>
+    <title>Vader™ Clipper &amp; Vader™ Trimmer Set</title>
+    <s:type>Bundles</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/NEW_BUNDLE_MAIN_IMAGES_SHOPIFY_5_fb27f365-2c3a-4de5-aaa1-81e9b3a354f4.png?v=1766161226"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Bundles<br>
+        <strong>Price: </strong>
+            190.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="6,0"><b data-index-in-node="0" data-path-to-node="6,0">Sharp lines. Cool performance. Zero excuses.</b></p>
+<p data-path-to-node="6,1">The <b data-index-in-node="4" data-path-to-node="6,1">Professional-Tier Vader™ Duo</b> by Supreme Trimmer is a surgical-grade pairing designed for barbers who specialize in crisp detailing and efficient debulking. By combining our advanced <b data-index-in-node="186" data-path-to-node="6,1">BLDC Clipper</b> with the <b data-index-in-node="220" data-path-to-node="6,1">DC Motor Trimmer</b>, this set provides the balanced power needed to create sharp, straight lines while maintaining a professional pace.</p>
+<ul data-path-to-node="6,2">
+<li>
+<p data-path-to-node="6,2,0,0"><b data-index-in-node="0" data-path-to-node="6,2,0,0">Vader™ Professional Duo:</b> A high-performance combination featuring a specialized clipper for bulk removal and a precision trimmer for elite finishing work.</p>
+</li>
+<li>
+<p data-path-to-node="6,2,1,0"><b data-index-in-node="0" data-path-to-node="6,2,1,0">Stay-Cool DLC Blades:</b> Both tools come equipped with premium <b data-index-in-node="60" data-path-to-node="6,2,1,0">Diamond-Like Carbon (DLC) blades</b> that resist heat buildup, ensuring a comfortable, irritation-free experience for your clients even during heavy use.</p>
+</li>
+<li>
+<p data-path-to-node="6,2,2,0"><b data-index-in-node="0" data-path-to-node="6,2,2,0">Complete Station Readiness:</b> Each tool in the duo includes its own dedicated <b data-index-in-node="76" data-path-to-node="6,2,2,0">charging stand</b> and a full suite of professional accessories, keeping your station organized and ready for the next chair.</p>
+</li>
+<li>
+<p data-path-to-node="6,2,3,0"><b data-index-in-node="0" data-path-to-node="6,2,3,0">Precision Engineering:</b> Built for those who demand a professional cut every time, the Vader™ series delivers the reliability and sharp edges that define a master’s craft.</p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245413100</id>
+      <title>Black</title>
+      <s:price currency="USD">190.00</s:price>
+      <s:sku>STC5098+ST3778_BLK</s:sku>
+      <s:grams>2268</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245413100</id>
+      <title>Red</title>
+      <s:price currency="USD">190.00</s:price>
+      <s:sku>STC5098+ST3778_RD</s:sku>
+      <s:grams>2268</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245413100</id>
+      <title>Acid</title>
+      <s:price currency="USD">190.00</s:price>
+      <s:sku>STC5098+ST3778_AG</s:sku>
+      <s:grams>2268</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245183724</id>
+    <published>2024-10-10T21:23:03-05:00</published>
+    <updated>2024-10-10T21:23:03-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/vader%E2%84%A2-trimmer-crunch%E2%84%A2-shaver-bundle"/>
+    <title>Vader™ Trimmer &amp; Crunch™ Shaver Bundle</title>
+    <s:type>Bundles</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/vader_crunchblk_4fa77281-4b69-4556-bbd6-79e3b254bacc.png?v=1766169299"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Bundles<br>
+        <strong>Price: </strong>
+            129.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="5">The ultimate trimmer and shaver set is designed to meet all your trimming and shaving needs. This pairing combines specialized hardware with professional-grade finishing tools to deliver a complete grooming solution.</p>
+<ul data-path-to-node="6">
+<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Vader™ Trimmer:</b> Engineered for surgical precision, this trimmer is perfect for creating sharp lines and detailed fades. It comes with a dedicated charging stand for a clean station and easy access.</p>
+</li>
+<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Crunch™ Foil Shaver:</b> Designed to achieve a buttery-smooth, skin-level finish for balding and cleaning up necklines. This heavy-duty shaver offers the power needed for a professional finish every time.</p>
+</li>
+<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Professional Organization:</b> Both tools include premium charging stands and a full range of accessories, ensuring you have everything needed for a precision-led grooming experience.</p>
+</li>
+</ul>
+<p data-path-to-node="7"><b data-path-to-node="7" data-index-in-node="0">The Professional Edge:</b> Whether you are looking for a clean, irritation-free shave or sharp trims, this duo ensures you have the elite tools required for a flawless finish every time.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245183724</id>
+      <title>Red</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku>ST3778+STF602_RD</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245183724</id>
+      <title>Black</title>
+      <s:price currency="USD">129.99</s:price>
+      <s:sku>ST3778+STF602_BLK</s:sku>
+      <s:grams>1814</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8685355139308</id>
+    <published>2024-10-09T15:31:17-05:00</published>
+    <updated>2024-10-09T15:31:17-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/2spee-bundle"/>
+    <title>2SPEE BUNDLE</title>
+    <s:type>Bundles</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/NEW_BUNDLE_MAIN_IMAGES_SHOPIFY_4.png?v=1766160851"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Bundles<br>
+        <strong>Price: </strong>
+            169.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="6,0"><b data-path-to-node="6,0" data-index-in-node="0">Master every texture with adjustable power.</b></p>
+<p data-path-to-node="6,1">The <b data-path-to-node="6,1" data-index-in-node="4">Elite 2Spee™ Duo</b> is a professional-grade set engineered for the barber who demands precision and total versatility. This high-performance duo features our signature <b data-path-to-node="6,1" data-index-in-node="174">2-speed motor technology</b> and digital status displays, allowing you to switch between high-torque bulk removal and detailed fading work with the touch of a button.</p>
+<ul data-path-to-node="6,2">
+<li>
+<p data-path-to-node="6,2,0,0"><b data-path-to-node="6,2,0,0" data-index-in-node="0">Elite Dual-Speed Control:</b> Both the clipper and trimmer feature powerful 2-speed motors, providing smooth and quiet operation that can be adjusted to match any hair type or style.</p>
+</li>
+<li>
+<p data-path-to-node="6,2,1,0"><b data-path-to-node="6,2,1,0" data-index-in-node="0">Professional Detachable Blades:</b> Designed for effortless cleaning and maintenance, the detachable blade system allows for quick swaps to keep your station running efficiently.</p>
+</li>
+<li>
+<p data-path-to-node="6,2,2,0"><b data-path-to-node="6,2,2,0" data-index-in-node="0">Intelligent Digital Displays:</b> Stay ahead of your shift with integrated LED screens that show your current speed setting and remaining battery life in real-time.</p>
+</li>
+<li>
+<p data-path-to-node="6,2,3,0"><b data-path-to-node="6,2,3,0" data-index-in-node="0">Customized Precision:</b> These reliable, high-performance fading tools are built to handle any style with ease, ensuring professional-quality results every time you pick them up.</p>
+</li>
+</ul>
+<p data-path-to-node="6,3"><b data-path-to-node="6,3" data-index-in-node="0">Note:</b> The specific blade type included depends on the color selected. Please review the technical specifications to see which premium blade comes with your chosen color.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685355139308</id>
+      <title>Black</title>
+      <s:price currency="USD">169.99</s:price>
+      <s:sku>STB280/BLK</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685355139308</id>
+      <title>Gold</title>
+      <s:price currency="USD">169.99</s:price>
+      <s:sku>SBT280/GOLD</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685355139308</id>
+      <title>White</title>
+      <s:price currency="USD">169.99</s:price>
+      <s:sku>sku-50154237100245</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685355139308</id>
+      <title>Red</title>
+      <s:price currency="USD">169.99</s:price>
+      <s:sku>sku-50356524482773</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

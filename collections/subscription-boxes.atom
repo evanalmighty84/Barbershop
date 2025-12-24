@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/subscription-boxes.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2022-04-23T22:13:24-05:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/7611902001388</id>
+    <published>2022-04-23T22:13:24-05:00</published>
+    <updated>2022-04-23T22:13:24-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-box-platinum-subscription"/>
+    <title>Barber Plug Platinum Subscription Box</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/platinumbox.png?v=1690075533"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            79.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<p><strong>Barber Plug Platinum Subscription Box:</strong></p>
+<ul>
+<li><span>(2) Andis Cool Care </span></li>
+<li><span>(1) Barbicide 16fl oz</span></li>
+<li><span>(1) Level 3 Aftershave Cologne</span></li>
+<li><span>(2) Derby Premium 100pk</span></li>
+<li><span>(1) 12 Pk Sanek Neck Strips</span></li>
+<li><span>(1) Level 3 Gloves (any color)</span></li>
+</ul>
+<p><span>Monthly </span><span>Barber Subscription Boxes </span><span>exclusively offered by The </span><span>Barber </span><span>Plug</span><span>.</span> Never worry about needing monthly essentials, we’ve got you covered! Once subscribed you will receive your Barber Plug box every 30 days. This item can also be purchased once without the subscription. <strong>Scents and colors are randomly selected at fulfillment. </strong></p>
+<table>
+<tbody>
+<tr>
+<td>
+<p><strong>Bronze subscription </strong></p>
+<ul>
+<li><span>(1) Andis Cool Care </span></li>
+<li><span>(1) Barbicide 16fl oz <strong><em>or</em></strong> Level 3 Aftershave cologne</span></li>
+<li><span>(1) Dorco prime blades 100pk</span></li>
+<li><span>(1) Level 3 Gloves (any color)</span></li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Silver Subscription </strong></p>
+<ul>
+<li><span>(2) Andis Cool Care </span></li>
+<li><span>(1) Barbicide 16fl oz <strong><em>or</em></strong> Level 3 Aftershave Cologne</span></li>
+<li><span>(1) 6 Pk Sanek Neck Strips</span></li>
+<li><span>(1) Derby Premium 100pk</span></li>
+<li><span>(1) Level 3 Gloves (any color)</span></li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Platinum Subscription </strong></p>
+<ul>
+<li><span>(2) Andis Cool Care </span></li>
+<li><span>(1) Barbicide 16fl oz</span></li>
+<li><span>(1) Level 3 Aftershave Cologne</span></li>
+<li><span>(2) Derby Premium 100pk</span></li>
+<li><span>(1) 12 Pk Sanek Neck Strips</span></li>
+<li><span>(1) Level 3 Gloves (any color)</span></li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+<p class="p1"> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Type_Accessories</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611902001388</id>
+      <title>Small</title>
+      <s:price currency="USD">79.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611902001388</id>
+      <title>Medium</title>
+      <s:price currency="USD">79.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611902001388</id>
+      <title>Large</title>
+      <s:price currency="USD">79.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611902001388</id>
+      <title>X-Large</title>
+      <s:price currency="USD">79.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7611899707628</id>
+    <published>2022-04-23T22:06:27-05:00</published>
+    <updated>2022-04-23T22:06:27-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-box-silver-subscript"/>
+    <title>Barber Plug Box Silver Subscription</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/silverbox1.jpg?v=1690073615"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            56.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<p><strong>Barber Plug Box Silver Subscription </strong></p>
+<ul>
+<li><span>(2) Andis Cool Care </span></li>
+<li><span>(1) Barbicide 16fl oz <strong><em>or</em></strong> Level 3 Aftershave Cologne</span></li>
+<li><span>(1) 6 Pk Sanek Neck Strips</span></li>
+<li><span>(1) Derby Premium 100pk</span></li>
+<li><span>(1) Level 3 Gloves (any color)</span></li>
+</ul>
+<p>Monthly Subscription Boxes exclusively offered by The Barber Plug. Never worry about needing monthly essentials, we’ve got you covered! Once subscribed you will receive your Barber Plug box every 30 days. This item can also be purchased once without the subscription. <br></p>
+<table>
+<tbody>
+<tr>
+<td>
+<p><strong>Bronze subscription </strong></p>
+<ul>
+<li><span>(1) Andis Cool Care </span></li>
+<li><span>(1) Barbicide 16fl oz <strong><em>or</em></strong> Level 3 Aftershave cologne</span></li>
+<li><span>(1) Dorco prime blades 100pk</span></li>
+<li><span>(1) Level 3 Gloves (any color)</span></li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Silver Subscription </strong></p>
+<ul>
+<li><span>(2) Andis Cool Care </span></li>
+<li><span>(1) Barbicide 16fl oz <strong><em>or</em></strong> Level 3 Aftershave Cologne</span></li>
+<li><span>(1) 6 Pk Sanek Neck Strips</span></li>
+<li><span>(1) Derby Premium 100pk</span></li>
+<li><span>(1) Level 3 Gloves (any color)</span></li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Platinum Subscription </strong></p>
+<ul>
+<li><span>(2) Andis Cool Care </span></li>
+<li><span>(1) sassy 16fl oz</span></li>
+<li><span>(1) Level 3 Aftershave Cologne</span></li>
+<li><span>(1) Derby Premium 100pk</span></li>
+<li><span>(1) 12 Pk Sanek Neck Strips</span></li>
+<li><span>(1) Level 3 Gloves (any color)</span></li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+<p class="p1"> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Type_Accessories</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899707628</id>
+      <title>Aftershave / Small</title>
+      <s:price currency="USD">56.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899707628</id>
+      <title>Aftershave / Medium</title>
+      <s:price currency="USD">56.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899707628</id>
+      <title>Aftershave / Large</title>
+      <s:price currency="USD">56.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899707628</id>
+      <title>Aftershave / X-Large</title>
+      <s:price currency="USD">56.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899707628</id>
+      <title>Barbicide / Small</title>
+      <s:price currency="USD">56.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899707628</id>
+      <title>Barbicide / Medium</title>
+      <s:price currency="USD">56.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899707628</id>
+      <title>Barbicide / Large</title>
+      <s:price currency="USD">56.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899707628</id>
+      <title>Barbicide / X-Large</title>
+      <s:price currency="USD">56.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7611899052268</id>
+    <published>2022-04-23T22:03:01-05:00</published>
+    <updated>2022-04-23T22:03:01-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-box-bronze-subscription"/>
+    <title>Barber Plug Bronze Subscription Box</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/BronzeBox1.png?v=1690071826"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            45.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<p><strong>Barber Plug Bronze subscription </strong></p>
+<ul>
+<li><span>(1) Andis Cool Care </span></li>
+<li><span>(1) Barbicide 16fl oz <strong><em>or</em></strong> Level 3 Aftershave cologne</span></li>
+<li><span>(1) Dorco prime blades 100pk</span></li>
+<li><span>(1) Level 3 Gloves (any color)</span></li>
+</ul>
+<p>Monthly Subscription Boxes exclusively offered by The Barber Plug. Never worry about needing monthly essentials, we’ve got you covered! Once subscribed you will receive your Barber Plug box every 30 days. This item can also be purchased once without the subscription. <br></p>
+<table>
+<tbody>
+<tr>
+<td>
+<p><strong>Bronze subscription </strong></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">(1) Andis Cool Care </span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">(1) Barbicide 16fl oz <strong><em>or</em></strong> Level 3 Aftershave cologne</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">(1) Dorco prime blades 100pk</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">(1) Level 3 Gloves (any color)</span></li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Silver Subscription </strong></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">(2) Andis Cool Care </span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">(1) Barbicide 16fl oz <strong><em>or</em></strong> Level 3 Aftershave Cologne</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">(1) 6 Pk Sanek Neck Strips</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">(1) Derby Premium 100pk</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">(1) Level 3 Gloves (any color)</span></li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>
+<p><strong>Platinum Subscription </strong></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">(2) Andis Cool Care </span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">(1) <span data-mce-fragment="1">Barbicide</span> 16fl oz</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">(1) Level 3 Aftershave Cologne</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">(1) Derby Premium 100pk</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">(1) 12 Pk Sanek Neck Strips</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">(1) Level 3 Gloves (any color)</span></li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+<p class="p1"> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Type_Accessories</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899052268</id>
+      <title>Level 3 Aftershave (any scent) / Small</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>91</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899052268</id>
+      <title>Level 3 Aftershave (any scent) / Medium</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>91</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899052268</id>
+      <title>Level 3 Aftershave (any scent) / Large</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>91</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899052268</id>
+      <title>Level 3 Aftershave (any scent) / X-Large</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>91</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899052268</id>
+      <title>Barbicide / Small</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>91</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899052268</id>
+      <title>Barbicide / Medium</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>91</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899052268</id>
+      <title>Barbicide / Large</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>91</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7611899052268</id>
+      <title>Barbicide / X-Large</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>91</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7141192270011</id>
+    <published>2021-09-25T10:11:55-05:00</published>
+    <updated>2021-09-25T10:11:55-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/level-3-barber-combo-shaving-gel-cologne-styling-gel-hair-color-styling-powder"/>
+    <title>Level 3 Subscription Box</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/lv3box.png?v=1690074567"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            65.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1"><span>The </span><span>Level 3 </span><span>Subscription Box is perfect for barbers looking for essential </span><span>products </span><span>and supplies delivered right to their door monthly</span><span>. This comprehensive kit includes 2 clipper sprays, a box of gloves, an aftershave cologne, a shaving gel, a pack of neck strips, and a styling powder. <strong>Scents and colors are randomly selected at fulfillment.</strong></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Combo</s:tag>
+    <s:tag>Type_Combo</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7141192270011</id>
+      <title>Small</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7141192270011</id>
+      <title>Medium</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7141192270011</id>
+      <title>Large</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7141192270011</id>
+      <title>X-Large</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+</feed>

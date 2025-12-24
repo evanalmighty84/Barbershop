@@ -1,0 +1,1210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/accessories.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2025-11-07T13:57:15-06:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/9073346937068</id>
+    <published>2025-11-07T13:57:15-06:00</published>
+    <updated>2025-11-07T13:57:15-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/the-barber-plug-x-blessed-capes-pink-cape"/>
+    <title>The Barber Plug x Blessed Capes Pink Cape</title>
+    <s:type></s:type>
+    <s:vendor>blessedcapes.net</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/D2CA096E-99BE-4CE5-BC73-69B95E48FF02.jpg?v=1762877040"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>blessedcapes.net<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            45.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span class="s1">Designed with the professional barber in mind, Blessed Capes offers a sleek and sophisticated look that will help you stand out from the crowd. The high-quality material ensures that these capes are easy to clean and maintain, so you can keep your workspace looking clean and professional at all times.</span></p>
+</td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>new-in</s:tag>
+    <s:tag>RESTOCK</s:tag>
+    <s:tag>The Blessed Capes Collections (NEW)</s:tag>
+    <s:tag>TRINITY</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9073346937068</id>
+      <title>Default Title</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku>67f5622125e59-1</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/9012811759852</id>
+    <published>2025-09-11T21:50:51-05:00</published>
+    <updated>2025-09-11T21:50:51-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/rolda-after-shave-cologne-sunshine-13-86-oz"/>
+    <title>ROLDA AFTER SHAVE COLOGNE SUNSHINE 13.86 OZ</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-2380.jpg?v=1757645464"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            10.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9012811759852</id>
+      <title>Default Title</title>
+      <s:price currency="USD">10.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/9012811628780</id>
+    <published>2025-09-11T21:49:43-05:00</published>
+    <updated>2025-09-11T21:49:43-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/rolda-after-shave-cologne-sunset-14-54-oz"/>
+    <title>ROLDA AFTER SHAVE COLOGNE SUNSET 14.54 OZ</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-2379.jpg?v=1757645395"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            10.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9012811628780</id>
+      <title>Default Title</title>
+      <s:price currency="USD">10.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/9012810612972</id>
+    <published>2025-09-11T21:45:04-05:00</published>
+    <updated>2025-09-11T21:45:04-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/rolda-after-shave-cologne-r2-14-5-oz"/>
+    <title>ROLDA AFTER SHAVE COLOGNE R2 14.5 OZ</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-2378.jpg?v=1757645115"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            10.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9012810612972</id>
+      <title>Default Title</title>
+      <s:price currency="USD">10.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/9012810449132</id>
+    <published>2025-09-11T21:44:02-05:00</published>
+    <updated>2025-09-11T21:44:02-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/rolda-after-shave-cologne-ocean-drive-14-5-oz"/>
+    <title>ROLDA AFTER SHAVE COLOGNE OCEAN DRIVE 14.5 OZ</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-2377.jpg?v=1757645053"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            10.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9012810449132</id>
+      <title>Default Title</title>
+      <s:price currency="USD">10.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/9012810383596</id>
+    <published>2025-09-11T21:42:12-05:00</published>
+    <updated>2025-09-11T21:42:12-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/rolda-after-shave-cologne-midnight-14-54-oz"/>
+    <title>ROLDA AFTER SHAVE COLOGNE MIDNIGHT 14.54 OZ</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-2376.jpg?v=1757644943"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            10.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9012810383596</id>
+      <title>Default Title</title>
+      <s:price currency="USD">10.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/9012810186988</id>
+    <published>2025-09-11T21:41:54-05:00</published>
+    <updated>2025-09-11T21:41:54-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/rolda-after-shave-cologne-freestyle-14-54-oz"/>
+    <title>ROLDA AFTER SHAVE COLOGNE FREESTYLE 14.54 OZ</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-2375.jpg?v=1757644837"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            10.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9012810186988</id>
+      <title>Default Title</title>
+      <s:price currency="USD">10.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8774105792748</id>
+    <published>2025-08-26T09:32:13-05:00</published>
+    <updated>2025-08-26T09:32:13-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/i-love-being-a-barber-cape"/>
+    <title>I Love Being A Barber Cape</title>
+    <s:type></s:type>
+    <s:vendor>officialilovebeingabarber</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-8100.jpg?v=1737059603"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>officialilovebeingabarber<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            24.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-mce-fragment="1"><strong data-mce-fragment="1">PRO CAPE:<span data-mce-fragment="1"> </span></strong>Extended neck and back coverage to accommodate both large and small neck sizes. Bright and vibrant colors.</p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">Light weight &amp; breathable</strong><span data-mce-fragment="1"> </span>to help keep your customers cool.</p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">Sublimated all-over design</strong><span data-mce-fragment="1"> </span>that won't crack or fade like screen printed capes.</p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">Bold trim</strong><span data-mce-fragment="1"> </span>that enhances the design and adds just the right amount of weight to help keep the cutting cape from unwanted movement over your clients.</p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1">Extreme Coverage (59"x68") </strong><span data-mce-fragment="1">for your clients, to help keep cut hair and hair products off of your clients.</span> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>officialilovebeingabarber</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8774105792748</id>
+      <title>Default Title</title>
+      <s:price currency="USD">24.99</s:price>
+      <s:sku>25</s:sku>
+      <s:grams>181</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982599631084</id>
+    <published>2025-08-07T14:24:53-05:00</published>
+    <updated>2025-08-07T14:24:53-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/premium-barber-cape-3-packs"/>
+    <title>Premium Barber Cape - 3 Packs</title>
+    <s:type>Barber Accessories</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/shopify_main_pictures_11_10df63fc-6886-41ad-9417-22e849d19c20.png?v=1754594692"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Barber Accessories<br>
+        <strong>Price: </strong>
+            45.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong data-start="71" data-end="185">Upgrade your shop with our Master Packs of premium barber capes — now available in multiple exclusive designs.</strong> Made from high-quality waterproof polyester, these capes are built to last through daily use. Each cape features a convenient hook-style closure for a secure, adjustable fit. Whether you're stocking up or outfitting multiple stations, our Master Packs offer unbeatable value for any modern barbershop.</p>
+<p> </p>
+<p> </p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982599631084</id>
+      <title>Master Pack 1</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku>CAPE/3+4+5</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982599631084</id>
+      <title>Master Pack 2</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku>CAPE 6+7+8</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982585114860</id>
+    <published>2025-08-07T14:12:22-05:00</published>
+    <updated>2025-08-07T14:12:22-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/black-6-pound-weighted-cape"/>
+    <title>Black 6-Pound Weighted Cape</title>
+    <s:type></s:type>
+    <s:vendor>The Weighted Cape</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/DISCOUNTCODE2.png?v=1754593943"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Weighted Cape<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            64.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<meta charset="utf-8">
+<ul>
+<ul>
+<li><strong>SPEND $75 OR MORE FOR FREE SHIPPING.</strong></li>
+<li><span style="color: #ff2a00;"><strong>Ships in 3-5 business days </strong></span></li>
+<li>Includes a premium cape and a 6<strong> pound weighted pad</strong>.</li>
+</ul>
+</ul>
+<meta charset="utf-8">
+<ul>
+<ul>
+<li><span style="color: #ff2a00;"><strong>USE "WEIGHTED15" discount code at checkout.</strong></span></li>
+<li>The added <strong>weight can help keep clients relaxed</strong> and calm. </li>
+<li>Can provides soothing sensory input.</li>
+<li>Perfect for adults of any size or gender. </li>
+<li>Elastic collar with<strong> buttons </strong>for custom snug fit.</li>
+<li>Premium , polyester fabric is light and extremely <strong>breathable for a COOLING effect. </strong>
+</li>
+</ul>
+</ul>
+<meta charset="utf-8">
+<ul>
+<li>
+</li>
+<li>Extended back and leg coverage for extra protection. 67L X 60W</li>
+<li>Machine washable. Warm or cold temps to wash and dry. (take weighted pad out)</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>The Weighted Cape</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982585114860</id>
+      <title>Default Title</title>
+      <s:price currency="USD">64.95</s:price>
+      <s:sku>ADULT-FULL-006-BLK</s:sku>
+      <s:grams>2858</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982585082092</id>
+    <published>2025-08-07T14:12:21-05:00</published>
+    <updated>2025-08-07T14:12:21-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/kids-black-3-pound-weighted-cape-back-order"/>
+    <title>Kids Black 3 Pound Weighted Cape (Back Order)</title>
+    <s:type></s:type>
+    <s:vendor>The Weighted Cape</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Kids_3lbs_af5faf11-a4a8-4cdb-a3e1-f3db54b3b74d.png?v=1754594035"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Weighted Cape<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            49.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<ul>
+<li><span style="color: #ff2a00;"><b>Ships in 3-5 business days</b></span></li>
+<li><strong>Perfect for kids 8 or OLDER. <meta charset="utf-8">Or 60lbs and heavier. (5% of body weight)</strong></li>
+<li><strong>Consult with caregiver or OT's before usage. Closely monitors kids reaction to added weight. </strong></li>
+<li>Includes a kids black premium cape and <strong>3 pound weighted pad. </strong>
+</li>
+<li>The added <strong>weight helps keep kids relaxed </strong>and calm.</li>
+<li>Can provide soothing<strong> sensory input </strong>for kids on the spectrum.<meta charset="utf-8">
+</li>
+<li>Elastic collar with<strong> snap on buttons</strong> for custom snug fit.</li>
+<li>Premium , polyester fabric is light and extremely <strong>breathable for a COOLING effect. </strong>
+</li>
+<li>Extended back and leg coverage for extra protection. 52L x 36W</li>
+<li>Machine washable. Warm or cold temps to wash and dry. (take weighted pad out).</li>
+</ul>
+<p><img src="https://cdn.shopify.com/s/files/1/0699/3261/3875/files/Screenshot_2025-07-10_at_7.51.43_AM.png?v=1752151928" alt=""></p>
+<ul>
+<li><img alt="" src="https://cdn.shopify.com/s/files/1/0699/3261/3875/files/IMG_7344.jpg?v=1725256265"></li>
+</ul>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>The Weighted Cape</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982585082092</id>
+      <title>Default Title</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>KIDS-FULL-003-BLK</s:sku>
+      <s:grams>1497</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982585049324</id>
+    <published>2025-08-07T14:12:21-05:00</published>
+    <updated>2025-08-07T14:12:21-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/kids-black-1-5-pound-weighted-cape-back-order"/>
+    <title>Kids Black 1.5 Pound Weighted Cape</title>
+    <s:type></s:type>
+    <s:vendor>The Weighted Cape</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/kids24oz_0128c9c5-fbd4-4320-b0cb-8e18c724215c.png?v=1754594025"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Weighted Cape<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            47.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<ul>
+<li><strong style="font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"><span style="color: #000000;">SPEND $75 MINIMUM FOR <span style="color: #ff2a00;">FREE SHIPPING</span></span></strong></li>
+<li><strong style="color: #ff2a00; font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;">Perfect for KIDS 3 - 8 years old.  Or kids 30lbs - 60lbs <span style="color: #000000;">(5% of body weight)</span></strong></li>
+<li><strong style="color: #ff2a00; font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"><span style="color: #000000;">Consult with caregivers or OT's before use. Closely monitor kids reaction to weight.</span></strong></li>
+<li>
+<strong>Includes</strong> a kids black premium cape and a <strong>1.5 pound weighted pad. </strong>
+</li>
+<li>You can also purchase the <a href="https://theweightedcape.com/products/kids-black-3-pound-cape?pr_prod_strat=e5_desc&amp;pr_rec_id=0ab457338&amp;pr_rec_pid=8890920304883&amp;pr_ref_pid=8890920141043&amp;pr_seq=uniform">3 pound</a> weighted capes  available for bigger kids.</li>
+<li>Can be therapeutic and <strong>provide the right sensory input</strong> for neurodiverse kids. </li>
+<li>Elastic collar with<strong> buttons </strong>for custom snug fit.</li>
+<li>Premium , polyester fabric is light and extremely <strong>breathable for a COOLING effect. </strong>
+</li>
+<li>Extended back and leg coverage for extra protection. 52L X 36W</li>
+<li>Machine washable. Warm or cold temps to wash and dry. (take weighted pad out)</li>
+</ul>
+<p><img alt="" src="https://cdn.shopify.com/s/files/1/0699/3261/3875/files/Screenshot_2025-07-10_at_7.51.43_AM.png?v=1752151928"></p>
+<div style="overflow: hidden; position: relative;">
+<br>
+<div style="position: absolute; bottom: 10px; left: 0; right: 0; margin-left: auto; margin-right: auto; color: #000; text-align: center;">
+<div style="overflow: auto; position: absolute; height: 0pt; width: 0pt;">Generated by onl</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>The Weighted Cape</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982585049324</id>
+      <title>Default Title</title>
+      <s:price currency="USD">47.99</s:price>
+      <s:sku>KIDS-FULL-O15-BLK</s:sku>
+      <s:grams>907</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982585016556</id>
+    <published>2025-08-07T14:12:21-05:00</published>
+    <updated>2025-08-07T14:12:21-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/black-4-pound-weighted-cape-back-order"/>
+    <title>Black 4-Pound Weighted Cape</title>
+    <s:type></s:type>
+    <s:vendor>The Weighted Cape</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/DISCOUNTCODE.png?v=1754593943"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Weighted Cape<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            59.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><br></p>
+<ul>
+<li style="color: rgb(255, 42, 0);"><span style="color: rgb(255, 42, 0);"><strong>SPEND $75 MINIMUM FOR FREE SHIPPING!</strong></span></li>
+<li><strong style="color: rgb(255, 42, 0);">USE "WEIGHTED15" discount code at checkout.</strong></li>
+<li style="color: rgb(0, 0, 0);"><span style="color: rgb(0, 0, 0);"><strong>Ships in 3-5 business days. </strong></span></li>
+<li>Includes an <strong>ADULT</strong> premium cape and a <strong>4 pound weighted pad.</strong>
+</li>
+<li><strong>Designed For teenagers/adults</strong></li>
+<li>The added <strong>weight helps keep clients relaxed</strong> and calm.</li>
+<li>Provides soothing sensory input for individuals on the spectrum.</li>
+<li>Elastic collar with <strong>hooks and buttons</strong> for custom snug fit.</li>
+<li>Premium polyester fabric is light and extremely <strong>breathable for a COOLING effect.</strong>
+</li>
+<li>Extended back and leg coverage for extra protection. 67L X 60W</li>
+<li>Machine washable. Warm or cold temps to wash and dry. (Take weighted pad out before washing.)</li>
+</ul>
+<!-- Embedded YouTube Video -->
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"><iframe src="https://www.youtube.com/embed/kFXj6Zav6jo" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe></div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>The Weighted Cape</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982585016556</id>
+      <title>Default Title</title>
+      <s:price currency="USD">59.95</s:price>
+      <s:sku>ADLT-FULL-004-BLK</s:sku>
+      <s:grams>1950</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982583869676</id>
+    <published>2025-08-07T14:11:31-05:00</published>
+    <updated>2025-08-07T14:11:31-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/green-smoke-pro-cape"/>
+    <title>Green Smoke PRO Cape</title>
+    <s:type>Cutting Cape</s:type>
+    <s:vendor>Illuzien</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/SMOKEGREENCAPEFULLVIEWELASTIC_666d6a09-dfde-4c1b-80b7-4b2e48a177bb.jpg?v=1754593890"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Illuzien<br>
+        <strong>Type: </strong>Cutting Cape<br>
+        <strong>Price: </strong>
+            49.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><br>Our premium PRO Barber Cape is engineered for comfort and protection to give your clients the high-end experience they deserve.</p>
+<p> </p>
+<p>Offered with your choice of an elastic or snap neckline.</p>
+<p>_____________________________________________________________</p>
+<p> </p>
+<p><strong>Light weight &amp; Breathable</strong><span> </span>to help keep your clientele cool.</p>
+<p><strong>Sublimated Design</strong><span> </span>that won't crack or fade like screen printed capes.</p>
+<p><strong>Bold Trim</strong><span> </span>that enhances the design and adds weight to prevent unwanted movement.</p>
+<p><strong></strong><span><strong>Moisture &amp; Hair Repellent</strong> to maintain their highest quality for a long time.</span><span></span></p>
+<p><span><img src="https://cdn.shopify.com/s/files/1/2167/2237/files/SIZE-CHART-PRO-CAPE_1024x1024.png?v=1703109806" alt=""></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Illuzien</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982583869676</id>
+      <title>ELASTIC</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-SMOKE GREEN-ELASTIC</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982583869676</id>
+      <title>SNAP</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-SMOKE GREEN-SNAP</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982583181548</id>
+    <published>2025-08-07T14:11:31-05:00</published>
+    <updated>2025-08-07T14:11:31-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/espresso-gradient-pro-cape"/>
+    <title>Espresso Gradient PRO Cape</title>
+    <s:type>Cutting Cape</s:type>
+    <s:vendor>Illuzien</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/ESPRESSOGRADIENTCAPEFULLVIEWELASTIC.jpg?v=1755731716"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Illuzien<br>
+        <strong>Type: </strong>Cutting Cape<br>
+        <strong>Price: </strong>
+            49.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><br>Our premium PRO Barber Cape is engineered for comfort and protection to give your clients the high-end experience they deserve.</p>
+<p> </p>
+<p>Offered with your choice of an elastic or snap neckline.</p>
+<p>_____________________________________________________________</p>
+<p> </p>
+<p><strong>Light weight &amp; Breathable</strong><span> </span>to help keep your clientele cool.</p>
+<p><strong>Sublimated Design</strong><span> </span>that won't crack or fade like screen printed capes.</p>
+<p><strong>Bold Trim</strong><span> </span>that enhances the design and adds weight to prevent unwanted movement.</p>
+<p><strong></strong><span><strong>Moisture &amp; Hair Repellent</strong> to maintain their highest quality for a long time.</span><span></span></p>
+<p><span><img src="https://cdn.shopify.com/s/files/1/2167/2237/files/SIZE-CHART-PRO-CAPE_1024x1024.png?v=1703109806" alt=""></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Illuzien</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982583181548</id>
+      <title>ELASTIC</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-GRADIENT ESPRESSO-ELASTIC</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982583181548</id>
+      <title>SNAP</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-GRADIENT ESPRESSO-SNAP</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982584492268</id>
+    <published>2025-08-07T14:11:30-05:00</published>
+    <updated>2025-08-07T14:11:30-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/100-bill-pro-cape-1"/>
+    <title>$100 Bill PRO Cape</title>
+    <s:type>Cutting Cape</s:type>
+    <s:vendor>Illuzien</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/100BLUEFULLVIEW.jpg?v=1754593890"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Illuzien<br>
+        <strong>Type: </strong>Cutting Cape<br>
+        <strong>Price: </strong>
+            49.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><br>Our premium PRO Barber Cape is engineered for comfort and protection to give your clients the high-end experience they deserve.</p>
+<p> </p>
+<p>Offered with your choice of an elastic or snap neckline.</p>
+<p>Want to add your own touch? &gt;&gt;&gt; CUSTOMIZE IT <a href="https://illuzien.com/products/custom-cash-only-pro-cape?_pos=2&amp;_sid=058211321&amp;_ss=r"><strong>HERE!</strong></a> &lt;&lt;&lt;</p>
+<p>_____________________________________________________________</p>
+<p> </p>
+<p><strong>Light weight &amp; Breathable</strong><span> </span>to help keep your clientele cool.</p>
+<p><strong>Sublimated Design</strong><span> </span>that won't crack or fade like screen printed capes.</p>
+<p><strong>Bold Trim</strong><span> </span>that enhances the design and adds weight to prevent unwanted movement.</p>
+<p><strong></strong><span><strong>Moisture &amp; Hair Repellent</strong> to maintain their highest quality for a long time.</span><span></span></p>
+<p><span><img src="https://cdn.shopify.com/s/files/1/2167/2237/files/SIZE-CHART-PRO-CAPE_1024x1024.png?v=1703109806" alt=""></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Illuzien</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982584492268</id>
+      <title>ELASTIC</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-100 BLUE-ELASTIC</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982584492268</id>
+      <title>SNAP</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-100 BLUE-SNAP</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982583935212</id>
+    <published>2025-08-07T14:11:30-05:00</published>
+    <updated>2025-08-07T14:11:30-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/vista-melted-check-pro-cape"/>
+    <title>Vista Melted Check PRO Cape</title>
+    <s:type>Cutting Cape</s:type>
+    <s:vendor>Illuzien</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/MELTEDCHECKVISTAFULLVIEWELASTIC.jpg?v=1754593890"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Illuzien<br>
+        <strong>Type: </strong>Cutting Cape<br>
+        <strong>Price: </strong>
+            49.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><br>Our premium PRO Barber Cape is engineered for comfort and protection to give your clients the high-end experience they deserve.</p>
+<p> </p>
+<p>Offered with your choice of an elastic or snap neckline.</p>
+<p>_____________________________________________________________</p>
+<p> </p>
+<p><strong>Light weight &amp; Breathable</strong><span> </span>to help keep your clientele cool.</p>
+<p><strong>Sublimated Design</strong><span> </span>that won't crack or fade like screen printed capes.</p>
+<p><strong>Bold Trim</strong><span> </span>that enhances the design and adds weight to prevent unwanted movement.</p>
+<p><strong></strong><span><strong>Moisture &amp; Hair Repellent</strong> to maintain their highest quality for a long time.</span><span></span></p>
+<p><span><img src="https://cdn.shopify.com/s/files/1/2167/2237/files/SIZE-CHART-PRO-CAPE_1024x1024.png?v=1703109806" alt=""></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Illuzien</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982583935212</id>
+      <title>ELASTIC</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-MELTED CHECK VISTA-ELASTIC</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982583935212</id>
+      <title>SNAP</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-MELTED CHECK VISTA-SNAP</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982583607532</id>
+    <published>2025-08-07T14:11:30-05:00</published>
+    <updated>2025-08-07T14:11:30-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/blue-heaven-yots-pro-cape"/>
+    <title>Blue Heaven YOTS PRO Cape</title>
+    <s:type>Cutting Cape</s:type>
+    <s:vendor>Illuzien</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/YOTSBLUEHEAVENFULLVIEWELASTIC.jpg?v=1754593890"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Illuzien<br>
+        <strong>Type: </strong>Cutting Cape<br>
+        <strong>Price: </strong>
+            49.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><br>Our premium PRO Barber Cape is engineered for comfort and protection to give your clients the high-end experience they deserve.</p>
+<p> </p>
+<p>Offered with your choice of an elastic or snap neckline.</p>
+<p>_____________________________________________________________</p>
+<p> </p>
+<p><strong>Light weight &amp; Breathable</strong><span> </span>to help keep your clientele cool.</p>
+<p><strong>Sublimated Design</strong><span> </span>that won't crack or fade like screen printed capes.</p>
+<p><strong>Bold Trim</strong><span> </span>that enhances the design and adds weight to prevent unwanted movement.</p>
+<p><strong></strong><span><strong>Moisture &amp; Hair Repellent</strong> to maintain their highest quality for a long time.</span><span></span></p>
+<p><span><img src="https://cdn.shopify.com/s/files/1/2167/2237/files/SIZE-CHART-PRO-CAPE_1024x1024.png?v=1703109806" alt=""></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Illuzien</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982583607532</id>
+      <title>ELASTIC</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-YOTS BLUE HEAVEN-ELASTIC</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982583607532</id>
+      <title>SNAP</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-YOTS BLUE HEAVEN-SNAP</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982583050476</id>
+    <published>2025-08-07T14:11:30-05:00</published>
+    <updated>2025-08-07T14:11:30-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/msg-liberty-island-pro-cape"/>
+    <title>MSG Liberty Island PRO Cape</title>
+    <s:type>Cutting Cape</s:type>
+    <s:vendor>Illuzien</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/LIBERTYMSGFULLVIEWELASTIC.jpg?v=1755731714"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Illuzien<br>
+        <strong>Type: </strong>Cutting Cape<br>
+        <strong>Price: </strong>
+            49.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><br>Our premium PRO Barber Cape is engineered for comfort and protection to give your clients the high-end experience they deserve.</p>
+<p> </p>
+<p>Offered with your choice of an elastic or snap neckline.</p>
+<p>_____________________________________________________________</p>
+<p> </p>
+<p><strong>Light weight &amp; Breathable</strong><span> </span>to help keep your clientele cool.</p>
+<p><strong>Sublimated Design</strong><span> </span>that won't crack or fade like screen printed capes.</p>
+<p><strong>Bold Trim</strong><span> </span>that enhances the design and adds weight to prevent unwanted movement.</p>
+<p><strong></strong><span><strong>Moisture &amp; Hair Repellent</strong> to maintain their highest quality for a long time.</span><span></span></p>
+<p><span><img src="https://cdn.shopify.com/s/files/1/2167/2237/files/SIZE-CHART-PRO-CAPE_1024x1024.png?v=1703109806" alt=""></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Illuzien</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982583050476</id>
+      <title>ELASTIC</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-LIBERTY MSG-ELASTIC</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982583050476</id>
+      <title>SNAP</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-LIBERTY MSG-SNAP</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982583836908</id>
+    <published>2025-08-07T14:11:29-05:00</published>
+    <updated>2025-08-07T14:11:29-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/kids-8-bit-candy-hearts-pro-cape"/>
+    <title>KIDS 8 Bit Candy Hearts PRO Cape</title>
+    <s:type>Cutting Cape</s:type>
+    <s:vendor>Illuzien</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/KIDS-8BITCANDY-HEARTS_e3ffb746-b350-4536-b4d1-d29d14a0412e.jpg?v=1754593890"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Illuzien<br>
+        <strong>Type: </strong>Cutting Cape<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-pm-slice="1 1 []">Our premium PRO KIDS capes are engineered for protection, with playful designs to keep your younger clients excited and comfortable during their experience. <strong></strong></p>
+<p data-pm-slice="1 1 []"> </p>
+<p data-pm-slice="1 1 []">Offered with an elastic neckline. </p>
+<p>_____________________________________________________________</p>
+<p> </p>
+<p><strong>Light weight &amp; Breathable</strong><span> </span>to help keep your clientele cool.</p>
+<p><strong>Sublimated Design</strong><span> </span>that won't crack or fade like screen printed capes.</p>
+<p><strong>Bold Trim</strong><span> </span>that enhances the design and adds weight to prevent unwanted movement.</p>
+<p><strong></strong><span><strong>Moisture &amp; Hair Repellent</strong> to maintain their highest quality for a long time.</span></p>
+<p><span><img src="https://cdn.shopify.com/s/files/1/2167/2237/files/SIZE-CHART-KIDS-CAPE.png?v=1727285842" alt=""></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Illuzien</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982583836908</id>
+      <title>KIDS 8 Bit Candy Hearts</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>KIDS PRO-8 BIT CANDY HEARTS</s:sku>
+      <s:grams>312</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982584459500</id>
+    <published>2025-08-07T14:11:28-05:00</published>
+    <updated>2025-08-07T14:11:28-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/kids-cuban-link-pro-cape"/>
+    <title>KIDS Cuban Link PRO Cape</title>
+    <s:type>Cutting Cape</s:type>
+    <s:vendor>Illuzien</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/KIDS-CUBAN-PRODUCT.jpg?v=1755731639"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Illuzien<br>
+        <strong>Type: </strong>Cutting Cape<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-pm-slice="1 1 []">Our premium PRO KIDS capes are engineered for protection, with playful designs to keep your younger clients excited and comfortable during their experience. <strong></strong></p>
+<p data-pm-slice="1 1 []"> </p>
+<p data-pm-slice="1 1 []">Offered with an elastic neckline. </p>
+<p>_____________________________________________________________</p>
+<p> </p>
+<p><strong>Light weight &amp; Breathable</strong><span> </span>to help keep your clientele cool.</p>
+<p><strong>Sublimated Design</strong><span> </span>that won't crack or fade like screen printed capes.</p>
+<p><strong>Bold Trim</strong><span> </span>that enhances the design and adds weight to prevent unwanted movement.</p>
+<p><strong></strong><span><strong>Moisture &amp; Hair Repellent</strong> to maintain their highest quality for a long time.</span></p>
+<p><span><img src="https://cdn.shopify.com/s/files/1/2167/2237/files/SIZE-CHART-KIDS-CAPE.png?v=1727285842" alt=""></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Illuzien</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982584459500</id>
+      <title>CUBAN LINK</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>KIDS PRO-CUBAN LINK</s:sku>
+      <s:grams>312</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982584426732</id>
+    <published>2025-08-07T14:11:28-05:00</published>
+    <updated>2025-08-07T14:11:28-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/kids-skeleton-pro-cape"/>
+    <title>KIDS Skeleton PRO Cape</title>
+    <s:type>Cutting Cape</s:type>
+    <s:vendor>Illuzien</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/KIDS-SKELETON-PRODUCT.jpg?v=1755731643"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Illuzien<br>
+        <strong>Type: </strong>Cutting Cape<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-pm-slice="1 1 []">Our premium PRO KIDS capes are engineered for protection, with playful designs to keep your younger clients excited and comfortable during their experience. <strong></strong></p>
+<p data-pm-slice="1 1 []"> </p>
+<p data-pm-slice="1 1 []">Offered with an elastic neckline. </p>
+<p>_____________________________________________________________</p>
+<p> </p>
+<p><strong>Light weight &amp; Breathable</strong><span> </span>to help keep your clientele cool.</p>
+<p><strong>Sublimated Design</strong><span> </span>that won't crack or fade like screen printed capes.</p>
+<p><strong>Bold Trim</strong><span> </span>that enhances the design and adds weight to prevent unwanted movement.</p>
+<p><strong></strong><span><strong>Moisture &amp; Hair Repellent</strong> to maintain their highest quality for a long time.</span></p>
+<p><span><img src="https://cdn.shopify.com/s/files/1/2167/2237/files/SIZE-CHART-KIDS-CAPE.png?v=1727285842" alt=""></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Illuzien</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982584426732</id>
+      <title>SKELETON</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>KIDS PRO-SKELETON v2</s:sku>
+      <s:grams>312</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982584393964</id>
+    <published>2025-08-07T14:11:28-05:00</published>
+    <updated>2025-08-07T14:11:28-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/kids-camo-black-pro-cape"/>
+    <title>KIDS Camo Black PRO Cape</title>
+    <s:type>Cutting Cape</s:type>
+    <s:vendor>Illuzien</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/KIDS-BLACK-CAMO-PRODUCT.jpg?v=1754593889"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Illuzien<br>
+        <strong>Type: </strong>Cutting Cape<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-pm-slice="1 1 []">Our premium PRO KIDS capes are engineered for protection, with playful designs to keep your younger clients excited and comfortable during their experience. <strong></strong></p>
+<p data-pm-slice="1 1 []"> </p>
+<p data-pm-slice="1 1 []">Offered with an elastic neckline. </p>
+<p>_____________________________________________________________</p>
+<p> </p>
+<p><strong>Light weight &amp; Breathable</strong><span> </span>to help keep your clientele cool.</p>
+<p><strong>Sublimated Design</strong><span> </span>that won't crack or fade like screen printed capes.</p>
+<p><strong>Bold Trim</strong><span> </span>that enhances the design and adds weight to prevent unwanted movement.</p>
+<p><strong></strong><span><strong>Moisture &amp; Hair Repellent</strong> to maintain their highest quality for a long time.</span></p>
+<p><span><img src="https://cdn.shopify.com/s/files/1/2167/2237/files/SIZE-CHART-KIDS-CAPE.png?v=1727285842" alt=""></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Illuzien</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982584393964</id>
+      <title>CAMO BLACK</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>KIDS PRO-CAMO BLACK</s:sku>
+      <s:grams>312</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982583771372</id>
+    <published>2025-08-07T14:11:28-05:00</published>
+    <updated>2025-08-07T14:11:28-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/avocado-melted-check-pro-cape"/>
+    <title>Avocado Melted Check PRO Cape</title>
+    <s:type>Cutting Cape</s:type>
+    <s:vendor>Illuzien</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/MELTEDCHECKAVOCADOFULLVIEWELASTIC.jpg?v=1754593888"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Illuzien<br>
+        <strong>Type: </strong>Cutting Cape<br>
+        <strong>Price: </strong>
+            49.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><br>Our premium PRO Barber Cape is engineered for comfort and protection to give your clients the high-end experience they deserve.</p>
+<p> </p>
+<p>Offered with your choice of an elastic or snap neckline.</p>
+<p>_____________________________________________________________</p>
+<p> </p>
+<p><strong>Light weight &amp; Breathable</strong><span> </span>to help keep your clientele cool.</p>
+<p><strong>Sublimated Design</strong><span> </span>that won't crack or fade like screen printed capes.</p>
+<p><strong>Bold Trim</strong><span> </span>that enhances the design and adds weight to prevent unwanted movement.</p>
+<p><strong></strong><span><strong>Moisture &amp; Hair Repellent</strong> to maintain their highest quality for a long time.</span><span></span></p>
+<p><span><img src="https://cdn.shopify.com/s/files/1/2167/2237/files/SIZE-CHART-PRO-CAPE_1024x1024.png?v=1703109806" alt=""></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Illuzien</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982583771372</id>
+      <title>ELASTIC</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-MELTED CHECK AVOCADO-ELASTIC</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982583771372</id>
+      <title>SNAP</title>
+      <s:price currency="USD">49.99</s:price>
+      <s:sku>CAPE-MELTED CHECK AVOCADO-SNAP</s:sku>
+      <s:grams>352</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982583345388</id>
+    <published>2025-08-07T14:11:28-05:00</published>
+    <updated>2025-08-07T14:11:28-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/kids-plaid-tan-pro-cape"/>
+    <title>KIDS Plaid Tan PRO Cape</title>
+    <s:type>Cutting Cape</s:type>
+    <s:vendor>Illuzien</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/KIDS-PLAID-TAN-PRODUCT.jpg?v=1754593889"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Illuzien<br>
+        <strong>Type: </strong>Cutting Cape<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-pm-slice="1 1 []">Our premium PRO KIDS capes are engineered for protection, with playful designs to keep your younger clients excited and comfortable during their experience. <strong></strong></p>
+<p data-pm-slice="1 1 []"> </p>
+<p data-pm-slice="1 1 []">Offered with an elastic neckline. </p>
+<p>_____________________________________________________________</p>
+<p> </p>
+<p><strong>Light weight &amp; Breathable</strong><span> </span>to help keep your clientele cool.</p>
+<p><strong>Sublimated Design</strong><span> </span>that won't crack or fade like screen printed capes.</p>
+<p><strong>Bold Trim</strong><span> </span>that enhances the design and adds weight to prevent unwanted movement.</p>
+<p><strong></strong><span><strong>Moisture &amp; Hair Repellent</strong> to maintain their highest quality for a long time.</span></p>
+<p><span><img src="https://cdn.shopify.com/s/files/1/2167/2237/files/SIZE-CHART-KIDS-CAPE.png?v=1727285842" alt=""></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Illuzien</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982583345388</id>
+      <title>PLAID TAN</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>KIDS PRO-PLAID TAN</s:sku>
+      <s:grams>312</s:grams>
+    </s:variant>
+  </entry>
+</feed>

@@ -1,0 +1,1193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/razor-blades-razor-blade-holders.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2025-11-18T12:49:50-06:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/9085200204012</id>
+    <published>2025-11-18T12:49:50-06:00</published>
+    <updated>2025-11-18T12:49:50-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/cocco-digital-gap%E2%84%A2-graphene-f1-clipper-blade"/>
+    <title>Cocco Digital Gap™ Graphene F1 Clipper Blade</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-0734.webp?v=1763491735"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            50.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>new-in</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9085200204012</id>
+      <title>Default Title</title>
+      <s:price currency="USD">50.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982599762156</id>
+    <published>2025-08-07T14:24:53-05:00</published>
+    <updated>2025-08-07T14:24:53-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/replacement-taper-blade-for-recharge-clipper"/>
+    <title>Replacement Taper Blade For Recharge Clipper</title>
+    <s:type>Clipper Replacements</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/CBT22_d51d93b9-1f99-4d34-b05b-f90a77704ef8.png?v=1759353972"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Clipper Replacements<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Engineered with a durable DLC (Diamond-Like Carbon) coating, this blade is made specifically for the <a href="https://supremetrimmer.com/products/recharge-%E2%9A%A1%EF%B8%8F-clipper">Recharge Clipper</a>. It offers exceptional resistance to rust and wear, even in high-moisture environments. The coating also reduces heat buildup during use, allowing for a smoother, cooler cut. Designed for accuracy and reliability, it delivers pro-level performance every time.</p>
+<div class="">
+<h4 class="a-box-inner">
+<strong><span style="color: #b48c40;"></span></strong><br>
+</h4>
+<br>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982599762156</id>
+      <title>Default Title</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>CBT22</s:sku>
+      <s:grams>43</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982599729388</id>
+    <published>2025-08-07T14:24:53-05:00</published>
+    <updated>2025-08-07T14:24:53-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/replacement-fade-blade-for-recharge-clipper"/>
+    <title>Replacement Fade Blade For Recharge Clipper</title>
+    <s:type>Clipper Replacements</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/CBF19.png?v=1754594693"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Clipper Replacements<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Engineered with a durable DLC (Diamond-Like Carbon) coating, this blade is made specifically for the <a href="https://supremetrimmer.com/products/recharge-%E2%9A%A1%EF%B8%8F-clipper">Recharge Clipper</a>. It offers exceptional resistance to rust and wear, even in high-moisture environments. The coating also reduces heat buildup during use, allowing for a smoother, cooler cut. Designed for accuracy and reliability, it delivers pro-level performance every time.</p>
+<div class="">
+<h4 class="a-box-inner">
+<strong><span style="color: #b48c40;"></span></strong><br>
+</h4>
+<br>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982599729388</id>
+      <title>Default Title</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>CBF19</s:sku>
+      <s:grams>43</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8982599663852</id>
+    <published>2025-08-07T14:24:53-05:00</published>
+    <updated>2025-08-07T14:24:53-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/replacement-taper-blade-for-darkstar72-clipper"/>
+    <title>Replacement Taper Blade For DarkStar72 Clipper</title>
+    <s:type>Clipper Replacements</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/CBT24.png?v=1759354034"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Clipper Replacements<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Crafted with a <strong data-start="15" data-end="52">DLC (Diamond-Like Carbon) coating</strong>, This blade is for the <strong data-start="82" data-end="104"><a href="https://supremetrimmer.com/products/darkstar72">DarkStar</a> Clipper</strong> offers superior anti-rust protection, ensuring long-lasting performance even in humid conditions. The DLC coating also helps prevent overheating, providing a smooth and comfortable cutting experience. Designed for precision and consistency, delivers <strong data-start="372" data-end="414">professional-quality results with ease</strong>.</p>
+<div class="">
+<h4 class="a-box-inner">
+<strong><span style="color: #b48c40;"></span></strong><br>
+</h4>
+<br>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8982599663852</id>
+      <title>Default Title</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>CBT24</s:sku>
+      <s:grams>43</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8725734162668</id>
+    <published>2025-06-05T22:05:01-05:00</published>
+    <updated>2025-06-05T22:05:01-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/psycho-graphene-blade-with-krunch-cutter-by-tpob-usa"/>
+    <title>PSYCHO Graphene Blade with KRUNCH cutter by TPOB</title>
+    <s:type></s:type>
+    <s:vendor>TPOB USA</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/1_df9601b1-2e54-4acf-b1a0-2f76d68667d2.jpg?v=1732482662"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>TPOB USA<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            32.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong><em>Fulfilled by our friends at TPOB USA</em></strong></p><p><strong>Contains:</strong></p>
+<ul>
+<li><span>PSYCHO Graphene 6.9 DLC Blade</span></li>
+<li>Twisted Tooth Krunchy Cutting Blade</li>
+<li>Cam Follow</li>
+<li>Spring</li>
+<li>Metal Blade Saddle</li>
+</ul>
+<p><strong>Features:</strong></p>
+<ul>
+<li>90 Rockwell Hardness</li>
+<li>Graphite Coating</li>
+<li>1.5mm deep teeth</li>
+<li>Twisted cutting blade goes through hair smoother than anything on the market</li>
+</ul>
+<p><em>"This is the blade for anybody who wants their trimmer to sound sizzling like they are frying chicken."</em></p>
+<p><span>Fits - Troll Trimmers &amp; X Trimmers</span></p>
+<p><span>And also Compatible with fx series trimmers from BBYLISS</span><span></span></p>
+<p><strong><span><span style="color: #ff2a00;">TPOB </span>accept no responsibility for any damage done to equipment during fitting of blades</span></strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Carro Brands Product</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8725734162668</id>
+      <title>Default Title</title>
+      <s:price currency="USD">32.95</s:price>
+      <s:sku>carro-65921707</s:sku>
+      <s:grams>798</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8932993106156</id>
+    <published>2025-06-03T10:22:32-05:00</published>
+    <updated>2025-06-03T10:22:32-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/stylecraft-rebel-super-torque-modular-cordless-clipper-w-echo-blade-king-saladeen-limited-edition"/>
+    <title>StyleCraft Rebel Super-Torque Modular Cordless Clipper w/ Echo Blade - King Saladeen Limited Edition</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/89762351-D224-4C9E-910B-453334E2DCCC.jpg?v=1749625018"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            199.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>Introducing the </span>limited-edition StyleCraft Pro Rebel Clipper<span> featuring the electrifying designs of </span>King Saladeen<span> and the game-changing </span>Echo Blade.</p>
+<p>King Saladeen is a contemporary American artist known for his vibrant, abstract, and graffiti-inspired work that blends street art with fine art. Hailing from West Philadelphia, he gained prominence through his "Money Bear" character, a tribute to his late best friend JP, symbolizing motivation and financial empowerment. Saladeen's art often features bold colors, energetic lines, and messages of positivity, resilience, and creativity. His work has been showcased in galleries and major collaborations with brands like Jordan, Topps, and Champs Sports, establishing him as a leading figure in the urban art scene.</p>
+<p><span>With more power than ever before, this Rebel Clipper has a super-torque rotary motor with 7,200 rpms yet still has low noise and low vibration. It boasts a 3-hour cordless run-time, lithium-ion battery plug-in charging stand is included for another power option, and is micro-USB rechargeable to take on the go.</span></p>
+<p><span>The Rebel has 3 colorful body modifications making it super easy to change out to suit your personal style.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8932993106156</id>
+      <title>Default Title</title>
+      <s:price currency="USD">199.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8920947753196</id>
+    <published>2025-05-29T15:09:48-05:00</published>
+    <updated>2025-05-29T15:09:48-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/razor-blade-1"/>
+    <title>Razor Blade</title>
+    <s:type></s:type>
+    <s:vendor>PinStop</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/C2DB6704-B5B6-427A-A230-AF1E994878F8.jpg?v=1748549389"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>PinStop<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            14.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Pink</strong></p>
+<p><span>Moving handle</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>PinStop</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8920947753196</id>
+      <title>Default Title</title>
+      <s:price currency="USD">14.99</s:price>
+      <s:sku>sku-49662470979867</s:sku>
+      <s:grams>14</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8920947392748</id>
+    <published>2025-05-29T15:09:48-05:00</published>
+    <updated>2025-05-29T15:09:48-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/razor-blade"/>
+    <title>Razor Blade</title>
+    <s:type></s:type>
+    <s:vendor>PinStop</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/7F7FEA96-7ADC-45B8-BA52-4D71A7E178FE.jpg?v=1748549389"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>PinStop<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            14.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Orange</p>
+<p>Moving handle</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>PinStop</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8920947392748</id>
+      <title>Default Title</title>
+      <s:price currency="USD">14.99</s:price>
+      <s:sku>sku-49558736044315</s:sku>
+      <s:grams>14</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8920946278636</id>
+    <published>2025-05-29T15:09:26-05:00</published>
+    <updated>2025-05-29T15:09:26-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/replacement-blade-for-darkstar72-clipper"/>
+    <title>Replacement Blade For DarkStar72 Clipper</title>
+    <s:type>Clipper Replacements</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/CBF21_43d841e3-3e24-47be-a8a6-b69ac570539d.png?v=1759354204"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Clipper Replacements<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Crafted with a <strong data-end="52" data-start="15">DLC (Diamond-Like Carbon) coating</strong>, This blade is for the DarkStar<strong data-end="104" data-start="82"> Clipper</strong> offers superior anti-rust protection, ensuring long-lasting performance even in humid conditions. The DLC coating also helps prevent overheating, providing a smooth and comfortable cutting experience. Designed for precision and consistency, delivers <strong data-end="414" data-start="372">professional-quality results with ease</strong>.</p>
+<div class="">
+<h4 class="a-box-inner">
+<strong><span style="color: #b48c40;"></span></strong><br>
+</h4>
+<br>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8920946278636</id>
+      <title>Default Title</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>CBF21</s:sku>
+      <s:grams>43</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8869963497708</id>
+    <published>2025-04-09T11:04:49-05:00</published>
+    <updated>2025-04-09T11:04:49-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/wedge-blade"/>
+    <title>Wedge Blade</title>
+    <s:type></s:type>
+    <s:vendor>B-WAY</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Disenosintitulo_3.png?v=1744214705"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>B-WAY<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            34.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>GRAPHITE WEDGE-TYPE FIXED BLADE SET AND STANDARD STEEL AND GRAPHITE MOVING BLADE</span></p>
+<p>Compatible with all B-WAY machines</p>
+<p>Compatible with Babyliss PRO FX870, FX825, FXF880, FX810, FX673</p>
+<p>Babyliss PRO is a registered brand of Babyliss</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8869963497708</id>
+      <title>Default Title</title>
+      <s:price currency="USD">34.99</s:price>
+      <s:sku>BW6RWDG</s:sku>
+      <s:grams>91</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8869963268332</id>
+    <published>2025-04-09T11:04:40-05:00</published>
+    <updated>2025-04-09T11:04:40-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/std-gold-blades"/>
+    <title>STD Gold Blades</title>
+    <s:type></s:type>
+    <s:vendor>B-WAY</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/sTANDARD-GOLD.jpg?v=1744214693"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>B-WAY<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            6.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul>
+<li><span>High-Performance Replacement Blades: the adjustable clippers blade is made of stainless steel (440C + 5CR15) which is more wear-resistant. It can't only work effectively but also provide better results and maintain sharpness for a long time.</span></li>
+<li><span>Precision Adjustable 2-hole Blades Set: The hair trimmer blade set includes a fixed blade and a movable blade, both of which are designed with 2 holes (0,5 to 2,5mm) </span></li>
+<li><span>These are designed to fit with Wahl professional Clippers: Wahl Super Taper, Super Taper II, Taper 2000, Pro Basic, Icon, 5-Star Senior, Magic Clip.</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8869963268332</id>
+      <title>Default Title</title>
+      <s:price currency="USD">6.00</s:price>
+      <s:sku>combourbsplit</s:sku>
+      <s:grams>120</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8869963104492</id>
+    <published>2025-04-09T11:04:35-05:00</published>
+    <updated>2025-04-09T11:04:35-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/ceramic-t-blade"/>
+    <title>Ceramic T-Blade</title>
+    <s:type></s:type>
+    <s:vendor>B-WAY</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/ceramic-tblade.jpg?v=1744214689"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>B-WAY<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            6.50
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul>
+<li><span>Perform substantially cooler than steel blades the low heat transfer and friction index of our ceramic blade allows your clipper to keep cutting up to 70% cooler than a steel blade.</span></li>
+<li><span>The Close-cutting T-blade heat is resistant for a cooler and more comfortable smooth cutting.</span></li>
+<li><span>They have 32 teeth and are available in white, black, or gold.</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8869963104492</id>
+      <title>Negro</title>
+      <s:price currency="USD">6.50</s:price>
+      <s:sku>67f699945cb60</s:sku>
+      <s:grams>12</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8869963104492</id>
+      <title>Blanco</title>
+      <s:price currency="USD">6.50</s:price>
+      <s:sku>BW6TWZW</s:sku>
+      <s:grams>12</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8869963104492</id>
+      <title>Dorado</title>
+      <s:price currency="USD">6.50</s:price>
+      <s:sku>67f6999379efe</s:sku>
+      <s:grams>12</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8814044971244</id>
+    <published>2025-02-28T01:29:37-06:00</published>
+    <updated>2025-02-28T01:29:37-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/stylecraft-echo-dlc-blade-dlc-shallow-2-0-cutter-sc544b"/>
+    <title>StyleCraft ECHO DLC Blade + DLC Shallow 2.0 Cutter (SC544B)</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-9693.jpg?v=1740727802"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            59.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="card__header" data-mce-fragment="1">
+<h2 class="card__title heading h3" data-mce-fragment="1">StyleCraft Black Diamond DLC Fusion Fixed FAPER Clipper Replacement Blade (SCFFBDB)</h2>
+</div>
+<div class="card__section" data-mce-fragment="1">
+<div class="rte text--pull" data-mce-fragment="1">
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">Features:</strong></span></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Capability: fits most Gamma+ &amp; StyleCraft Clippers</li>
+<li data-mce-fragment="1">Highest quality black diamond carbon blade stays cooler, rust-free and sharper longer</li>
+<li data-mce-fragment="1">Enhanced cutting performance with super sharp tips</li>
+<li data-mce-fragment="1">Fewer blade changes after daily use are more convenient, time saving &amp; preferred by pros</li>
+<li data-mce-fragment="1">Best performance with slim design allows for faster blade movement</li>
+</ul>
+<p data-mce-fragment="1"><strong data-mce-fragment="1"><span data-mce-fragment="1">When to change your blade:</span></strong></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Depending on your daily use, every 1 to 4 months for maximum performance</li>
+</ul>
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">Best Storage for clippers:</strong></span></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Do not wrap cord around clipper, hang from hook and use blade cover lid</li>
+</ul>
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">How to clean your blade:</strong></span></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">Gently brush with maintenance kit brush to clear debris</li>
+<li data-mce-fragment="1">Spray blades with disinfectant (optional)</li>
+<li data-mce-fragment="1">Oil clipper</li>
+<li data-mce-fragment="1">Wipe clean with a dry cloth and use blade cover for storage</li>
+</ul>
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">Easy installation:</strong></span></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">This replaces the small moving cutter blade.</li>
+<li data-mce-fragment="1">Simply unscrew the two screws on the clipper</li>
+<li data-mce-fragment="1">Gently remove the old blade</li>
+<li data-mce-fragment="1">Replace with this one</li>
+<li data-mce-fragment="1">Reinstall screws into machine</li>
+<li data-mce-fragment="1">Make sure blades are aligned properly before turning on</li>
+</ul>
+<p data-mce-fragment="1">Engineered &amp; designed in Italy, ships from USA</p>
+<p data-mce-fragment="1"><strong data-mce-fragment="1"><span data-mce-fragment="1">Includes:</span></strong></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">1 DLC Fusion Blade</li>
+</ul>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8814044971244</id>
+      <title>Default Title</title>
+      <s:price currency="USD">59.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8725734064364</id>
+    <published>2024-11-24T15:33:26-06:00</published>
+    <updated>2024-11-24T15:33:26-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/xo-graphene-blade-by-tpob-usa"/>
+    <title>XO Graphene Blade by TPOB</title>
+    <s:type></s:type>
+    <s:vendor>TPOB USA</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/1_41c13a17-a65e-4417-a3a0-d9da43e99b10.jpg?v=1732482658"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>TPOB USA<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            34.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong><em>Fulfilled by our friends at TPOB USA</em></strong></p><ul class="a-unordered-list a-vertical a-spacing-mini"></ul>
+<p> </p>
+<p><strong>Features:</strong></p>
+<ul>
+<li><span> XO Graphite Blade with DEEP slime tooth moving blade </span></li>
+<li>Combining the fade and taper technologies</li>
+<li>
+<span>Diamond Carbon Blades DEEP CHUNKY moving blade </span>stays cooler, rust-free, and sharper longer</li>
+<li>Enhanced cutting experience with super sharp tips</li>
+<li>Best performance with slim design allows for faster blade movement</li>
+<li>
+<meta charset="utf-8">
+<p>Includes: 1 Graphene Fusion fixed blade 1 Graphene deep tooth chunky cutting blade 1 spring 1 cam follower<br></p>
+</li>
+</ul>
+<p> </p>
+<p><strong>Compatibility:</strong></p>
+<ul>
+<li><span class="a-list-item"><span>Suitable for X and XO series</span></span></li>
+</ul>
+<p> </p>
+<p><strong><span>Please note cam follower is for the  X and XO series</span></strong></p>
+<p><span><br><strong><span style="color: rgb(255, 42, 0);">TPOB</span> accept no responsibility for any damage done to equipment during fitting of blades</strong></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Carro Brands Product</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8725734064364</id>
+      <title>Default Title</title>
+      <s:price currency="USD">34.95</s:price>
+      <s:sku>carro-65921706</s:sku>
+      <s:grams>798</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8725733966060</id>
+    <published>2024-11-24T15:33:25-06:00</published>
+    <updated>2024-11-24T15:33:25-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/tpob-play-xo-blade-by-tpob"/>
+    <title>TPOB PLAY XO BLADE by TPOB</title>
+    <s:type></s:type>
+    <s:vendor>TPOB USA</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/1_d30abe59-405b-4745-826d-da7362573cd1.jpg?v=1732482654"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>TPOB USA<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            34.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong><em>Fulfilled by our friends at TPOB USA</em></strong></p><p><strong>Features:</strong></p>
+<ul>
+<li>Combining the fade and taper technologies</li>
+<li>Combination XO Fusion Blade </li>
+<li>Metal Molded Blade with Oil Reservoirs blade stays cooler, rust-free, and sharper longer</li>
+<li>Enhanced cutting experience with super sharp tips</li>
+<li>Best performance with slim design allows for faster blade movement</li>
+<li>Includes: 1 Metal Molded Fusion fixed blade , 1 Ceramic Carbon cutting blade, 1 blade setter tool</li>
+</ul>
+<style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<p><span><br><strong><span style="color: rgb(255, 42, 0);">TPOB</span> accept no responsibility for any damage done to equipment during fitting of blades</strong></span></p>
+<p><!----></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Carro Brands Product</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8725733966060</id>
+      <title>Default Title</title>
+      <s:price currency="USD">34.95</s:price>
+      <s:sku>carro-65921703</s:sku>
+      <s:grams>798</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8725732622572</id>
+    <published>2024-11-24T15:33:25-06:00</published>
+    <updated>2024-11-24T15:33:25-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/xo-dlc-blade-by-tpob-usa"/>
+    <title>XO DLC BLADE by TPOB</title>
+    <s:type></s:type>
+    <s:vendor>TPOB USA</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/XODLCBLADE_591339b1-3118-47f0-afeb-4e978e9821b4.jpg?v=1732482623"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>TPOB USA<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            29.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong><em>Fulfilled by our friends at TPOB USA</em></strong></p><p><strong>Features:</strong></p>
+<ul>
+<li>Combining the fade and taper technologies</li>
+<li>Combination XO Fusion Blade </li>
+<li>Black Diamond Carbon blade stays cooler, rust-free, and sharper longer</li>
+<li>Enhanced cutting experience with super sharp tips</li>
+<li>Best performance with slim design allows for faster blade movement</li>
+<li>Includes: 1 DLC Fusion fixed blade 1 DLC deep tooth cutting blade 1 spring 1 cam follower<br>
+</li>
+</ul>
+<p>FITS - Fixed blade fits all TPOB Clippers, Moving Blade for Slime,Candy, Reaper, Yeti </p>
+<p><span><br><strong><span style="color: rgb(255, 42, 0);">TPOB</span> accept no responsibility for any damage done to equipment during fitting of blades</strong></span></p>
+<style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Carro Brands Product</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8725732622572</id>
+      <title>Default Title</title>
+      <s:price currency="USD">29.95</s:price>
+      <s:sku>carro-65921695</s:sku>
+      <s:grams>798</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8725734293740</id>
+    <published>2024-11-24T15:33:24-06:00</published>
+    <updated>2024-11-24T15:33:24-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/play-chunk-blade-by-tpob"/>
+    <title>PLAY CHUNK Blade by TPOB</title>
+    <s:type></s:type>
+    <s:vendor>TPOB USA</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/Screenshot2024-11-12at05.09.38.png?v=1732482666"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>TPOB USA<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            44.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong><em>Fulfilled by our friends at TPOB USA</em></strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Carro Brands Product</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8725734293740</id>
+      <title>Default Title</title>
+      <s:price currency="USD">44.95</s:price>
+      <s:sku>carro-65921708</s:sku>
+      <s:grams>798</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8725732229356</id>
+    <published>2024-11-24T15:33:23-06:00</published>
+    <updated>2024-11-24T15:33:23-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/dlc-blade-for-ghost-x-trimmer-by-tpob"/>
+    <title>DLC Blade for GHOST X Trimmer by TPOB</title>
+    <s:type></s:type>
+    <s:vendor>TPOB USA</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/1.jpg?v=1732482608"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>TPOB USA<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            29.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong><em>Fulfilled by our friends at TPOB USA</em></strong></p><p>  Replacement blade for <span style="color: rgb(255, 42, 0);"><strong>TPOB</strong></span> GHOST trimmers<span><strong><span style="color: rgb(255, 42, 0);"></span></strong></span></p>
+<style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<p><span><strong><span style="color: rgb(255, 42, 0);">TPOB </span>accept no responsibility for any damage done to equipment during fitting of blades</strong></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Carro Brands Product</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8725732229356</id>
+      <title>Default Title</title>
+      <s:price currency="USD">29.95</s:price>
+      <s:sku>carro-65921691</s:sku>
+      <s:grams>798</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8719678210284</id>
+    <published>2024-11-19T16:20:34-06:00</published>
+    <updated>2024-11-19T16:20:34-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/shear-blade-master"/>
+    <title>Shear &amp; Blade Master</title>
+    <s:type></s:type>
+    <s:vendor>PinStop</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/130449D6-0467-430A-B54A-69DD0DEF6DA2.jpg?v=1752017433"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>PinStop<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            12.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>PinStop</s:tag>
+    <s:tag>Shopify Collective</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8719678210284</id>
+      <title>Default Title</title>
+      <s:price currency="USD">12.95</s:price>
+      <s:sku>sku-49624981766427</s:sku>
+      <s:grams>14</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8693012201708</id>
+    <published>2024-10-21T14:16:45-05:00</published>
+    <updated>2024-10-21T14:16:45-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/dlc-taper-blade-for-vader-clipper"/>
+    <title>DLC Taper Blade For Vader Clipper</title>
+    <s:type>Clipper Replacements</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/CBT828_37d00aaa-212a-4b36-ae78-3180bd7c0188.png?v=1759354094"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Clipper Replacements<br>
+        <strong>Price: </strong>
+            26.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Crafted with <strong>DLC (Diamond-Like Carbon)</strong> coating, this blade offers superior <strong>anti-rust</strong> properties, ensuring long-lasting performance even in humid environments. The DLC coating also helps <strong>prevent overheating</strong>, providing a comfortable, efficient experience every time. Designed for smooth, consistent cuts, this <strong>taper blade</strong> delivers <strong>professional-quality results</strong> with ease for the <a href="https://supremetrimmer.com/products/vader-clipper?_pos=3&amp;_sid=7bc6d66a2&amp;_ss=r">STC5098 Vader Clipper</a>. </p>
+<div class="">
+<h4 class="a-box-inner">
+<strong><span style="color: #b48c40;"></span></strong><br>
+</h4>
+<br>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8693012201708</id>
+      <title>Default Title</title>
+      <s:price currency="USD">26.00</s:price>
+      <s:sku>CBT828</s:sku>
+      <s:grams>43</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8693012070636</id>
+    <published>2024-10-21T14:16:45-05:00</published>
+    <updated>2024-10-21T14:16:45-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/detachable-trimmer-blade-tb34d"/>
+    <title>Detachable Trimmer Blade- TB34D</title>
+    <s:type>Trimmer Replacements</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/TB34D.png?v=1753818419"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Trimmer Replacements<br>
+        <strong>Price: </strong>
+            19.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-start="129" data-end="356">Take your cuts to the next level with the <strong data-start="171" data-end="208">TB34D Deep Tooth Detachable Blade</strong> for your 2SPEE Trimmer. Featuring a durable titanium coating, this blade stays sharp through heavy use and delivers clean, precise cuts every time.</p>
+<p data-start="358" data-end="629">The deep tooth design is built to handle all hair types and lengths with smooth, snag-free performance—perfect for fading and cutting through bulk. Plus, the detachable blade system makes swapping and cleaning fast and easy, keeping you sharp and efficient on the chair.</p>
+<p data-start="631" data-end="725">Built tough for barbers who demand precision, durability, and effortless control in every cut.</p>
+<p>This replacement blades are designed to fit your <a href="https://supremetrimmer.com/products/2spee-trimmer">2SPEE Trimmer</a> perfectly, ensuring your tool stays in top condition for <strong>long-lasting performance</strong>.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8693012070636</id>
+      <title>Default Title</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku>TB34D</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8693012234476</id>
+    <published>2024-10-21T14:15:59-05:00</published>
+    <updated>2024-10-21T14:15:59-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/recharge-replacement-blade"/>
+    <title>Recharge Replacement Blade</title>
+    <s:type>Trimmer Replacements</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/TB540_04d28512-952a-4bcd-a95d-e2ffce6bff10.png?v=1759352175"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Trimmer Replacements<br>
+        <strong>Price: </strong>
+            29.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul></ul>
+<p data-start="92" data-end="238">Upgrade your Recharge Trimmer with our Deep Tooth Replacement Blade — engineered for efficient, precise cutting across all hair types and lengths.</p>
+<p data-start="240" data-end="495">The extended tooth design allows for smoother feed and better control, making it ideal for both bulk removal and detailed work. Whether you're shaping beards, lining up edges, or trimming longer hair, this blade delivers clean results with minimal effort.</p>
+<p data-start="497" data-end="638" data-is-last-node="" data-is-only-node="">Easy to install and built for consistent performance, the Deep Tooth Blade is a must-have for barbers who demand versatility and reliability.</p>
+<p><strong>Compatible with the <a href="https://supremetrimmer.com/products/t-shaper-recharge">Recharge Trimmer</a>. </strong></p>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8693012234476</id>
+      <title>Default Title</title>
+      <s:price currency="USD">29.99</s:price>
+      <s:sku>TB540</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8693011972332</id>
+    <published>2024-10-21T14:15:59-05:00</published>
+    <updated>2024-10-21T14:15:59-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/steel-fade-blade-for-clippers"/>
+    <title>Steel Fade Blade For Clippers</title>
+    <s:type>Clipper Replacements</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/CBF424BLK.png?v=1759354151"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Clipper Replacements<br>
+        <strong>Price: </strong>
+            25.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Effortless Precision, Every Time.</strong></p>
+<p>Upgrade your clipper with our <strong>stainless steel replacement blade</strong>, designed for <strong>sharp, precise fades</strong> and <strong>seamless blending</strong>. Built for <strong>durability and reliability</strong>, this blade fits most traditional clippers and ensures <strong>smooth transitions</strong> between hair lengths for a <strong>professional finish</strong>.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8693011972332</id>
+      <title>Black</title>
+      <s:price currency="USD">25.00</s:price>
+      <s:sku>CBF424/BLK</s:sku>
+      <s:grams>43</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8693011972332</id>
+      <title>Gold</title>
+      <s:price currency="USD">25.00</s:price>
+      <s:sku>CBF424/GLD</s:sku>
+      <s:grams>43</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8693011972332</id>
+      <title>Silver</title>
+      <s:price currency="USD">25.00</s:price>
+      <s:sku>CBF424/S</s:sku>
+      <s:grams>43</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8693012005100</id>
+    <published>2024-10-21T14:15:58-05:00</published>
+    <updated>2024-10-21T14:15:58-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/t-shaper-trimmer-replacement-stainless-steel-or-dlc-blades"/>
+    <title>T Shaper Trimmer Replacement Stainless Steel or DLC Blade&apos;s</title>
+    <s:type>Trimmer Replacements</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/TB52_e481aca0-53fa-4344-94dd-53baef0b4079.png?v=1759352273"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Trimmer Replacements<br>
+        <strong>Price: </strong>
+            14.99 - 16.00
+            <a href="https://thebarberplug.com/products/t-shaper-trimmer-replacement-stainless-steel-or-dlc-blades">(5 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="">
+<div class="a-box-inner">
+<p><strong>Replacement Blades for T-Shaper Trimmers</strong></p>
+<p>Choose from <strong>three distinct blade styles</strong> to suit your specific grooming needs:</p>
+<ul>
+<li>
+<strong>Stainless Steel T-Blade (TB531)</strong>: Perfect for <strong>sharp lines</strong> and <strong>clean cuts</strong>.</li>
+<li>
+<strong>Standard Stainless Steel Blade (52100)</strong>: Your go-to option for <strong>everyday reliability</strong>.</li>
+<li>
+<strong>DLC Blade (TB52)</strong>: Known for <strong>exceptional durability</strong> and <strong>smooth cutting</strong>.</li>
+</ul>
+<p>These blades are <strong>compatible with <a href="https://supremetrimmer.com/collections/t-shaper-trimmers">T-Shaper Trimmers</a>,</strong> ensuring you have the <strong>right tool for every job</strong>!</p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8693012005100</id>
+      <title>TBD52 / Black</title>
+      <s:price currency="USD">16.00</s:price>
+      <s:sku>TBD52</s:sku>
+      <s:grams>43</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8693012005100</id>
+      <title>TB531 / Gold</title>
+      <s:price currency="USD">14.99</s:price>
+      <s:sku>TB531_GLD</s:sku>
+      <s:grams>43</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8693012005100</id>
+      <title>TB531 / Silver</title>
+      <s:price currency="USD">14.99</s:price>
+      <s:sku>TB531_SLVR</s:sku>
+      <s:grams>43</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8693012005100</id>
+      <title>52100 / Gold</title>
+      <s:price currency="USD">14.99</s:price>
+      <s:sku>52100G</s:sku>
+      <s:grams>43</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8693012005100</id>
+      <title>52100 / Silver</title>
+      <s:price currency="USD">14.99</s:price>
+      <s:sku>52100S</s:sku>
+      <s:grams>43</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8693011939564</id>
+    <published>2024-10-21T14:15:58-05:00</published>
+    <updated>2024-10-21T14:15:58-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/ceramic-taper-blade-for-clippers"/>
+    <title>Ceramic Taper Blade For Clippers</title>
+    <s:type>Clipper Replacements</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/CBT818BLK.png?v=1755638575"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Clipper Replacements<br>
+        <strong>Price: </strong>
+            25.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Ceramic Taper Blade provides smooth, precise cuts with exceptional durability, outlasting steel blades. Designed to glide effortlessly through hair, it ensures a snag-free experience. Compatible with most clippers, it's ideal for fades, detailing, and bulk trimming, delivering a flawless professional finish every time.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8693011939564</id>
+      <title>Black</title>
+      <s:price currency="USD">25.00</s:price>
+      <s:sku>CBT818B</s:sku>
+      <s:grams>43</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8693011939564</id>
+      <title>Gold</title>
+      <s:price currency="USD">25.00</s:price>
+      <s:sku>CBT818G</s:sku>
+      <s:grams>283</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8693011939564</id>
+      <title>Silver</title>
+      <s:price currency="USD">25.00</s:price>
+      <s:sku>CBT818S</s:sku>
+      <s:grams>43</s:grams>
+    </s:variant>
+  </entry>
+</feed>

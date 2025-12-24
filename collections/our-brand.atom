@@ -1,0 +1,1519 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/our-brand.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2025-11-07T13:57:15-06:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/9073346937068</id>
+    <published>2025-11-07T13:57:15-06:00</published>
+    <updated>2025-11-07T13:57:15-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/the-barber-plug-x-blessed-capes-pink-cape"/>
+    <title>The Barber Plug x Blessed Capes Pink Cape</title>
+    <s:type></s:type>
+    <s:vendor>blessedcapes.net</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/D2CA096E-99BE-4CE5-BC73-69B95E48FF02.jpg?v=1762877040"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>blessedcapes.net<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            45.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span class="s1">Designed with the professional barber in mind, Blessed Capes offers a sleek and sophisticated look that will help you stand out from the crowd. The high-quality material ensures that these capes are easy to clean and maintain, so you can keep your workspace looking clean and professional at all times.</span></p>
+</td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>new-in</s:tag>
+    <s:tag>RESTOCK</s:tag>
+    <s:tag>The Blessed Capes Collections (NEW)</s:tag>
+    <s:tag>TRINITY</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9073346937068</id>
+      <title>Default Title</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku>67f5622125e59-1</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7858626953452</id>
+    <published>2025-11-03T16:46:31-06:00</published>
+    <updated>2025-11-03T16:46:31-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-clipper-brush"/>
+    <title>Barber Plug Clipper Brush</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/products/bpbrush.png?v=1673026485"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<ul class="a-unordered-list a-vertical a-spacing-mini" data-mce-fragment="1">
+<li data-mce-fragment="1"><span class="a-list-item" data-mce-fragment="1">Multi-functional brush: can be used as a beard brush or for cleaning blade of hair clipper, suitable for both barber and personal household use, and mini size is suitable for home use as well as travel use</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7858626953452</id>
+      <title>Default Title</title>
+      <s:price currency="USD">2.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>6</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/9010162761964</id>
+    <published>2025-09-08T22:03:35-05:00</published>
+    <updated>2025-09-08T22:03:35-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-super-charged-mini-after-shave-sprayer-pre-order"/>
+    <title>Barber Plug Micro Aftershave Sprayer (Pre Order)</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-2314.png?v=1757386796"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            39.95
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/9010162761964</id>
+      <title>Default Title</title>
+      <s:price currency="USD">39.95</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8963391914220</id>
+    <published>2025-07-10T16:09:33-05:00</published>
+    <updated>2025-07-10T16:09:33-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/5-tint-semi-permanent-enhancement-dye-combo-pack"/>
+    <title>5% Tint Semi-Permanent Enhancement Dye Combo Pack</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-2679.png?v=1752181791"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>No gimmicks. No shortcuts. Just real results.</span></p>
+<p><span>5% TINT was developed with barbers in mind—crafted for performance, not empty promises.</span></p>
+<p><span>No mixing. No shaking. No unnecessary steps.</span></p>
+<p><span>This formula is rub-proof, sweat-proof, and water-resistant. Designed for lasting, natural-looking results that both barbers and clients can rely on.</span></p>
+<p><span>Key features:</span></p>
+<ul>
+<li><span>Long-lasting, vibrant color</span></li>
+<li><span>Natural matte finish</span></li>
+<li><span>Ready-to-use, no dilution needed</span></li>
+<li><span>Compatible with both cordless and corded airbrush systems</span></li>
+</ul>
+<p>If you’re serious about your craft, it’s time to upgrade your color enhancement.</p>
+<p><span>Includes: (2) 4oz bottle of Barber Plug 5% Tint Semi-Permanent Enhancement</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8963391914220</id>
+      <title>Black</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8963391914220</id>
+      <title>Brown</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8963391914220</id>
+      <title>Mixed Pack</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8963377594604</id>
+    <published>2025-07-10T15:55:48-05:00</published>
+    <updated>2025-07-10T15:55:48-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-5-tint-semi-permanent-enhancement-dye"/>
+    <title>5% Tint Semi-Permanent Enhancement Dye</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/08E0A8B5-C90B-4AAC-8023-12F1E07ED1E6.png?v=1752180930"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            36.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>No gimmicks. No shortcuts. Just real results.</span></p>
+<p><span>5% TINT was developed with barbers in mind—crafted for performance, not empty promises.</span></p>
+<p><span>No mixing. No shaking. No unnecessary steps.</span></p>
+<p><span>This formula is rub-proof, sweat-proof, and water-resistant. Designed for lasting, natural-looking results that both barbers and clients can rely on.</span></p>
+<p><span>Key features:</span></p>
+<ul>
+<li><span>Long-lasting, vibrant color</span></li>
+<li><span>Natural matte finish</span></li>
+<li><span>Ready-to-use, no dilution needed</span></li>
+<li><span>Compatible with both cordless and corded airbrush systems</span></li>
+</ul>
+<p>If you’re serious about your craft, it’s time to upgrade your color enhancement.</p>
+<p><span>Includes: (1) 4oz bottle of Barber Plug 5% Tint Semi-Permanent Enhancement</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8963377594604</id>
+      <title>Black</title>
+      <s:price currency="USD">36.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8963377594604</id>
+      <title>Brown</title>
+      <s:price currency="USD">36.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8868819042540</id>
+    <published>2025-04-08T16:31:15-05:00</published>
+    <updated>2025-04-08T16:31:15-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/the-barber-plug-x-blessed-capes-gravity-blue"/>
+    <title>The Barber Plug x Blessed Capes “Gravity” Blue</title>
+    <s:type></s:type>
+    <s:vendor>blessedcapes.net</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/the-barber-plug-1-scaled.jpg?v=1744147888"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>blessedcapes.net<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            45.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span class="s1">Designed with the professional barber in mind, Blessed Capes offers a sleek and sophisticated look that will help you stand out from the crowd. The high-quality material ensures that these capes are easy to clean and maintain, so you can keep your workspace looking clean and professional at all times.</span></p>
+</td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>RESTOCK</s:tag>
+    <s:tag>The Blessed Capes Collections (NEW)</s:tag>
+    <s:tag>TRINITY</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8868819042540</id>
+      <title>Default Title</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku>67f5622125e59-1-1-1-1-1</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8868818944236</id>
+    <published>2025-04-08T16:31:05-05:00</published>
+    <updated>2025-04-08T16:31:05-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/the-barber-plug-x-blessed-capes-mocha-brown"/>
+    <title>The Barber Plug x Blessed Capes “Mocha” Brown</title>
+    <s:type></s:type>
+    <s:vendor>blessedcapes.net</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/the-barber-plug-4-scaled.jpg?v=1744147879"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>blessedcapes.net<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            45.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span class="s1">Designed with the professional barber in mind, Blessed Capes offers a sleek and sophisticated look that will help you stand out from the crowd. The high-quality material ensures that these capes are easy to clean and maintain, so you can keep your workspace looking clean and professional at all times.</span></p>
+</td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>RESTOCK</s:tag>
+    <s:tag>The Blessed Capes Collections (NEW)</s:tag>
+    <s:tag>TRINITY</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8868818944236</id>
+      <title>Default Title</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku>67f5622125e59-1-1-1-1</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8868818714860</id>
+    <published>2025-04-08T16:30:51-05:00</published>
+    <updated>2025-04-08T16:30:51-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/the-barber-plug-x-blessed-capes-eclipse-red"/>
+    <title>The Barber Plug x Blessed Capes &quot;Eclipse&quot; Red</title>
+    <s:type></s:type>
+    <s:vendor>blessedcapes.net</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/the-barber-plug-2-scaled.jpg?v=1744147869"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>blessedcapes.net<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            45.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span class="s1">Designed with the professional barber in mind, Blessed Capes offers a sleek and sophisticated look that will help you stand out from the crowd. The high-quality material ensures that these capes are easy to clean and maintain, so you can keep your workspace looking clean and professional at all times.</span></p>
+</td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>RESTOCK</s:tag>
+    <s:tag>The Blessed Capes Collections (NEW)</s:tag>
+    <s:tag>TRINITY</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8868818714860</id>
+      <title>Default Title</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku>67f5622125e59-1-1-1</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8868818551020</id>
+    <published>2025-04-08T16:30:41-05:00</published>
+    <updated>2025-04-08T16:30:41-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/the-barber-plug-x-blessed-capes-asteroid-black"/>
+    <title>The Barber Plug x Blessed Capes &quot;Asteroid&quot; Black</title>
+    <s:type></s:type>
+    <s:vendor>blessedcapes.net</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/the-barber-plug-5-scaled.jpg?v=1744147855"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>blessedcapes.net<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            45.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span class="s1">Designed with the professional barber in mind, Blessed Capes offers a sleek and sophisticated look that will help you stand out from the crowd. The high-quality material ensures that these capes are easy to clean and maintain, so you can keep your workspace looking clean and professional at all times.</span></p>
+</td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>RESTOCK</s:tag>
+    <s:tag>The Blessed Capes Collections (NEW)</s:tag>
+    <s:tag>TRINITY</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8868818551020</id>
+      <title>Default Title</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku>67f5622125e59-1-1</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8868818419948</id>
+    <published>2025-04-08T16:30:28-05:00</published>
+    <updated>2025-04-08T16:30:28-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/the-barber-plug-x-blessed-capes-pure-white"/>
+    <title>The Barber Plug x Blessed Capes &quot;Pure&quot; white</title>
+    <s:type></s:type>
+    <s:vendor>blessedcapes.net</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/the-barber-plug-3-scaled.jpg?v=1744147841"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>blessedcapes.net<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            45.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span class="s1">Designed with the professional barber in mind, Blessed Capes offers a sleek and sophisticated look that will help you stand out from the crowd. The high-quality material ensures that these capes are easy to clean and maintain, so you can keep your workspace looking clean and professional at all times.</span></p>
+</td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>RESTOCK</s:tag>
+    <s:tag>The Blessed Capes Collections (NEW)</s:tag>
+    <s:tag>TRINITY</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8868818419948</id>
+      <title>Default Title</title>
+      <s:price currency="USD">45.00</s:price>
+      <s:sku>67f5622125e59-1</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8790728409324</id>
+    <published>2025-02-06T09:29:58-06:00</published>
+    <updated>2025-02-06T09:29:58-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-letterman-jacket"/>
+    <title>Barber Plug Letterman Jacket</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/9_a3cdd89c-c3c6-469c-ad8b-e16f8b262464.png?v=1738855528"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            57.99 - 68.99
+            <a href="https://thebarberplug.com/products/barber-plug-letterman-jacket">(6 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Barber Plug Letterman Jacket blends classic varsity style with premium heavyweight construction for a timeless streetwear essential. Crafted from durable polyester, this jacket features a true-to-size, comfortable fit with heavyweight striped ribbed cuffs and bottom hem for a bold yet refined look. The front snap closure adds a traditional touch, while the heavyweight fabric ensures warmth and durability.</p>
+<p><strong>Details &amp; Care:</strong></p>
+<ul>
+<li>
+<strong>Body:</strong> 100% Polyester (400 gsm)</li>
+<li>
+<strong>Sleeves:</strong> 100% Polyester (385 gsm)</li>
+<li><strong>Heavyweight striped ribbed cuff &amp; bottom hem</strong></li>
+<li><strong>Front snap closure</strong></li>
+</ul>
+<p><strong>Size &amp; Fit:</strong></p>
+<ul>
+<li>True to size – take your normal size</li>
+<li>Comfortable, relaxed fit</li>
+<li>Model is 6'1", 153 lbs, wearing a Large</li>
+</ul>
+<p>Available in <strong>Black/Cream</strong> and <strong>Green/Cream</strong>, this letterman jacket is designed for barbers, creatives, and trendsetters who appreciate quality and style.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8790728409324</id>
+      <title>Black / S</title>
+      <s:price currency="USD">68.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8790728409324</id>
+      <title>Black / M</title>
+      <s:price currency="USD">68.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8790728409324</id>
+      <title>Black / L</title>
+      <s:price currency="USD">68.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8790728409324</id>
+      <title>Green / S</title>
+      <s:price currency="USD">57.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8790728409324</id>
+      <title>Green / M</title>
+      <s:price currency="USD">57.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8790728409324</id>
+      <title>Green / L</title>
+      <s:price currency="USD">57.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8721015996652</id>
+    <published>2024-11-20T11:30:02-06:00</published>
+    <updated>2024-11-20T11:30:02-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-fleece-joggers"/>
+    <title>Barber Plug Fleece Joggers</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/13.png?v=1732124517"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            24.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p> </p>
+<p>A perfect blend of 60% cotton and 40% polyester, providing maximum comfort and longevity. With its slim fit, these unisex jogger pants are perfect for any activity, but make sure to size up for the ultimate standard fit experience.</p>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8721015996652</id>
+      <title>S</title>
+      <s:price currency="USD">24.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8721015996652</id>
+      <title>M</title>
+      <s:price currency="USD">24.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8721015996652</id>
+      <title>L</title>
+      <s:price currency="USD">24.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8721015996652</id>
+      <title>XL</title>
+      <s:price currency="USD">24.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8719552381164</id>
+    <published>2024-11-19T13:48:21-06:00</published>
+    <updated>2024-11-19T13:48:21-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-comb"/>
+    <title>Barber Plug Comb</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/product_comb.png?v=1732045681"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="UTF-8"><span>Upgrade your haircutting skills with the Barber Plug 9 inch Clipper Comb in black. This comb is expertly crafted for professional use, ensuring accurate and uniform cutting lengths. Its sophisticated black color adds a touch of elegance to your grooming essentials.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8719552381164</id>
+      <title>Default Title</title>
+      <s:price currency="USD">2.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8719548973292</id>
+    <published>2024-11-19T13:44:00-06:00</published>
+    <updated>2024-11-19T13:44:00-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-knuckle-brush"/>
+    <title>Barber Plug Knuckle Brush</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/3_33fbd0c5-1bf8-431b-91c9-68b9f75be85e.png?v=1732045465"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            5.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Designed with a comfortable grip in mind, this brush features premium soft boar bristles that are gentle on skin and perfect for grooming and styling all types of beards. Great for use during clipper passes, personal hair care, or for cleaning clippers and trimmers.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8719548973292</id>
+      <title>Default Title</title>
+      <s:price currency="USD">5.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8715459952876</id>
+    <published>2024-11-14T17:51:52-06:00</published>
+    <updated>2024-11-14T17:51:52-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-cropped-hoodie"/>
+    <title>Barber Plug Cropped Hoodie</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/1_716349d4-a55f-40e8-a135-75801fdc70ef.png?v=1731628127"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            30.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="UTF-8"><span class="metafield-multi_line_text_field">Made with 100% cotton and a weight of 400gsm, this relaxed-fit, cropped hoodie offers a comfortable and stylish way to stay warm.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8715459952876</id>
+      <title>Black / S</title>
+      <s:price currency="USD">30.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8715459952876</id>
+      <title>Black / M</title>
+      <s:price currency="USD">30.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8715459952876</id>
+      <title>Black / L</title>
+      <s:price currency="USD">30.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8715459952876</id>
+      <title>Gray / S</title>
+      <s:price currency="USD">30.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8715459952876</id>
+      <title>Gray / M</title>
+      <s:price currency="USD">30.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8715459952876</id>
+      <title>Gray / L</title>
+      <s:price currency="USD">30.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8705756135660</id>
+    <published>2024-11-05T18:32:22-06:00</published>
+    <updated>2024-11-05T18:32:22-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/magnetic-clipper-holder-5-pack"/>
+    <title>Magnetic Clipper Holder - 5 Pack</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-8122.png?v=1730853146"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            30.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>Barber Plug Magnetic Clipper Holders (5-Pack)</span></p>
+<p><span>Keep your tools organized and easily accessible with the Barber Plug Magnetic Clipper Holders. This 5-pack set features powerful 35-pound pull magnets, each with a 0.4” diameter and a total height of 2.2”. The sleek silver base and black clamp design provide a clean, professional look while securely displaying your clippers, trimmers, and even your blow dryer. Perfect for any barber station, these holders are the ideal solution for creating a neat, efficient workspace that showcases your tools and keeps them within reach at all times.</span></p>
+<p><strong>The Magnetic Wall is Sold Separately </strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8705756135660</id>
+      <title>Default Title</title>
+      <s:price currency="USD">30.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8632597840108</id>
+    <published>2024-09-06T13:16:39-05:00</published>
+    <updated>2024-09-06T13:16:39-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-magnetic-clipper-wall"/>
+    <title>Barber Plug Magnetic Clipper Wall</title>
+    <s:type></s:type>
+    <s:vendor>The Barber Plug</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/1_75b9594a-b8a8-4084-a11e-7abcb17bfad5.png?v=1724431159"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>The Barber Plug<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            99.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Barber Plug Magnetic Clipper Wall shook up the industry with its sleek and practical design and is now available in a compact size for professional barbers and hairstylists who value both organization and aesthetics in their workspace. This innovative wall display system allows you to showcase your clippers in an eye-catching and orderly manner, ensuring that your tools are always within reach and beautifully presented.</p>
+<p>The package includes a sturdy magnetic wall panel that securely holds up to five clippers using the included magnetic clamps. Each clamp is designed to firmly grip your clippers, while on display. The Barber Plug Charging Bank, also included, ensures that your magnetic wall remains lit without cords showing. </p>
+<p>The set comes with all necessary mounting materials for quick and easy installation, allowing you to transform your workspace in no time. Additionally, a remote control is included, enabling you to adjust light settings or power on and off with ease.</p>
+<div class="flex-shrink-0 flex flex-col relative items-end">
+<div>
+<div class="pt-0">
+<div class="gizmo-bot-avatar flex h-8 w-8 items-center justify-center overflow-hidden rounded-full"></div>
+</div>
+</div>
+</div>
+<div class="group/conversation-turn relative flex w-full min-w-0 flex-col agent-turn">
+<div class="flex-col gap-1 md:gap-3">
+<div class="flex max-w-full flex-col flex-grow">
+<div data-message-author-role="assistant" data-message-id="7c9ca1cb-2527-4ecb-b45d-0bc89ccd09a5" dir="auto" class="min-h-[20px] text-message flex w-full flex-col items-end gap-2 break-words [.text-message+&amp;]:mt-5 overflow-x-auto whitespace-normal">
+<div class="flex w-full flex-col gap-1 empty:hidden first:pt-[3px]">
+<div class="markdown prose w-full break-words dark:prose-invert dark">
+<p> </p>
+<hr>
+<p> </p>
+<p><strong>Package Includes:</strong></p>
+<ul>
+<li>1 Magnetic Wall Panel</li>
+<li>5 Magnetic Clamps for secure clipper placement</li>
+<li>1 Barber Plug Charging Bank for maintaining clipper battery life</li>
+<li>Mounting Materials for easy installation</li>
+<li>1 Remote Control for convenient operation</li>
+</ul>
+<p><strong>Setup instructions &amp; FAQ</strong></p>
+<p><a href="https://thebarberplug.com/pages/barber-plug-magnetic-clipper-wall-setup-instructions-faq"><strong>https://thebarberplug.com/pages/barber-plug-magnetic-clipper-wall-setup-instructions-faq</strong></a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<p> </p>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_BarberPlug</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8632597840108</id>
+      <title>Default Title</title>
+      <s:price currency="USD">99.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8616497348844</id>
+    <published>2024-08-06T13:45:28-05:00</published>
+    <updated>2024-08-06T13:45:28-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-heavy-weight-womens-crop-top"/>
+    <title>Barber Plug Heavy Weight Women&apos;s Crop Top</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/122.png?v=1751403428"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            19.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Barber Plug Heavy Weight Women's Crop Top is 100% Cotton. Has an oversized, yet cropped fit. This T-Shirt provides a contemporary fit with maximum comfort and durability, designed with premium cotton for a soft yet strong feel. </p>
+<p>Colors:</p>
+<ul>
+<li>Grey</li>
+<li>Black<br>
+</li>
+<li>White</li>
+<li>Cream</li>
+<li>Brown</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_BarberPlug</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Black / Small</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Black / Medium</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Black / Large</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Black / XL</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Grey / Small</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Grey / Medium</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Grey / Large</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Grey / XL</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>White / Small</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>White / Medium</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>White / Large</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>White / XL</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Cream / Small</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Cream / Medium</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Cream / Large</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Cream / XL</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Brown / Small</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Brown / Medium</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Brown / Large</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8616497348844</id>
+      <title>Brown / XL</title>
+      <s:price currency="USD">19.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8558505918700</id>
+    <published>2024-06-28T14:13:02-05:00</published>
+    <updated>2024-06-28T14:13:02-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-x-g-b-pro-clutch-mobile-station"/>
+    <title>Barber Plug X G&amp;B Pro | Clutch Mobile Station</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/1_af8b7452-c458-4b85-8840-2af74fbaa611.png?v=1738002230"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            119.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div data-mce-fragment="1">
+<h2 data-mce-fragment="1"><span>Small yet mighty: Keep your essentials secure and organized with our compact case - the perfect on-the-go companion to our mobile workstation.</span></h2>
+<ul data-mce-fragment="1"></ul>
+<h3 data-mce-fragment="1">
+<strong data-mce-fragment="1"></strong><strong data-mce-fragment="1">Features &amp; details  </strong>
+</h3>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">
+<meta charset="utf-8"> <span data-mce-fragment="1">Stay organized and efficient on-the-go with our compact case that quickly converts into a mobile workstation.</span>
+</li>
+<li data-mce-fragment="1">
+<meta charset="utf-8"> <span>Compact yet powerful, it easily fits into overhead compartments, under seats, or in tight spaces, while providing plenty of pockets and compartments for maximum organization.</span>
+</li>
+<li data-mce-fragment="1">
+<meta charset="utf-8"> <span>The convertible design is perfect for grooming and beauty professionals who need to be mobile and always prepared, without sacrificing style or professionalism.</span>
+</li>
+<li data-mce-fragment="1">
+<meta charset="utf-8"> <span>Durable construction ensures your essentials are always secure and easily accessible, and the lightweight design makes it easy to carry wherever you go.</span>
+</li>
+<li data-mce-fragment="1">
+<meta charset="utf-8"> <span>With comfortable handles and shoulder strap, you can stay comfortable and focused on your work, no matter where you are.</span>
+</li>
+</ul>
+<p><span><meta charset="utf-8"> <strong data-mce-fragment="1">Exterior measurements</strong> <meta charset="utf-8">17” x 12” x 4"<br data-mce-fragment="1"><strong data-mce-fragment="1">Weight</strong> 4 lbs (unfilled)<br data-mce-fragment="1"><strong data-mce-fragment="1">Shock Proof | Impermeable | Professional Grade</strong></span></p>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_GandBPro</s:tag>
+    <s:tag>Type_Clutch</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8558505918700</id>
+      <title>Default Title</title>
+      <s:price currency="USD">119.99</s:price>
+      <s:sku/>
+      <s:grams>1814</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/7963107262700</id>
+    <published>2024-06-28T14:07:06-05:00</published>
+    <updated>2024-06-28T14:07:06-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-x-g-b-pro-full-size-mobile-station"/>
+    <title>Barber Plug X G&amp;B Pro | Full Size Mobile Station</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/8_7b297526-1952-4a3a-9b16-e47bbabdc7eb.png?v=1738002311"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            199.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="utf-8">
+<div data-mce-fragment="1">
+<h2 data-mce-fragment="1">Transform your workday: Our versatile backpacks convert into mobile workstations, giving you the freedom to work anywhere and everywhere.</h2>
+</div>
+<ul data-mce-fragment="1"></ul>
+<h3 data-mce-fragment="1"><strong data-mce-fragment="1">Features &amp; details  </strong></h3>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1">
+<meta charset="utf-8"> <span>Unleash your creativity: With a backpack that transforms into a mobile workstation, you have the freedom to work from anywhere and everywhere, inspiring your creativity and unlocking your full potential.</span>
+</li>
+<li data-mce-fragment="1">
+<meta charset="utf-8"> <span>Stay organized and efficient: No more digging through messy bags or fumbling with tangled cords. Our backpacks keep everything you need neatly organized and within easy reach, so you can work efficiently and stay on top of your game.</span>
+</li>
+<li data-mce-fragment="1">
+<meta charset="utf-8"> <span>Streamline your workflow: Our backpacks help you work smarter, not harder, with intuitive designs that save you time and hassle. From built-in charging ports to ergonomic straps, we've thought of everything to make your workday a breeze.</span>
+</li>
+<li data-mce-fragment="1">
+<meta charset="utf-8"> <span>Elevate your style: Our backpacks are not just functional, they're also stylish and professional-looking, making a great impression wherever you go. With high-quality materials and attention to detail, you'll look and feel your best, no matter what your workday throws your way.</span>
+</li>
+</ul>
+<p data-mce-fragment="1"><span data-mce-fragment="1"><strong data-mce-fragment="1">Exterior measurements</strong> 20” x 14” x 7”<br data-mce-fragment="1"><strong data-mce-fragment="1">Weight</strong> 7 lbs (unfilled)<br data-mce-fragment="1"><strong data-mce-fragment="1">Shock Proof | Impermeable | Professional Grade</strong></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_GandBPro</s:tag>
+    <s:tag>Type_FullSize</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/7963107262700</id>
+      <title>Default Title</title>
+      <s:price currency="USD">199.99</s:price>
+      <s:sku/>
+      <s:grams>5443</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8488337277164</id>
+    <published>2024-05-28T15:02:53-05:00</published>
+    <updated>2024-05-28T15:02:53-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-belt-bag"/>
+    <title>Barber Plug Belt Bag</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/IMG-9061.png?v=1716927568"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            9.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Barber Plug Belt Bag</p>
+<p>Stay organized and trendy with the Barber Plug Belt Bag, designed specifically for barbers on the go. <span>Crafted from durable nylon material, this sleek</span><span> black adjustable b</span><span>elt bag is built to withstand the demands of a busy barber’</span><span>s life.</span></p>
+<p>Key Features:</p>
+<p>• <span>Adjustable Fit</span><span>: This b</span><span>elt bag is </span><span>easily adj</span><span>ustable to ensure a comfortable fit for any body</span><span> type.</span><br>• Durable Nylon Material: Made from high-quality nylon, this bag is designed to last, offering resistance to wear and tear.<br>• <span>Large Cap</span><span>acity: Despite its compact size</span><span>, this barb</span><span>er belt bag boasts a generous capacity with four pockets—three inside and one at the back—providing ample space for your esse</span><span>ntials.</span><br>• Dimensions: Measuring 8 inches in length, 2 inches in width, and 5.5 inches in height<br>• Zipper Closure: Secure your items with the sturdy zipper closure, ensuring nothing falls out while you’re on the move.</p>
+<p>Whether you’re heading to a client or working in the shop, the Barber Plug Belt Bag keeps your tools and accessories within easy reach, combining functionality with a professional look.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Brand_BarberPlug</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8488337277164</id>
+      <title>Default Title</title>
+      <s:price currency="USD">9.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8372237566188</id>
+    <published>2024-04-19T12:38:10-05:00</published>
+    <updated>2024-04-19T12:38:10-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-spring-collection-heavy-weight-crewneck-t-shirt"/>
+    <title>Barber Plug Spring Collection Heavy Weight Crewneck T-Shirt</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/127.png?v=1751403185"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            28.99 - 34.00
+            <a href="https://thebarberplug.com/products/barber-plug-spring-collection-heavy-weight-crewneck-t-shirt">(20 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-start="109" data-end="358">The Barber Plug Heavy Weight Crewneck T-Shirt is made from 100% pre-shrunk cotton with an oversized fit for maximum comfort and durability. Designed with premium cotton for a soft yet strong feel, this tee delivers a contemporary look built to last.</p>
+<p data-start="360" data-end="633" data-is-last-node="" data-is-only-node=""><strong data-start="360" data-end="384">New for Spring 2025:</strong> The Muscle Tee—our sleeveless version of the Heavy Weight Crewneck—is now available. Perfect for lounging, the gym, or flexing, the Muscle Tee comes in White, Washed Denim Blue, and Brown. The classic Crewneck style is now available in Olive Green.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Brown / Small</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Brown / Medium</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Brown / Large</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Brown / XL</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Brown / 2XL</title>
+      <s:price currency="USD">34.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Olive / Small</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Olive / Medium</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Olive / Large</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Olive / XL</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Olive / 2XL</title>
+      <s:price currency="USD">34.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Washed Denim / Small</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Washed Denim / Medium</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Washed Denim / Large</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Washed Denim / XL</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>Washed Denim / 2XL</title>
+      <s:price currency="USD">34.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>White / Small</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>White / Medium</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>White / Large</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>White / XL</title>
+      <s:price currency="USD">28.99</s:price>
+      <s:sku/>
+      <s:grams>340</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8372237566188</id>
+      <title>White / 2XL</title>
+      <s:price currency="USD">34.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8156486729964</id>
+    <published>2024-02-05T10:51:27-06:00</published>
+    <updated>2024-02-05T10:51:27-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/barber-plug-air-compressor-2-0"/>
+    <title>Barber Plug Air Compressor 2.0 (UDATED 2025 Version)</title>
+    <s:type></s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/1_4beb74ff-88e5-4124-bf3b-a53374cb421d.png?v=1707151892"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            99.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div data-mce-fragment="1">
+<meta charset="UTF-8"> <span style="font-size: 0.875rem;">The Barber Plug Air Compressor 2.0 comes with 3 air pressures up to 30 PSI, allowing for heavier coating at a faster rate in a wide range of applications. This cordless airbrush c<span data-mce-fragment="1">ompressor</span> has 3 adjustable air pressures (18psi, 25psi, and 30psi) and is suitable for enhancement services. With a 0.3mm fluid tip, <span data-mce-fragment="1">The Barber Plug Air Compressor 2.0 </span>ensures better control and precision with the paint and air flow, reducing overspray and saving enhancement dye. Additionally, it is easy to clean with the included 5 brushes and 3 different paint cup sizes (10CC, 20CC, and 40CC). Thanks to its rechargeable battery, <span data-mce-fragment="1">The Barber Plug Air Compressor 2.0</span> can be used anywhere without the need for a winding cable. It can continuously operate for more than 60 minutes.</span>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Type_Accessories</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8156486729964</id>
+      <title>Default Title</title>
+      <s:price currency="USD">99.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>454</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8123461107948</id>
+    <published>2023-12-27T12:14:53-06:00</published>
+    <updated>2023-12-27T12:14:53-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/20-e-gift-card"/>
+    <title>$20 E-Gift Card</title>
+    <s:type>Gift Cards</s:type>
+    <s:vendor>Barber Plug Supply Co.</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/image_ac8555b7-7566-4962-ae00-743a886ea03f.png?v=1703700830"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Barber Plug Supply Co.<br>
+        <strong>Type: </strong>Gift Cards<br>
+        <strong>Price: </strong>
+            20.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Barber Plug $20 Gift Card. Valid in store and online. Convenience and flexibility in one, the Barber Plug Gift Card is the perfect gift for any occasion. </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>accessories</s:tag>
+    <s:tag>Accessory</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8123461107948</id>
+      <title>$20.00</title>
+      <s:price currency="USD">20.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8116697104620</id>
+    <published>2023-12-15T08:45:38-06:00</published>
+    <updated>2023-12-15T08:45:38-06:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/elite-membership"/>
+    <title>Elite Membership | SAVE 15% ON EVERY ORDER</title>
+    <s:type>Subscription</s:type>
+    <s:vendor>Toki</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/8_bf968587-7551-456e-9af4-3170f8ee8fb0.png?v=1758217111"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Toki<br>
+        <strong>Type: </strong>Subscription<br>
+        <strong>Price: </strong>
+            25.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><meta charset="UTF-8">
+<h1 data-mce-fragment="1"><span data-mce-fragment="1">Barber Plug Elite Membership - Terms and Conditions (Pre Onboaring Requirement) </span></h1>
+<p data-mce-fragment="1"><span data-mce-fragment="1">These terms and conditions ("Terms") outline the agreement between Barber Plug Elite Membership Subscribers ("Subscriber" or "You") and The Barber Plug, a provider of barber products and services. By purchasing and subscribing to the Barber Plug Elite Membership, you agree to abide by these Terms and Conditions.<strong data-mce-fragment="1"><em data-mce-fragment="1"> This is not a </em></strong></span><strong data-mce-fragment="1"><em data-mce-fragment="1">physical product. </em></strong></p>
+<h2 data-mce-fragment="1"><span data-mce-fragment="1">1. Membership Subscription Fee:</span></h2>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1"><span data-mce-fragment="1">The Barber Plug Elite Membership subscription fee is $25 per month/.83 cents per day.</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">By subscribing, you authorize Barber Plug to charge your selected payment method for this fee on a monthly recurring basis for a minimum period of 30 days.</span></li>
+</ul>
+<h2 data-mce-fragment="1"><span data-mce-fragment="1">2. Membership Benefits:</span></h2>
+<p data-mce-fragment="1"><b data-mce-fragment="1">As a Barber</b><strong data-mce-fragment="1"> Plug Elite Member, you</strong><b data-mce-fragment="1"> will receive the following benefits:</b></p>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1"><span data-mce-fragment="1">25% discount on all retail prices for products available on The Barber Plug's website for reasonable and ordinary course supplies.</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Unlimited usage of the 25% discount within each month of your subscription for a single address for reasonable and ordinary course supplies.</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Members are limited to ordering a maximum of three (3) units of the same clipper per month, and total (7) machines in the aggregate. </span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Priority 2-day shipping on eligible orders.</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Exclusive access to preorders for new products and promotions.</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Free items included at Barber Plug's discretion in each order.</span></li>
+</ul>
+<h2 data-mce-fragment="1"><span data-mce-fragment="1">3. Account Sharing:</span></h2>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1"><span data-mce-fragment="1">Sharing your Barber Plug Elite Membership login information with others is strictly prohibited.</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Any account sharing may result in the suspension or termination of your membership.</span></li>
+</ul>
+<h2 data-mce-fragment="1"><span data-mce-fragment="1">4. Account Suspension and Order Cancellation:</span></h2>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1"><span data-mce-fragment="1">Barber Plug reserves the right to suspend or terminate your membership and cancel any pending orders if you do not adhere to these Terms and Conditions.</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">This includes, but is not limited to, sharing your account login information, misuse of membership benefits, or violating any other aspect of these Terms.</span></li>
+</ul>
+<h2 data-mce-fragment="1">
+<span data-mce-fragment="1">5. Membership Duration and Cancellation</span><span data-mce-fragment="1">:</span>
+</h2>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1"><span data-mce-fragment="1">Your Barber Plug Elite Membership subscription will renew automatically on a monthly basis, and your selected payment method will be charged accordingly.</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">You can cancel your subscription at any time by contacting our customer support team.</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Cancellations may take up to 48 hours to process.</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">You are locked into your membership for a minimum of 30 days. </span></li>
+</ul>
+<h2 data-mce-fragment="1"><span data-mce-fragment="1">6. Changes to Membership and Terms:</span></h2>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1"><span data-mce-fragment="1">Barber Plug reserves the right to modify, discontinue, or otherwise change the Barber Plug Elite Membership and its associated benefits at any time.</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Changes to these Terms will be communicated to subscribers in advance.</span></li>
+</ul>
+<h2 data-mce-fragment="1"><span data-mce-fragment="1">7. Refunds and Returns:</span></h2>
+<ul data-mce-fragment="1">
+<li data-mce-fragment="1"><span data-mce-fragment="1">The membership fee is non-refundable, even if you choose to cancel your membership during a subscription period.</span></li>
+<li data-mce-fragment="1"><span data-mce-fragment="1">Any products purchased using your membership discount are subject to Barber Plug's standard return and exchange policy.</span></li>
+</ul>
+<h2 data-mce-fragment="1"><span data-mce-fragment="1">8. Contact Information:</span></h2>
+<p data-mce-fragment="1"><span data-mce-fragment="1">For questions or concerns related to your Barber Plug Elite Membership, please contact our customer support team at customerservice@thebarberplug.com.</span></p>
+<p data-mce-fragment="1"><span data-mce-fragment="1">By subscribing to the Barber Plug Elite Membership, you acknowledge that you have read, understood, and agreed to these Terms and Conditions. Barber Plug reserves the right to enforce these Terms and make decisions regarding membership accounts and orders at its discretion.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>toki-paid-membership</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8116697104620</id>
+      <title>Default Title</title>
+      <s:price currency="USD">25.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

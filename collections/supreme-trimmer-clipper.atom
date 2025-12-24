@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://thebarberplug.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://thebarberplug.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://thebarberplug.com/collections/supreme-trimmer-clipper.atom"/>
+  <title>The Barber Plug</title>
+  <updated>2024-10-29T14:40:30-05:00</updated>
+  <author>
+    <name>The Barber Plug</name>
+  </author>
+  <entry>
+    <id>https://thebarberplug.com/products/8700892217580</id>
+    <published>2024-10-29T14:40:30-05:00</published>
+    <updated>2024-10-29T14:40:30-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/darkstar-72%E2%84%A2"/>
+    <title>DARKSTAR 72™</title>
+    <s:type>Clippers</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/BLACKMAINIMAGE_02150a04-fe84-472b-83af-5326394b8843.png?v=1766184208"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Clippers<br>
+        <strong>Price: </strong>
+            179.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="4">Experience unmatched performance with the DarkStar 72, a powerhouse hair clipper designed to handle the thickest hair with ease. Built for professionals who demand speed and precision, this tool ensures smooth, consistent results throughout the busiest workdays.</p>
+<ul data-path-to-node="5">
+<li>
+<p data-path-to-node="5,0,0"><b data-path-to-node="5,0,0" data-index-in-node="0">High-Performance Vector Motor:</b> Driven by a powerful motor running at up to 9,100 RPM to effortlessly cut through any hair texture.</p>
+</li>
+<li>
+<p data-path-to-node="5,1,0"><b data-path-to-node="5,1,0" data-index-in-node="0">Premium DLC Blades:</b> Equipped with durable Diamond-Like Carbon blades that guarantee sharp lines and stay cool during extended use.</p>
+</li>
+<li>
+<p data-path-to-node="5,2,0"><b data-path-to-node="5,2,0" data-index-in-node="0">Extended 3-Hour Runtime:</b> Powered by a long-lasting battery built for back-to-back styling sessions without needing a recharge.</p>
+</li>
+<li>
+<p data-path-to-node="5,3,0"><b data-path-to-node="5,3,0" data-index-in-node="0">Integrated Travel Lock:</b> Includes a built-in safety lock to prevent accidental activation, making it secure for travel and storage.</p>
+</li>
+</ul>
+<p data-path-to-node="6"><b data-path-to-node="6" data-index-in-node="0">Unstoppable Performance:</b> The DarkStar 72 combines extreme speed with professional-grade durability to give you total control over every fade and taper.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8700892217580</id>
+      <title>Black</title>
+      <s:price currency="USD">179.99</s:price>
+      <s:sku>DS72/BLACK</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8700892217580</id>
+      <title>Gold</title>
+      <s:price currency="USD">179.99</s:price>
+      <s:sku>DS72/GOLD</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8700892217580</id>
+      <title>White</title>
+      <s:price currency="USD">179.99</s:price>
+      <s:sku>DS72/WHITE</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8700892217580</id>
+      <title>Red</title>
+      <s:price currency="USD">179.99</s:price>
+      <s:sku>DS72/RED</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8700892217580</id>
+      <title>Sand</title>
+      <s:price currency="USD">179.99</s:price>
+      <s:sku>sku-51877180801237</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8686245019884</id>
+    <published>2024-10-10T21:23:51-05:00</published>
+    <updated>2024-10-10T21:23:51-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/pro-clipper%E2%84%A2"/>
+    <title>Pro Clipper™</title>
+    <s:type>Clippers</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/shopify_33_4538bee4-c726-46e4-adca-4f5a6fe10a33.png?v=1766422361"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Clippers<br>
+        <strong>Price: </strong>
+            84.99 - 89.99
+            <a href="https://thebarberplug.com/products/pro-clipper%E2%84%A2">(3 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="2">The Pro Clipper is a salon-grade powerhouse engineered for barbers who demand efficiency and precision. Designed with a focus on durability, this clipper provides smooth, clean cuts for everything from major debulking to fine detailing.</p>
+<ul data-path-to-node="3">
+<li>
+<p data-path-to-node="3,0,0"><b data-path-to-node="3,0,0" data-index-in-node="0">Powerful 6000-6800 RPM Motor:</b> Features a high-performance motor that ensures smooth, effortless cutting through all hair types.</p>
+</li>
+<li>
+<p data-path-to-node="3,1,0"><b data-path-to-node="3,1,0" data-index-in-node="0">Extended 300-Minute Runtime:</b> Built for long-lasting operation, providing up to 5 hours of continuous use on a single charge.</p>
+</li>
+<li>
+<p data-path-to-node="3,2,0"><b data-path-to-node="3,2,0" data-index-in-node="0">Smart LCD Display:</b> Features an integrated screen to keep you informed of your remaining battery life in real-time.</p>
+</li>
+<li>
+<p data-path-to-node="3,3,0"><b data-path-to-node="3,3,0" data-index-in-node="0">Adjustable Taper Lever:</b> Equipped with a precision lever that allows for easy adjustments, perfect for seamless fading or zero-gapping.</p>
+</li>
+<li>
+<p data-path-to-node="3,4,0"><b data-path-to-node="3,4,0" data-index-in-node="0">Magnetic Size Guards:</b> Includes 10 patented magnetic guards, covering all size requirements for maximum versatility.</p>
+</li>
+</ul>
+<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">Versatile Excellence:</b> Whether you are creating clean lines or tackling heavy debulking, the Pro Clipper provides the professional-grade control needed for a flawless finish every time.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245019884</id>
+      <title>Black</title>
+      <s:price currency="USD">89.99</s:price>
+      <s:sku>STC5030/BLK</s:sku>
+      <s:grams>1361</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245019884</id>
+      <title>Gold</title>
+      <s:price currency="USD">84.99</s:price>
+      <s:sku>STC5030/GLD</s:sku>
+      <s:grams>544</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8686245019884</id>
+      <title>Red</title>
+      <s:price currency="USD">89.99</s:price>
+      <s:sku>STC5030/RD</s:sku>
+      <s:grams>1361</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://thebarberplug.com/products/8685354877164</id>
+    <published>2024-10-09T15:30:31-05:00</published>
+    <updated>2024-10-09T15:30:31-05:00</updated>
+    <link rel="alternate" type="text/html" href="https://thebarberplug.com/products/vader%E2%84%A2-clipper"/>
+    <title>Vader™ Clipper</title>
+    <s:type>Clippers</s:type>
+    <s:vendor>Supreme Trimmer</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0506/0454/0091/files/shopify_29_693c2cc2-3cb5-4137-b3e5-14d7597e50ce.png?v=1766184868"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Supreme Trimmer<br>
+        <strong>Type: </strong>Clippers<br>
+        <strong>Price: </strong>
+            99.99
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-path-to-node="2">The Vader Clipper by Supreme Trimmer is a high-performance BLDC clipper engineered for effortless debulking and exceptional results. A favorite among professional barbers, this tool combines a sleek design with advanced technology to ensure a professional-grade cut every time.</p>
+<ul data-path-to-node="3">
+<li>
+<p data-path-to-node="3,0,0"><b data-path-to-node="3,0,0" data-index-in-node="0">High-Torque BLDC Motor:</b> Delivers consistent, heavy-duty power to tackle any hair density with ease.</p>
+</li>
+<li>
+<p data-path-to-node="3,1,0"><b data-path-to-node="3,1,0" data-index-in-node="0">Stay-Cool DLC Taper Blades:</b> Equipped with Diamond-Like Carbon blades that resist overheating and maintain their edge for longer life.</p>
+</li>
+<li>
+<p data-path-to-node="3,2,0"><b data-path-to-node="3,2,0" data-index-in-node="0">Smart Monitoring:</b> Features a built-in LED battery indicator so you always know exactly how much runtime you have left.</p>
+</li>
+<li>
+<p data-path-to-node="3,3,0"><b data-path-to-node="3,3,0" data-index-in-node="0">Intuitive Control:</b> Designed with a convenient side-switch power button for seamless operation during complex fades and tapers.</p>
+</li>
+<li>
+<p data-path-to-node="3,4,0"><b data-path-to-node="3,4,0" data-index-in-node="0">Complete Professional Kit:</b> Comes fully loaded with all the essential accessories needed to get the job done right out of the box.</p>
+</li>
+</ul>
+<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">Master the Fade:</b> With its blend of high-speed performance and cooling technology, the Vader Clipper is the ultimate choice for barbers who demand precision without compromise.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Shopify Collective</s:tag>
+    <s:tag>Supreme Trimmer</s:tag>
+    <s:tag>Type_Clipper</s:tag>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354877164</id>
+      <title>Black</title>
+      <s:price currency="USD">99.99</s:price>
+      <s:sku>STC5098/BLK</s:sku>
+      <s:grams>1361</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354877164</id>
+      <title>Red</title>
+      <s:price currency="USD">99.99</s:price>
+      <s:sku>STC5098/RD</s:sku>
+      <s:grams>1361</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354877164</id>
+      <title>Acid</title>
+      <s:price currency="USD">99.99</s:price>
+      <s:sku>STC5098/AG</s:sku>
+      <s:grams>1361</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://thebarberplug.com/products/8685354877164</id>
+      <title>Light Blue</title>
+      <s:price currency="USD">99.99</s:price>
+      <s:sku>STC5098/LB</s:sku>
+      <s:grams>1361</s:grams>
+    </s:variant>
+  </entry>
+</feed>
